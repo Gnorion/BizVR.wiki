@@ -20,8 +20,8 @@ Modeling Paradigm|Decision tables |Code
 Example|Similar to creating a spreadsheet|Similar to writing an essay
 Validation|Automatic|Manual
 Learning Time|hours|days
-.|Tabular - fill in cells in a table|Textual - write everything out in a document
-.|Consistent layout for all problems|Layouts can vary for each problem
+Layout|Tabular - fill in cells in a table|Textual - write everything out in a document
+Appearance|Consistent layout for all problems|Layouts can vary for each problem
 Interaction|Tables can invoke code|Code can invoke Tables
 
 
