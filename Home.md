@@ -16,7 +16,8 @@ Intended User|Business (and programmers)|Programmers
 Intended Use|Business decisions|Any kind of programming
 Execution Method|Inferencing|Procedural
 Execution Control|Automatic|Programmer specifies the execution sequence in code
-Modeling Paradigm|Decision tables|Code (BizCOD)
+Modeling Paradigm|Decision tables |Code
+Example|Similar to creating a spreadsheet|Similar to writing an essay
 Validation|Automatic|Manual
 Learning Time|hours|days
 
