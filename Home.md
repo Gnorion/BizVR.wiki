@@ -5,7 +5,7 @@ BizVR is a browser based environment for creating, testing and deploying decisio
 
 BizVR uses Decision Tables to represent logic and therefore does not require a programmer to create them. They are suitable for use by business people (the ones that, in the early days of computing, would have written specifications in English). In fact the Decision Table is the ONLY mechanism for representing logic. But in BizVR it is powerful enough that it can represent any program that could be written using code. Most other decision table tools are limited in functionality
 
-BizCOD is an environment which is intended for programmers. It has all the components you would expect to find in a modern programming language
+[BizCOD] is an environment which is intended for programmers. It has all the components you would expect to find in a modern programming language
 
 Many of the concepts and much of the syntax is common to both environments.
 
