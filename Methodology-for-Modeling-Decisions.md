@@ -8,7 +8,7 @@ At the most general level every decision looks like this
 It transforms a set of inputs into a set of outputs. In general a decision is side effect free. The task of implementing side effects falls on the entity that invokes the decision.
 A decision may be implemented using decision Tables (BizVR) or procedural code such as [BizCOD](https://github.com/AionNext/BizCod/wiki)) or other tools such as decision trees and deep learning. 
 
-A **decision** is *one or more rules* that may be organised into a number of **rule groups** for convenience.
+A **BizVR decision** is *one or more rules* that may be organised into a number of **rule groups** for convenience.
 
 **Rule Groups** are also called **rulesets**, **decision tables** or **rule methods**
 
@@ -95,17 +95,17 @@ If the source of the rules is actual code then you can also copy that into the r
 ## Enter the natural language for each condition and action in the rule statement 
 Initially you don’t need any special syntax here – the important thing is to capture the intent of the rule regardless of what data or attributes might later be used to implement it. Natural language expressions in multiple language can be entered.
 
-## Enter an expression that implements each of the natural language statements [[Decision Table Expressions]]
-There are usually many different ways to implement a particular business intent. 
+## Enter an expression that implements each of the natural language statements 
+There are usually many different ways to implement a particular business intent. [[Decision Table Expressions]]
 Ideally try to find an implementation that mirrors the structure of the English rule statement.
 Users can toggle between their preferred natural language version and the technical implementation.
 
-## Check the rules for ambiguity [[Ambiguity Checker]]
+## Check the rules for ambiguity 
 Fix any ambiguities by making the rules more specific. Avoid the temptation to use the override or priority mechanism – 
-it’s just too hard to see what’s happening if you do that.
+it’s just too hard to see what’s happening if you do that. [[Ambiguity Checker]]
 
-## Check the rules for completeness [[Completeness Checker]]
-Add any required missing rules. 
+## Check the rules for completeness 
+Add any required missing rules. [[Completeness Checker]]
 Even if you don’t care about those missing cases sometimes it’s helpful for the rules to explicitly say so just to avoid any misunderstanding. 
 You may find that the completeness checker adds a lot of extra rules to deal with null values. 
 You can write rules for them with them in the rule group if there aren’t too many and missing values are important. 
@@ -113,8 +113,8 @@ But a better approach is to create a validation rule group at the beginning of t
 If it’s not then there may be no point in trying to execute the rest of the rules. 
 If null is a valid value the rules need to deal with then handle that in the rule group that deals with it.
 
-## Create a test case for each rule group on its own. [[Ruleset Test Cases]]
- If you make sure that each rule group is giving the proper results on its own you will have less headaches when you start putting them together in a decision. 
+## Create a test case for each rule group on its own. 
+ If you make sure that each rule group is giving the proper results on its own you will have less headaches when you start putting them together in a decision. [[Ruleset Test Cases]]
 
 ## Create a test case for every rule in your rule group. 
 That’s the only way you can be sure it’s fully tested. You can usually do this by entering multiple test data entities in a single test. 
@@ -133,8 +133,8 @@ You can always drill down into the subdecision to see more details.
 
 ![image](https://user-images.githubusercontent.com/75703354/190715721-bc8e8eff-44d5-451e-971f-42f535b9005c.png)
 
-## Create test cases for the entire decision. [[Decision Test cases]]
-If you have already thoroughly tested the individual rule groups this step should be fairly easy. 
+## Create test cases for the entire decision. 
+If you have already thoroughly tested the individual rule groups this step should be fairly easy. [[Decision Test cases]]
 At this point you are more concerned with the interaction of the rule sheets than their individual behavior.
 If the decision is particularly complex it can be helpful to develop additional rule groups whose purpose is to provide a cross check on the other rule groups. 
 One example of this is a ruleset/decision table that cross checks totals of records processed. 
