@@ -95,16 +95,16 @@ If the source of the rules is actual code then you can also copy that into the r
 ## Enter the natural language for each condition and action in the rule statement 
 Initially you don’t need any special syntax here – the important thing is to capture the intent of the rule regardless of what data or attributes might later be used to implement it. Natural language expressions in multiple language can be entered.
 
-## Enter an expression that implements each of the natural language statements
+## Enter an expression that implements each of the natural language statements [[Decision Table Expressions]]
 There are usually many different ways to implement a particular business intent. 
 Ideally try to find an implementation that mirrors the structure of the English rule statement.
 Users can toggle between their preferred natural language version and the technical implementation.
 
-## Check the rules for ambiguity
+## Check the rules for ambiguity [[Ambiguity Checker]]
 Fix any ambiguities by making the rules more specific. Avoid the temptation to use the override or priority mechanism – 
 it’s just too hard to see what’s happening if you do that.
 
-## Check the rules for completeness. 
+## Check the rules for completeness [[Completeness Checker]]
 Add any required missing rules. 
 Even if you don’t care about those missing cases sometimes it’s helpful for the rules to explicitly say so just to avoid any misunderstanding. 
 You may find that the completeness checker adds a lot of extra rules to deal with null values. 
@@ -113,7 +113,7 @@ But a better approach is to create a validation rule group at the beginning of t
 If it’s not then there may be no point in trying to execute the rest of the rules. 
 If null is a valid value the rules need to deal with then handle that in the rule group that deals with it.
 
-## Create a test group for each rule group on its own.
+## Create a test case for each rule group on its own. [[Ruleset Test Cases]]
  If you make sure that each rule group is giving the proper results on its own you will have less headaches when you start putting them together in a decision. 
 
 ## Create a test case for every rule in your rule group. 
@@ -121,9 +121,11 @@ That’s the only way you can be sure it’s fully tested. You can usually do th
 Sometimes you need multiple tests. For example to test the case where there is no input at all you will need a separate test.
 
 ## Once rule groups are created and tested you can start assembling them into decisions. 
-BizVR will do this automatically based on the dependencies. If rulesets are not connecting as you want check to make sure that the output of one ruleset  is tested by the other.
+BizVR will do this automatically based on the dependencies. If your rulesets are not connecting as you want, check to make sure that the output of one ruleset is actually tested by the other.
+
 You could just put all the rulesets into one very big decision diagram.
-But in general it’s better to group related rulesets into subdecisions. This allows those subdecisions to be used as independent decisions or subdecisions in many different business decisions. An example of this might be a decision that gets a credit score from each of the major bureaus and creates a suitable aggregate.
+
+But in general it’s better to group related rulesets into subdecisions. This allows those subdecisions to be used as independent decisions components of many different business decisions. An example of this might be a decision that gets a credit score from each of the major bureaus and creates a suitable aggregate. [[Subdecisions]]
 
 ![image](https://user-images.githubusercontent.com/75703354/190718311-d16a671d-80bc-4787-87b0-828962543914.png)
 
@@ -131,7 +133,7 @@ You can always drill down into the subdecision to see more details.
 
 ![image](https://user-images.githubusercontent.com/75703354/190715721-bc8e8eff-44d5-451e-971f-42f535b9005c.png)
 
-## Create test cases for the entire rule flow. 
+## Create test cases for the entire decision. [[Decision Test cases]]
 If you have already thoroughly tested the individual rule groups this step should be fairly easy. 
 At this point you are more concerned with the interaction of the rule sheets than their individual behavior.
 If the decision is particularly complex it can be helpful to develop additional rule groups whose purpose is to provide a cross check on the other rule groups. 
