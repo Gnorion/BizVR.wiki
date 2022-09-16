@@ -73,7 +73,7 @@ Up to this point we have not needed to define a formal vocabulary. We just used 
 *	type of coverage (medical, content)
 
 ## Develop a formal vocabulary that defines the business objects, factors, attributes and types
-This could be done with a UML diagram
+This could be done with a UML diagram or using [BizCOD](https://github.com/AionNext/BizCod/wiki/Data)
 
 ## Define the relationships between the various business objects
 Customers can have one or more properties. Properties can have one or more coverage. 
