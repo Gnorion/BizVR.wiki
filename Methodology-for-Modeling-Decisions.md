@@ -27,7 +27,9 @@ This can be represented in BizVR as
 
 The grey box in the middle is a single decision table. Clicking on it will reveal the details of that set of rules:
 
-![image](https://user-images.githubusercontent.com/75703354/190559629-3432ba88-f4c8-45d6-b7aa-5f9b6903846f.png)
+![image](https://user-images.githubusercontent.com/75703354/190695487-ecdb2ebc-5952-4574-9788-87f592cbb888.png)
+
+_Note: This table does not yet cover all possiblilities_. A later _validation_ step will address completeness and consistency
 
 The left column represents the data elements being tested (financial, property, coverage) or set (risk)
 The other columns each represent a distinct rule that covers a particular combination of data values being tested and the value of the result to be set
@@ -37,22 +39,26 @@ Further they may know:
 *	Property risk is based on type of construction, age, value and prior losses
 *	Coverage risk is based on the type of peril and the coverage required
 
-Additional tables can then be created to determine each of the main factors
+Additional tables can then be created to determine each of the main factors:
+![image](https://user-images.githubusercontent.com/75703354/190692821-f1141806-b425-417b-9a14-8c241421a3cd.png)
 
-These factors might end up being sub-decisions in their own right.
+_Note: The connecting arrows that show dependencies are inserted automatically_
 
 ## List in English the rule statements that make the decision 
 Example:
-Customer Rules
+Customer Rules (not necessarily complete or consistent)
 *	Customers with more than one bankruptcy are poor risk
 *	Customers with one bankruptcy who have been in business for less than 5 years and have lived at their current address for less than 5 years are poor risk
 *	Customers with one bankruptcy but more than 5 years in business or at current address are average risk
-*	Customers with no bankruptcies are considered excellent risk
-Property Rules
-Coverage Rules
+*	Customers with no bankruptcies and credit score over 700 are considered excellent risk
+
+This can be respresented in decision table form as:
+![image](https://user-images.githubusercontent.com/75703354/190698122-76036c4a-ceb2-4ffa-9bdf-f853d6f1a783.png)
+
+Property Rules and Coverage Rules would be listed similarly.
 
 ## Identify the business objects, attributes and data types of these factors.
-
+Up to this point we have not needed to define a formal vocabulary. We just used informal labels and this works fine during the early stages of design. We can concentrate on defining a solution to the problem without getting lost in technical detail. But at some point we will need to define all the data elements that are used by the rules.
 ### Customer has 
 *	number of bankruptcies (which might be retrieved from a credit report), 
 *	years in business and
