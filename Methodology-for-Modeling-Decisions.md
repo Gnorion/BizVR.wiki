@@ -123,21 +123,20 @@ Sometimes you need multiple tests. For example to test the case where there is n
 ## Once rule groups are created and tested you can start assembling them into decisions. 
 BizVR will do this automatically based on the dependencies. If rulesets are not connecting as you want check to make sure that the output of one ruleset  is tested by the other.
 You could just put all the rulesets into one very big decision diagram.
-But in general it’s better to group related rulesets into subdecisions. This allows those subdecisions to be used as independent decisions or subdecisions in many different business decisions. An example of this might be a decision that gets a credit score from each of tghe major bureaus and creates a suitable aggregate.
-![image](https://user-images.githubusercontent.com/75703354/190715721-bc8e8eff-44d5-451e-971f-42f535b9005c.png)
-
-You can always drill down from the top level decision into the lower level details.
+But in general it’s better to group related rulesets into subdecisions. This allows those subdecisions to be used as independent decisions or subdecisions in many different business decisions. An example of this might be a decision that gets a credit score from each of the major bureaus and creates a suitable aggregate.
 
 ![image](https://user-images.githubusercontent.com/75703354/190718311-d16a671d-80bc-4787-87b0-828962543914.png)
 
-It can be helpful to color code the various element of a decision or duleset to aid in understanding
+You can always drill down into the subdecision to see more details.
+
+![image](https://user-images.githubusercontent.com/75703354/190715721-bc8e8eff-44d5-451e-971f-42f535b9005c.png)
 
 ## Create test cases for the entire rule flow. 
 If you have already thoroughly tested the individual rule groups this step should be fairly easy. 
 At this point you are more concerned with the interaction of the rule sheets than their individual behavior.
-If the ruleflow is particularly complex it can be helpful to develop additional rule groups whose purpose is to provide a cross check on the other rule groups. 
-One example of this is a ruleset that cross checks totals of records processed. 
-Another example is a ruleset that check to make sure that all rules have been tested by at least one test case.
+If the decision is particularly complex it can be helpful to develop additional rule groups whose purpose is to provide a cross check on the other rule groups. 
+One example of this is a ruleset/decision table that cross checks totals of records processed. 
+Another example is a ruleset/decision table that check to make sure that all rules have been tested by at least one test case.
 
 
 ## MEP Thoughts 2021
