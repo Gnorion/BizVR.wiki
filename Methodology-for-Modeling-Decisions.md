@@ -47,10 +47,10 @@ _Note: The connecting arrows that show dependencies are inserted automatically_
 ## List in English the rule statements that make the decision 
 Example:
 Customer Rules (not necessarily complete or consistent)
-*	Customers with more than one bankruptcy are poor risk
-*	Customers with one bankruptcy who have been in business for less than 5 years and have lived at their current address for less than 5 years are poor risk
-*	Customers with one bankruptcy but more than 5 years in business or at current address are average risk
-*	Customers with no bankruptcies and credit score over 700 are considered excellent risk
+*	Customers with more than one bankruptcy are poor risk (rule 1)
+*	Customers with one bankruptcy who have been in business for less than 5 years and have lived at their current address for less than 5 years are poor risk (rule 2)
+*	Customers with one bankruptcy but more than 5 years in business or at current address are average risk (rules 3 and 4)
+*	Customers with no bankruptcies and credit score over 700 are considered excellent risk (rule 5)
 
 This can be respresented in decision table form as:
 ![image](https://user-images.githubusercontent.com/75703354/190698122-76036c4a-ceb2-4ffa-9bdf-f853d6f1a783.png)
