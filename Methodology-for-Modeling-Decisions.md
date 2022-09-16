@@ -1,30 +1,43 @@
 # Methodology for Modeling Decisions
 
 ## Identify the decision being made.
-At the most general level a decision looks like this
+At the most general level every decision looks like this
 
 ![image](https://user-images.githubusercontent.com/75703354/190557083-8243c41c-24cf-4e5e-be7f-cc58151ec03f.png)
 
-It transforms a set of inputs into a set of outputs.
-It may be implement using decision Tables (BizVR) or code such as [BizCOD](https://github.com/AionNext/BizCod/wiki)) or 
+It transforms a set of inputs into a set of outputs. In general a decision is side effect free. The task of implementing side effects falls on the entity that invokes the decision.
+A decision may be implemented using decision Tables (BizVR) or procedural code such as [BizCOD](https://github.com/AionNext/BizCod/wiki)) or other tools such as decision trees and deep learning. 
 
-A **decision** is *one or more rules* that may be organised into a number of **rule groups** 
-
-
-
-A **decision** may use procedural logic or inferencing logic or a combination. A decision can also use deep learning.
+A **decision** is *one or more rules* that may be organised into a number of **rule groups** for convenience.
 
 **Rule Groups** are also called **rulesets**, **decision tables** or **rule methods**
 
-Some examples of decisions:
-* Determine the overall insurance risk and annual premium for a property
+An example of a decision:
+* Determine the overall insurance risk for a property
 
 ## Identify the factors that affect the decision. 
-For example:
-*	Insurance risk pricing tier is based on three factors: The customer risk, the property risk and the coverage risk.
+For example, the business insurance underwriter may know that the insurance risk is based on three factors: 
+* The customer risk
+* The property risk
+* The coverage risk
+
+This can be represented in BizVR as 
+
+![image](https://user-images.githubusercontent.com/75703354/190559378-22bae6ea-a4ab-4bba-9a71-07b541c9381c.png)
+
+The grey box in the middle is a single decision table. Clicking on it will reveal the details of that set of rules:
+
+![image](https://user-images.githubusercontent.com/75703354/190559629-3432ba88-f4c8-45d6-b7aa-5f9b6903846f.png)
+
+The left column represents the data elements being tested (financial, property, coverage) or set (risk)
+The other columns each represent a distinct rule that covers a particular combination of data values being tested and the value of the result to be set
+
+Further they may know:
 *	Customer risk is based on customer bankruptcies, years at current address and years in business.
 *	Property risk is based on type of construction, age, value and prior losses
 *	Coverage risk is based on the type of peril and the coverage required
+
+Additional tables can then be created to determine each of the main factors
 
 These factors might end up being sub-decisions in their own right.
 
@@ -43,15 +56,15 @@ Coverage Rules
 ### Customer has 
 *	number of bankruptcies (which might be retrieved from a credit report), 
 *	years in business and
-*	 years at current address (as reported on the application form)
+*	years at current address (as reported on the application form)
 ### Property has
-*	has type of construction (Brick, Sticks, Straw), 
+*	type of construction (Brick, Sticks, Straw), 
 *	year of construction (from which age is determined), 
 *	value (based on latest Zillow reports) and
-*	 total amount of prior claimed losses (either reported by new customers or obtained from the database for existing customers)
+*	total amount of prior claimed losses (either reported by new customers or obtained from the database for existing customers)
 ### Coverage has
-*	Type of  peril (wolf attack, wind)
-*	Type of coverage (medical, content)
+*	type of  peril (wolf attack, wind)
+*	type of coverage (medical, content)
 
 ## Develop a formal vocabulary that defines the business objects, factors, attributes and types
 This could be done with a UML diagram
