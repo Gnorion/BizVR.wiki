@@ -1,4 +1,5 @@
 # Decision Trees
+QUESTION: Do we want to provide a mechanism for defining and processing decision trees?
 
 ![image](https://user-images.githubusercontent.com/75703354/190879451-58b1fe88-9821-45fc-9b65-3ce049fac297.png) 
 
