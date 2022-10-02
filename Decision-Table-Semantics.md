@@ -2,8 +2,8 @@
 
 ## condition
 Any expression that returns a value.  
-The value is what is tested by each of the rule columns
-This can be a single value or a set of values
+The value is what is tested by each of the rule columns.
+This can be a single value or a set of values.
 ### Examples:
 Cell Content|description
 -|-
