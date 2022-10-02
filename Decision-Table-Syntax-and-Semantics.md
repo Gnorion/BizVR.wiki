@@ -1,4 +1,6 @@
 # Decision Table Syntax and Semantics
+[[semantics]]
+[[expressions]]
 The generic structure of a decision table is this:
 
 ![image](https://user-images.githubusercontent.com/75703354/193431191-4e7dcf33-0bbd-49e2-b25c-156a9a29fa20.png)
