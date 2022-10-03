@@ -1,6 +1,6 @@
 # Decision Views
 Real world decision tables can get very complex. 
-The question is how to better manage the complexity of the enterprise decision model. Thus the notion of the Decision Model View. 
+The question is how to better manage the complexity of the enterprise decision model. Decision Model Views may help. 
 
 A View is like looking at the Decision Model through a filter, just as one may look at a complex database through the filter of a SQL View to focus on just the data that is of interest at a given time. 
 
