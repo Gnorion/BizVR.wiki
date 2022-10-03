@@ -14,3 +14,4 @@ if gender=male and skydiver=yes then risk is high
 if gender=male and skydiver=no and age>=35 then risk is medium
 ```
 etc
+But since males don't get pregnant we might consider dividing the single table into one for males and one for females to avoid irrelevant conditions in each.
