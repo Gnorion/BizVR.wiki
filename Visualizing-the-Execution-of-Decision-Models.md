@@ -12,5 +12,5 @@ During execution (in the BizVR environment) we could visualize the progress by c
 * yellow: currently active but no actions taken yet
 * yellow/green: currently active with some actions taken
 * green: completed with some actions taken
-* red: executed by no rules applies
+* red: executed but no rules applies
 
