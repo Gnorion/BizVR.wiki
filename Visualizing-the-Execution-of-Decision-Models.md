@@ -20,6 +20,7 @@ Suppose the input data was
 * customer.risk=medium
 * property.risk=low
 * coverage.risk=low
+
 The following cells would light up green
 
 ![image](https://user-images.githubusercontent.com/75703354/193958304-6487ce79-ede6-4a12-b31a-d76ee28f285d.png)
