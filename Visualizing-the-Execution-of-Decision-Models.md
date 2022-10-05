@@ -14,3 +14,16 @@ During execution (in the BizVR environment) we could visualize the progress by c
 * green: completed with some actions taken
 * red: executed but no rules applies
 
+You can drill down into individual decision tables to visualize the behavior
+
+Suppose the input data was 
+* customer.risk=medium
+* property.risk=low
+* coverage.risk=low
+The following cells would light up green
+
+![image](https://user-images.githubusercontent.com/75703354/193958304-6487ce79-ede6-4a12-b31a-d76ee28f285d.png)
+
+The result would be
+* policy.risk=medium
+
