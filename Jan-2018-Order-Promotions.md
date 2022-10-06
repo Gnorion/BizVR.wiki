@@ -14,4 +14,14 @@ Let’s suppose 1108 is coffee and 2639 is tea.
 
 Then a simple rule sheet might look like this:
 
-![image](https://user-images.githubusercontent.com/75703354/193983170-0d2260e4-08f0-4ba6-926d-fa1481e01b56.png)
+# BizVR Solution
+
+![image](https://user-images.githubusercontent.com/75703354/194162329-99b83b5c-e990-429a-ac25-561d13281691.png)
+
+# Adding More Rules
+If we wanted to restrict the discount to retail customers ordering online between 2018/1/1 and 2018/12/31 we could add filters:
+
+![image](https://user-images.githubusercontent.com/75703354/194167873-276370b3-0e13-4756-86d6-6dedddf3db38.png)
+
+
+
