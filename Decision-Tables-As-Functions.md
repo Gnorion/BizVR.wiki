@@ -11,7 +11,7 @@ The following restrictions apply
 
 The arguments may be used as conditions on their own or may be combined into more complex expressions:
 
-![image](https://user-images.githubusercontent.com/75703354/196008172-00b6fc9b-a110-4ee8-96e8-6c13824ee096.png)
+![image](https://user-images.githubusercontent.com/75703354/196009975-41ec210b-a16b-4768-b9a2-f53274b52b2b.png)
 
 Such a function may then be used in the condition (or action of another rule)
 
