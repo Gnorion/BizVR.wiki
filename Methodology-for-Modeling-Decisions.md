@@ -76,8 +76,8 @@ Up to this point we have not needed to define a formal vocabulary. We just used 
 This could be done with a UML diagram or using [BizCOD Data Modeling](https://github.com/AionNext/BizCod/wiki/Data)
 
 ## Define the relationships between the various business objects
-Customers can have one or more properties. Properties can have one or more coverage. 
-These are typically expressed as collections, array, list, sets. In databases this may be done with primary and foreign keys in a relational database or with embedded data in a non-relational database.
+Customers can have one or more property. Properties can have one or more coverage. 
+These are typically expressed as collections, array, list, sets. In relational databases this may be done with primary and foreign keys or in a non-relational database with embedded data- for example json.
 
 ## Identify the sequence of steps involved in making the decision
  This may be defined in the decision diagram which is generated automatically as you add rulesets based on the dependencies between them. 
@@ -85,10 +85,10 @@ These are typically expressed as collections, array, list, sets. In databases th
 
 ## Group the rules into rule groups. 
 Typically all the rules that set the value of a given attribute will be in the same rule group (ruleset or decision table) though that is not a requirement. 
-But putting them ion one place makes in easier see all the logic in one place. The validator will still check the rules for completeness and ambiguity even if they are in different. 
+But putting them ion one place makes in easier see all the logic in one place. The validator will still check the rules for completeness and ambiguity even if they are in different rulesets. 
 
 ## Enter all of the English rule statements that apply to each rule group. 
-Initially these will be plain English statements. And should be independent of whether they may later be modeled as rules or decision tables.
+Initially these can be plain English statements. And should be independent of whether they may later be modeled as rules or decision tables.
 Later you may find it helpful to supplement these with actual values that occur during execution. 
 If the source of the rules is actual code then you can also copy that into the rule statements as a reference.
 
