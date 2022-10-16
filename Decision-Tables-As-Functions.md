@@ -16,3 +16,8 @@ The arguments may be used as conditions on their own or may be combined into mor
 Such a function may then be used in the condition (or action of another rule)
 
 ![image](https://user-images.githubusercontent.com/75703354/196008343-5eedb027-a785-4220-bd56-0363a83331e2.png)
+
+![image](https://user-images.githubusercontent.com/75703354/196058604-9e71c358-320c-4cf3-a11d-1a915f008fa0.png)
+
+![image](https://user-images.githubusercontent.com/75703354/196058635-5a0747e2-b835-41c7-93b5-750a04c3b46b.png)
+
