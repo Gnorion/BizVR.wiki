@@ -6,3 +6,5 @@ Semantic indexing for documents introduces an index type that can make use of in
 https://docs.oracle.com/cd/E11882_01/appdev.112/e25609/indexing_for_docs.htm#RDFRM99921
 
 ![image](https://user-images.githubusercontent.com/75703354/196306959-6f48ddb9-6106-4a8d-9813-06ba10db9b68.png)
+
+https://www.w3.org/2001/11/13-RDF-Query-Rules/terms#what
