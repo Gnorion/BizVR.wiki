@@ -1,6 +1,6 @@
 * [Home](https://github.com/AionNext/BizVR/wiki)
-* [DM Community Challenges](https://github.com/AionNext/BizVR/wiki/Decision-Management-Community-Rule-Modeling-Challenge-Problems)
-* [Jan-2018-Order-Promotions](https://github.com/AionNext/BizVR/wiki/Jan-2018-Order-Promotions)
+* [DM Community Challenges](https://github.com/AionNext/BizVR/wiki/Decision-Management-Community-Rule-Modeling-Challenge-Problems) List of challenge problems
+* [Jan-2018-Order-Promotions](https://github.com/AionNext/BizVR/wiki/Jan-2018-Order-Promotions) Determine discount on orders
 ***
 * [Decision-Model-Structure](https://github.com/AionNext/BizVR/wiki/Decision-Model-Structure)
 * [Decision-Table-Semantics](https://github.com/AionNext/BizVR/wiki/Decision-Table-Semantics)
