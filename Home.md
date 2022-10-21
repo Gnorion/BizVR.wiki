@@ -1,3 +1,4 @@
+[Index](https://github.com/AionNext/BizVR/wiki/INDEX)
 # BizVR Business Language
 ![image](https://user-images.githubusercontent.com/75703354/193663811-c6b3d557-cfe4-4a68-966f-b7b3e87202ed.png)
 
