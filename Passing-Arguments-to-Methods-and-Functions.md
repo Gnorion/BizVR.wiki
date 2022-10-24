@@ -1,4 +1,4 @@
-# Passing Arguments to Methods of Functions
+# Passing Arguments to Methods and Functions
 
 When passing arguments to a function or method there are two alternatives: Positional or Keyword.
 1. Positional - the values of the arguments must be passed in exactly the right order as comma separated values. That order must match the declaration of the function or method. Any arguments not being passed in must still use ,, placeholders to preserve the order
