@@ -14,5 +14,8 @@ You then have to define the method "new" that takes these positional arguments, 
 How do you know what the correct order is?
 What if you now want to set the gender with `PERSON.new('Joe','male',45,'456-23-5678')`
 
+[Example of the "new" class method defined as a decision table](https://github.com/AionNext/BizVR/wiki/Decision-Tables-as-Class-Methods)
+
 ### Keyword Approach - arguments are passed along with their name
 `PERSON.new(name='Joe',gender='male',age=45,ssn='456-23-5678')`
+In this case there is no need to define a special method. The built in "new" method is entirely generic and just needs the appropriate keyword-value pairs supplied.
