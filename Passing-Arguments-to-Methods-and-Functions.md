@@ -9,10 +9,10 @@ Suppose we have a class PERSON with the following attributes name, gender, citiz
 How would we create a new instance of the PERSON class and populate its attributes
 
 ### Positional Approach - arguments are comma separated values
-PERSON.new('Joe',45,'456-23-5678')
+`PERSON.new('Joe',45,'456-23-5678')`
 You then have to define the method "new" that takes these positional arguments, creates a new instance and then populates each of the attributes
 How do you know what the correct order is?
-What if you now want to set the gender with PERSON.new('Joe','male',45,'456-23-5678')
+What if you now want to set the gender with `PERSON.new('Joe','male',45,'456-23-5678')`
 
 ### Keyword Approach - arguments are passed along with their name
-PERSON.new(name='Joe',gender='male',age=45,ssn='456-23-5678')
+`PERSON.new(name='Joe',gender='male',age=45,ssn='456-23-5678')`
