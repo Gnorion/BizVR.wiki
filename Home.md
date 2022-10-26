@@ -21,11 +21,11 @@ The big differences are:
 Feature|BizVR|BizCOD|BizOnt|BizGraph
 -|-|-|-|-
 Intended User|Business (and programmers)|Programmers|Both|Both|
-Intended Use|Business decisions|Any kind of programming|Defining the meaning of the data|Showing the relationships between things
+Intended Use|Modeling Business Decisions|Any kind of programming|Defining the meaning of the data|Showing the relationships between things
 Execution Method|Inferencing|Procedural|n/a|n/a
 Execution Control|Automatic|Programmer specifies the execution sequence in code
 Modeling Paradigm|Formatted Decision tables |Free form programmatic Code|Diagram or Code|Graph
-Example|Similar to creating a spreadsheet|Similar to writing an essay|Similar to creating a UML model|Network Diagram
+Example|Similar to creating a spreadsheet|Similar to writing an essay|Similar to creating a UML model|Similar to creating a network diagram
 Validation|Automatic|Manual|Automatic|
 Learning Time|hours|days|hours|hours
 Layout|Tabular - fill in cells in a table|Textual - write everything out in a document|Graphical or textual|Graphical
@@ -37,6 +37,8 @@ Functions|Defined as decision tables|Defined in Code
 Abstract Functions|Can be specified as Decision tables|Can be specified in code
 Recursion|Decision tables can be recursive|Code can be recursive
 Inheritance|Decision Tables can be specialized|Methods and Functions can be specialized in code|Inheritance can be specified in the Ontology
+Similar Tools|Corticon|Java, Haskell|Protege,OWL|Stardog, GraphDB, ArangoDB
+
 
 
 # Introduction
