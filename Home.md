@@ -18,19 +18,24 @@ BizVR uses Decision Tables to represent logic and therefore does not require a p
 Many of the concepts and much of the syntax is common to both environments.
 
 The big differences are:
-Feature|BizVR|BizCOD
--|-|-
-Intended User|Business (and programmers)|Programmers
-Intended Use|Business decisions|Any kind of programming
-Execution Method|Inferencing|Procedural
+Feature|BizVR|BizCOD|BizOnt|BizGraph
+-|-|-|-|-
+Intended User|Business (and programmers)|Programmers|Both|Both|
+Intended Use|Business decisions|Any kind of programming|Defining the meaning of the data|Showing the relationships between things
+Execution Method|Inferencing|Procedural|n/a|n/a
 Execution Control|Automatic|Programmer specifies the execution sequence in code
-Modeling Paradigm|Decision tables |Code
-Example|Similar to creating a spreadsheet|Similar to writing an essay
-Validation|Automatic|Manual
-Learning Time|hours|days
-Layout|Tabular - fill in cells in a table|Textual - write everything out in a document
+Modeling Paradigm|Formatted Decision tables |Free form programmatic Code|Diagram or Code|Graph
+Example|Similar to creating a spreadsheet|Similar to writing an essay|Similar to creating a UML model|Network Diagram
+Validation|Automatic|Manual|Automatic|
+Learning Time|hours|days|hours|hours
+Layout|Tabular - fill in cells in a table|Textual - write everything out in a document|Graphical or textual|Graphical
 Appearance|Consistent layout for all problems|Layouts can vary for each problem
-Interaction|Tables can invoke code|Code can invoke Tables
+Interaction|Tables can invoke code|Code can invoke tables|Tables and code refer to Ontology|Tables and Code can traverse graph
+Methods|Defined as decision tables|Defined in Code
+Functions|Defined as decision tables|Defined in Code
+Abstract Functions|Can be specified as Decision tables|Can be specified in code
+Recursion|Decision tables can be recursive|Code can be recursive
+Inheritance|Decision Tables can be specialized|Methods and Functions can be specialized in code|Inheritance can be specified in the Ontology
 
 
 # Introduction
