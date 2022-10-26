@@ -17,10 +17,13 @@ Then each rule that references p will be applied to every p in the collection.
 
 ![image](https://user-images.githubusercontent.com/75703354/197916773-8dec525e-8255-4062-bf54-0495503c6d10.png)
 
-* Example 3 The DT sees two different subsets of PERSONS and has rules for dealing with both.
+* Example 3 The DT sees two different subsets of PERSONS and has rules for dealing with both. This requires that BOTH subsets be non-empty
 
 ![image](https://user-images.githubusercontent.com/75703354/197917764-151bd797-ee87-44bd-9304-9421c67bfb8b.png)
 
+* Example 4 The DT sees two subsets either of which could be empty
+
+![image](https://user-images.githubusercontent.com/75703354/197919472-72cf0411-dcc1-4d83-ac09-b57d66b70155.png)
 
 
 
