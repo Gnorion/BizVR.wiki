@@ -5,6 +5,7 @@ It is possible to create a decision where all the decision tables are pure funct
 * The output is specified as a function. 
 * The value will be returned from that function.
 * Functions can safely be executed in parallel
+* Evaluation starts at the output function and works backwards through the other function calls
 
 ![image](https://user-images.githubusercontent.com/116698180/198858864-c5e2a65b-b3c0-484a-ac4e-f6c3b4fc3656.png)
 
