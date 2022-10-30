@@ -1,7 +1,7 @@
 # Decisions as Pure Functions (no side effects)
 It is possible to create a decision where all the decision tables are pure functions
 
-[[Example of Decisions As Functions]]
+[[Example of a Decision Using Functions]]
 
 * No assignment statements are used 
 * The decision is entirely side-effect free
