@@ -1,5 +1,8 @@
 # Decisions as Pure Functions (no side effects)
 It is possible to create a decision where all the decision tables are pure functions
+
+[[Example of Decisions As Functions]]
+
 * No assignment statements are used 
 * The decision is entirely side-effect free
 * The output is specified as a function of the inputs 
@@ -7,6 +10,8 @@ It is possible to create a decision where all the decision tables are pure funct
 * Functions can safely be executed in parallel
 * Evaluation starts at the output function and works backwards through the other function calls
 * The only named values are the inputs
+
+
 
 ![image](https://user-images.githubusercontent.com/116698180/198886602-8eee134b-7f76-433e-b65a-9497302f88fe.png)
 
