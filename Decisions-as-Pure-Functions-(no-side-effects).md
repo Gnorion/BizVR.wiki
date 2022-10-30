@@ -24,5 +24,15 @@ Function h(y) is defined as a decision table looks like this:
 
 ![image](https://user-images.githubusercontent.com/116698180/198858911-795bc83b-adf4-40f1-bdca-af479f234e00.png)
 
+# Validation
+The validator also works when decision tables are defined this way.
 
+For example it identifies these missing rules in the various functions
+
+MISSING RULES
+if y in(1..2) then result not specified in ruleset h(y) (RS202)
+if y<1 then result not specified in ruleset h(y) (RS202)
+if y>2 then result not specified in ruleset h(y) (RS202)
+if g(x)='g1' and h(y)='h2' then result not specified in ruleset f(x,y) (RS200)
+if g(x)='g2' and h(y)='h1' then result not specified in ruleset f(x,y) (RS200)",
 
