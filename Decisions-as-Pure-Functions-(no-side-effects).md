@@ -10,7 +10,7 @@ It is possible to create a decision where all the decision tables are pure funct
 
 ![image](https://user-images.githubusercontent.com/116698180/198858864-c5e2a65b-b3c0-484a-ac4e-f6c3b4fc3656.png)
 
-
+The inputs x and y could be values, objects or collections
 
 The function f(x,y) defined as a decision table might look like this:
 
