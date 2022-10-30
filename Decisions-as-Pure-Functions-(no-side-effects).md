@@ -8,23 +8,23 @@ It is possible to create a decision where all the decision tables are pure funct
 * Evaluation starts at the output function and works backwards through the other function calls
 * The only named values are the inputs
 
-![image](https://user-images.githubusercontent.com/116698180/198858864-c5e2a65b-b3c0-484a-ac4e-f6c3b4fc3656.png)
+![image](https://user-images.githubusercontent.com/116698180/198886602-8eee134b-7f76-433e-b65a-9497302f88fe.png)
 
 The inputs x and y could be values, objects or collections
 
 ## Function f(x,y) defined as a decision table:
 
-![image](https://user-images.githubusercontent.com/116698180/198858889-91217469-2342-4b98-ab57-bcaaea0ff084.png)
+![image](https://user-images.githubusercontent.com/116698180/198886382-9be4ff7e-3168-4e54-a9ea-b8c822401629.png)
 
 Instead of referring to variable names in the conditions it makes further calls to two functions g(x) and h(y) that will return values.
 
 ## Function g(x) defined as a decision table:
 
-![image](https://user-images.githubusercontent.com/116698180/198858902-6be52472-75fd-467e-b76e-d587119ff9b9.png)
+![image](https://user-images.githubusercontent.com/116698180/198886414-cbf03eca-99a1-4553-9e55-b873b440e47b.png)
 
 ## Function h(y) defined as a decision table:
 
-![image](https://user-images.githubusercontent.com/116698180/198858911-795bc83b-adf4-40f1-bdca-af479f234e00.png)
+![image](https://user-images.githubusercontent.com/116698180/198886431-ed307e49-6368-46f9-b0db-8f594f6f4059.png)
 
 ## Validation
 The validator also works when decision tables are defined this way.
@@ -38,3 +38,5 @@ MISSING RULES
 1. if g(x)='g1' and h(y)='h2' then result not specified in ruleset f(x,y) (RS200)
 1. if g(x)='g2' and h(y)='h1' then result not specified in ruleset f(x,y) (RS200)",
 
+# Using Instance Methods
+![image](https://user-images.githubusercontent.com/116698180/198886254-757b41f5-35c7-4565-9c54-e6d7bd631fae.png)
