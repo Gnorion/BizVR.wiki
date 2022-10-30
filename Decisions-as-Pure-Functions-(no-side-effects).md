@@ -1,8 +1,10 @@
 # Decisions as Pure Functions (no side effects)
 It is possible to create a decision where all the decision tables are pure functions
-* No assignment statements are used so the decision is entirely side-effect free.
+* No assignment statements are used 
+* The decision is entirely side-effect free.
 * The output is specified as a function. 
 * The value will be returned from that function.
+* Functions can safely be executed in parallel
 
 ![image](https://user-images.githubusercontent.com/116698180/198858864-c5e2a65b-b3c0-484a-ac4e-f6c3b4fc3656.png)
 
