@@ -11,7 +11,7 @@ It is possible to create a decision where all the decision tables are pure funct
 
 
 
-The function f(x,y) defined as a decision table would look like this:
+The function f(x,y) defined as a decision table might look like this:
 
 ![image](https://user-images.githubusercontent.com/116698180/198858889-91217469-2342-4b98-ab57-bcaaea0ff084.png)
 
