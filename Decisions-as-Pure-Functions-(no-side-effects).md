@@ -12,21 +12,21 @@ It is possible to create a decision where all the decision tables are pure funct
 
 The inputs x and y could be values, objects or collections
 
-The function f(x,y) defined as a decision table might look like this:
+## Function f(x,y) defined as a decision table:
 
 ![image](https://user-images.githubusercontent.com/116698180/198858889-91217469-2342-4b98-ab57-bcaaea0ff084.png)
 
 Instead of referring to variable names in the conditions it makes further calls to two functions g(x) and h(y) that will return values.
 
-Function g(x) is defined as a decision table looks like this:
+## Function g(x) defined as a decision table:
 
 ![image](https://user-images.githubusercontent.com/116698180/198858902-6be52472-75fd-467e-b76e-d587119ff9b9.png)
 
-Function h(y) is defined as a decision table looks like this:
+## Function h(y) defined as a decision table:
 
 ![image](https://user-images.githubusercontent.com/116698180/198858911-795bc83b-adf4-40f1-bdca-af479f234e00.png)
 
-# Validation
+## Validation
 The validator also works when decision tables are defined this way.
 
 For example it identifies these missing rules in the various functions
