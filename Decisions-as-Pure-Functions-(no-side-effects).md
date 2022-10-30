@@ -1,4 +1,5 @@
-# Decisions as Pure Functions (no side effects)It is possible to create a decision where all the decision tables are pure functions
+# Decisions as Pure Functions (no side effects)
+It is possible to create a decision where all the decision tables are pure functions
 No assignment statements are used so the decision is entirely side-effect free.
 
 ![image](https://user-images.githubusercontent.com/116698180/198858864-c5e2a65b-b3c0-484a-ac4e-f6c3b4fc3656.png)
