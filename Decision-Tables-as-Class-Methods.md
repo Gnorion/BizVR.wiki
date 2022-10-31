@@ -17,3 +17,5 @@ However, in BizVR there is a much simpler way to do this. You don;t need to crea
 By specifying keywords for the values you want to set you can populate any or all of the attributes of the class. 
 
 If you define your own method then it has to have positional arguments for everything you want to set.
+
+NOTE: parentheses are always required for method calls even if there are no arguments passed in. eg PERSON.new() would create an instance of PERSON but with none of its properties set.
