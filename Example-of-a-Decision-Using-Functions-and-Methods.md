@@ -2,11 +2,11 @@
 
 
 
-![image](https://user-images.githubusercontent.com/116698180/198903916-7ff7ea87-20c9-4cdf-a51b-f0e3adf8b52e.png)
+![image](https://user-images.githubusercontent.com/116698180/199054951-7f5534ce-5f86-4bae-b1be-a61e1f6af5e1.png)
 ## Main Decision Table - Determines Tax
 ![image](https://user-images.githubusercontent.com/116698180/198904160-77105068-ef6d-4128-906f-d3fbb9c1625c.png)
 ## Function to Determine Price
-![image](https://user-images.githubusercontent.com/116698180/198904091-4cc5e0b0-231a-4f0c-ab29-a17030efa8e9.png)
+![image](https://user-images.githubusercontent.com/116698180/199055289-97187ec2-1909-4662-b809-496bed3b1882.png)
 ## Method to Determine Size
-![image](https://user-images.githubusercontent.com/116698180/198904138-25ef74c4-9797-49e7-a91f-06e7480e7305.png)
+![image](https://user-images.githubusercontent.com/116698180/199055631-f58334fa-f9b8-43a2-b24f-31b8915c7f6a.png)
 
