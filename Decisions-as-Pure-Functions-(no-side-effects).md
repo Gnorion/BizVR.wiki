@@ -1,7 +1,7 @@
 # Decisions as Pure Functions (no side effects)
 It is possible to create a decision where all the decision tables are pure functions
 
-[[Example of a Decision Using Functions]]
+[[Example of a Decision Using Functions and Methods]]
 
 * No assignment statements are used 
 * The decision is entirely side-effect free
@@ -44,4 +44,4 @@ MISSING RULES
 1. if g(x)='g2' and h(y)='h1' then result not specified in ruleset f(x,y) (RS200)",
 
 # Using Instance Methods
-![image](https://user-images.githubusercontent.com/116698180/198886254-757b41f5-35c7-4565-9c54-e6d7bd631fae.png)
+![image](https://user-images.githubusercontent.com/116698180/199062549-fcd60494-f488-4a34-a418-3922bef3b67d.png)
