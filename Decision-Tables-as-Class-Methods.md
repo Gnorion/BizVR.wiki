@@ -11,7 +11,7 @@ This can be invoked in the action of another decision tables as follows:
 
 This is similar to how a programmer might define the "new" method.
 
-However, in BizVR there is a much simpler way to do this. You don;t need to create a special method to do it. You can use the built in method. then you only need to write this
+However, in BizVR there is a much simpler way to do this. You don't need to create a special method to do it. You can use the built in method. Then you only need to write this:
 ![image](https://user-images.githubusercontent.com/75703354/197571735-d824fbf8-4eda-46d9-89d7-872a5e4b47b8.png)
 
 By specifying keywords for the values you want to set you can populate any or all of the attributes of the class. 
