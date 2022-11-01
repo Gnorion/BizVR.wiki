@@ -20,7 +20,9 @@ end
 ````
 
 How would this be accomplished with functions?
+
 Does this approach make sense?
+
 Functions not defined as part of a class, but arguments may be instances of the classes)
 ````
 function:area(SHAPE)				  // this doesn't seem necessary
