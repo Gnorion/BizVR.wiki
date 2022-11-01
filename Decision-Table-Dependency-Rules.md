@@ -7,8 +7,8 @@ Dependency can be caused by
 * Functions and Methods that return values (transformations).
 
 Methods are always defined in the context of a class of object either as 
-	instance methods eg eligibility=p.determineEligibility 
-	class methods eg p=PERSONS.new(name=‘john’)
+* instance methods eg `eligibility=p.determineEligibility `
+* class methods eg `p=PERSONS.new(name=‘john’)`
 
 Note:  p.determineEligibility might refer to a DT that is defined as an instance method on the class of PERSONS
 
@@ -20,9 +20,9 @@ Functions should be side-effect free
 
 1. Dependency via an object which can be any of these:
     * Bare object (Input, Output or Transient)
-    * Plain eg risk, 
-    * Stuctured eg toy.price
-    * Any Expression involving object eg price+tax+shipping
+    * Plain eg `risk`, 
+    * Stuctured eg `toy.price`
+    * Any Expression involving object eg `price+tax+shipping`
 
 2. Dependency via a Collection
 If a DT modifies a collection then any DT that refers to that collection may be dependent - but how do we know which comes first?
@@ -54,10 +54,10 @@ Object Dependency occurs between two decision tables DT1 and DT2 when
     used in an action expression
 
 An object P can be 
-* The name of a single data element (eg color), 
-* The name of an attribute of a structure (eg toy.color)  
-* The name of an instance of a class {toy in TOYS} 
-* The name of an entire collection eg PERSONS
+* The name of a single data element (eg `color`), 
+* The name of an attribute of a structure (eg `toy.color`)  
+* The name of an instance of a class `{toy in TOYS}` 
+* The name of an entire collection eg `PERSONS`
 
 ## Function Dependency
 Function Dependency occurs between two decision tables DT1 and DT2 when 
