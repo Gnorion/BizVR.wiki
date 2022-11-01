@@ -14,3 +14,6 @@ The component methods are each defined a decision table methods on the TOY class
 ![image](https://user-images.githubusercontent.com/116698180/199104434-708df535-8a67-42c4-bcc2-2787c3f56190.png)
 
 
+## Comparison of Approaches
+![image](https://user-images.githubusercontent.com/116698180/199132090-6781dd15-8479-4347-8d69-c233dacabb8b.png)
+
