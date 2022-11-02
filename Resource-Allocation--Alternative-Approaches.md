@@ -1,4 +1,4 @@
-# Resource Allocation - Three Approaches
+# Resource Allocation  Alternative Approaches
 We want a decision model that can allocate tasks to resources based on matching the task requirement to the resource capability. As part of this process we’ll want to calculate the total cost of each possible assignment of resource to task.
 The total cost of an assignment will be the task duration * the resource cost.
 The problem is complicated by the fact that our resources can be:
