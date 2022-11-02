@@ -1,8 +1,8 @@
-# Resource Allocation Flat Data Model Standard Decision Tables
+# Resource Allocation Flat Data Model Standard Decision Tables (No functions, no methods)
 The data model is very simple. There are no functions or methods. Everything is accomplished with attributes
 All of the of the attributes necessary to specify any kind of resource are in a single class. 
 This means there will, inevitably, be some redundancy.
-Equipment has a date of manufacture, but humans have a birth date
+For example equipment has a date of manufacture, but humans have a birth date but we need to store both
 ## Data Model
 ![image](https://user-images.githubusercontent.com/116698180/199596756-8d7421e8-fc63-471e-a4ac-b3795f54390e.png)
 ## Decision Model
