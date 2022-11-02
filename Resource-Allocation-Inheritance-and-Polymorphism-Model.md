@@ -1,0 +1,1 @@
+[Back](https://github.com/Gnorion/BizVR/wiki/Resource-Allocation--Alternative-Approaches)
