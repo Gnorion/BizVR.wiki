@@ -20,3 +20,6 @@ Because the DT that allocates resources to tasks needs both the cost and the dur
 ### Determine Duration
 ![image](https://user-images.githubusercontent.com/116698180/199599174-3a102aee-3ce0-46cb-9de9-0dd8a78a2c10.png)
 
+
+
+[Back](Resource Allocation Alternative Approaches)
