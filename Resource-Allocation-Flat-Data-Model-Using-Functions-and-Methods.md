@@ -3,6 +3,7 @@
 In this model there are still just three objects: Resources, Tasks and Assignments with similar attributes as before but the model is defined in terms of functions and methods instead of standard decision tables. There is no inferencing required. The main allocation function drives the entire decision.
 ## The Data Model
 We can see in this data model that cost and duration are no longer attributes but instead are instance methods (defined using decision tables)
+
 ![image](https://user-images.githubusercontent.com/116698180/199603524-7f5caf06-a7d0-4966-8d70-7183ae26c901.png)
 
 ## The Decision Model
