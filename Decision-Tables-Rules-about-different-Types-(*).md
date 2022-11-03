@@ -10,4 +10,5 @@ The behavior of a decision table depends on what type it is
 
 Type of Table|Inputs|outputs
 -|-|-
-Standard Decision Table|determined by the values tested in conditions or referenced in actions
+Decision Table|determined by the values tested in conditions or referenced in actions|determined by the assignment statements in the actions.
+Function|specified in the arguments to the function. A function may only use values formally passed in. Any assignment statements can only refer to local variables within the scope of the function|specified as return values
