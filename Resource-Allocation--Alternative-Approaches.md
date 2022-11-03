@@ -8,7 +8,7 @@ The problem is complicated by the fact that our resources can be:
 
 And since these different kinds of resource have different attributes associated with them how do we model the vocabulary and write appropriate rules.
 
-There are fourapproaches discussed here:
+There are four approaches discussed here:
 * [[Resource Allocation Flat Data Model Standard Decision Tables ]]
 * [[Resource Allocation Flat Data Model Using Functions and Methods]]
 * [[Resource Allocation Inheritance and Polymorphism Model]]
