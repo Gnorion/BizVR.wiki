@@ -10,5 +10,7 @@ The behavior of a decision table depends on what type it is
 
 Type of Table|Inputs|outputs
 -|-|-
-Decision Table|determined by the values tested in conditions or referenced in actions|determined by the assignment statements in the actions.
-Function|specified in the arguments to the function. A function may only use values formally passed in. Any assignment statements can only refer to local variables within the scope of the function|specified as return values
+Decision Table|Determined by the values tested in conditions or referenced in actions|Determined by the assignment statements in the actions.
+Function|Specified in the arguments to the function. A function may only use values formally passed in. Any assignment statements can only refer to local variables within the scope of the function|Specified as a return value
+Class Method|All instances of the class are default inputs along with any other arguments|Specified as a return value. New instances may be created, deleted or modified.
+Instance Method|The instance is the default input to the method. Additional arguments may be passed in. Properties of the instance may be referenced with just the property name. Other values need to be fully qualified. |Specified as a return value. An instance method may also assign values to any property of that instance.
