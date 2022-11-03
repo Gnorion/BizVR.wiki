@@ -10,7 +10,7 @@ Generates permutations of 3 out of 3
 
 And without the ‘distinct’ you’d get all 27 permutations: 111, 112, 113,...333
 
-We can define functions to compute the values of nCr and nPr as follows:
+We can also define functions to compute the values of nCr and nPr as follows:
 ### FUNCTION:combinations(n,r)->number
 ![image](https://user-images.githubusercontent.com/116698180/199814393-de65ac85-1483-4d40-bc91-6f5bb06acead.png)
 ### FUNCTION:permutations(n,r)->number
