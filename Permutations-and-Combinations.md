@@ -25,3 +25,7 @@ Since these functions are only defined for certain values of n and r we can make
 ![image](https://user-images.githubusercontent.com/116698180/199816305-634f6d25-6573-402e-9525-c0aabae08777.png)
 
 We could also add meaningful text messages to describe the errors more precisely
+
+### FUNCTION: factorial(n)
+The factorial function might be defined like this (recurively)
+![image](https://user-images.githubusercontent.com/116698180/199817137-a1d35bfb-c255-4448-b9c1-2a1ba686bd01.png)
