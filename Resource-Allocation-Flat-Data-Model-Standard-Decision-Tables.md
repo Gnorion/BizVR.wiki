@@ -6,7 +6,7 @@ For example equipment has a date of manufacture, but humans have a birth date bu
 ## Data Model
 ![image](https://user-images.githubusercontent.com/116698180/199596756-8d7421e8-fc63-471e-a4ac-b3795f54390e.png)
 ## Decision Model
-The matching of resources to tasks is done very simply be comparing the resource capability with the task requirement.
+The matching of resources to tasks is done very simply by comparing the resource capability with the task requirement.
 The calculation of the cost is a bit more complex since it depends on what type of resource is being assigned (human, robot, equipment) and so there is a a separate table to determine that.
 Calculation of the task duration only depends on whether its an easy or difficult task. There's a separate table for that.
 Because the DT that allocates resources to tasks needs both the cost and the duration it will backward chain to determine those values before doing the matching.
