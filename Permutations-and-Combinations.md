@@ -8,4 +8,4 @@ Generates these combinations
 Generates permutations of 3 out of 3
 123,132,213,231,312,321
 
-And without the ‘distinct’ you’d get all 27 permutations
+And without the ‘distinct’ you’d get all 27 permutations: 111, 112, 113,...333
