@@ -15,7 +15,7 @@ Output|Determined by the assignment statements in the actions.|Specified as a re
 Assignments|Any data element may be modified|No data elements may be modified (except local variables)|Only properties of the class may be modified|Only properties of the instance may be modified
 Local Variables|
 Inferencing|BC and FC|
-Examples|ref|[DT Function](https://github.com/Gnorion/BizVR/wiki/Decision-Tables-as-Functions#decision-tables-as-functions)|[DT Class Method](https://github.com/Gnorion/BizVR/wiki/Decision-Tables-as-Class-Methods)|ref|
+Examples|ref|[DT Function](https://github.com/Gnorion/BizVR/wiki/Decision-Tables-as-Functions#decision-tables-as-functions)|[DT Class Method](https://github.com/Gnorion/BizVR/wiki/Decision-Tables-as-Class-Methods)|[DT Instance Method](https://github.com/Gnorion/BizVR/wiki/Decision-Tables-as-Instance-methods)|
 
 
 ## Alternative Layout
