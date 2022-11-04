@@ -22,4 +22,4 @@ Because the DT that allocates resources to tasks needs both the cost and the dur
 
 
 
-[Back](https://github.com/Gnorion/BizVR/wiki/Resource-Allocation--Alternative-Approaches)
+[Alternative Approaches](https://github.com/Gnorion/BizVR/wiki/Resource-Allocation--Alternative-Approaches)
