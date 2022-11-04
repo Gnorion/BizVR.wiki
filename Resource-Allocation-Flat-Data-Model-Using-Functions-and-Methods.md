@@ -23,5 +23,5 @@ The main resource allocation logic is now defined as a function call using two a
 ![image](https://user-images.githubusercontent.com/116698180/199605261-f51959ce-e80f-4f2c-9125-4837bef4abdc.png)
 
 
-[Back](https://github.com/Gnorion/BizVR/wiki/Resource-Allocation--Alternative-Approaches)
+[Alternative Approaches](https://github.com/Gnorion/BizVR/wiki/Resource-Allocation--Alternative-Approaches)
 
