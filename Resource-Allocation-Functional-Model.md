@@ -1,1 +1,1 @@
-[Back](https://github.com/Gnorion/BizVR/wiki/Resource-Allocation--Alternative-Approaches)
+[Alternative Approaches](https://github.com/Gnorion/BizVR/wiki/Resource-Allocation--Alternative-Approaches)
