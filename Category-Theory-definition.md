@@ -1,4 +1,6 @@
 # Category Theory definition
+Set theory is about membership while category theory is about structure-preserving transformations 
+
 Category theory is a general theory of [mathematical structures](https://en.wikipedia.org/wiki/Mathematical_structure) and their relations  
 
 A [category](https://en.wikipedia.org/wiki/Category_(mathematics)) is formed by two sorts of [things](https://en.wikipedia.org/wiki/Mathematical_object), 
