@@ -7,7 +7,7 @@ _Marek will define a business problem that illustrates how category theory is ap
 # Some Categories of Decision Tables
 ### s->s [Example](https://github.com/Gnorion/BizVR/wiki/Category-s--s-Example)
 Applying rules to data elements that are not part of a collection to modify other data elements i.e. singleton inputs, outputs or intermediate variables in the decision.
-### s->A [[Example]]
+### s->A [Example](https://github.com/Gnorion/BizVR/wiki/Category-s--A-Example)
 Applying rules to data elements that are not part of a collection to create one or more instance of a collection.
 ### A->A [[Example]]
 Applying rules independently to every instance in a collection to modify or delete that instance (effectively looping through the elements of a collection). Necessitates revisiting any element that is modified.
