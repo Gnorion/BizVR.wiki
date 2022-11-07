@@ -18,7 +18,7 @@ Such a function may then be used in the condition (or action of another rule)
 ![image](https://user-images.githubusercontent.com/116698180/200405200-004a58b0-e3ed-4b1b-85ac-24521c66d517.png)
 ### Example 2
 
-![image](https://user-images.githubusercontent.com/75703354/196058604-9e71c358-320c-4cf3-a11d-1a915f008fa0.png)
+![image](https://user-images.githubusercontent.com/116698180/200406514-c2518dc4-54ae-4ce3-9c4c-23e9bf2fefbb.png)
 
-![image](https://user-images.githubusercontent.com/75703354/196058635-5a0747e2-b835-41c7-93b5-750a04c3b46b.png)
+![image](https://user-images.githubusercontent.com/116698180/200406635-ac2a9836-5372-4bbb-9c74-affb73dd33d2.png)
 
