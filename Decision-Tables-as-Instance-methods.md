@@ -1,6 +1,6 @@
 # Decision Tables as Instance methods
 
-![image](https://user-images.githubusercontent.com/116698180/200226426-5c479577-6bb7-45c4-9a5b-364c19df45e1.png)
+![image](https://user-images.githubusercontent.com/116698180/200400133-1649fac1-b46d-4b53-9e72-fe273f662561.png)
 
 
-![image](https://user-images.githubusercontent.com/116698180/200226710-3f7ab7c4-8ce3-4991-8b45-196837f5d6e4.png)
+![image](https://user-images.githubusercontent.com/116698180/200400348-5a471f64-20cc-4c50-990b-85c364dfe43c.png)
