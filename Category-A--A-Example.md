@@ -1,4 +1,6 @@
 # Category A->A Example
+
+Applying rules independently to every instance in a collection to modify or delete that instance (effectively looping through the elements of a collection). Necessitates revisiting any element that is modified.
 ## Approach 1 - Standard DTs
 ![image](https://user-images.githubusercontent.com/116698180/200218668-e138c578-2326-42af-bea8-52dae0c16c31.png)
 
