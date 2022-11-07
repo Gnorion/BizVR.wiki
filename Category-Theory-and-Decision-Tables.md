@@ -1,4 +1,4 @@
-# Decision Tables and Category Theory
+# Category Theory and Decision Tables
 
 _Marek will define a business problem that illustrates how category theory is applicable_
 
