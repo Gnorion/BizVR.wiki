@@ -1,7 +1,7 @@
 # Decision Tables As Functions
 Functions may be defined in decision table form as follows:
 
-![image](https://user-images.githubusercontent.com/75703354/196007404-8369ce86-97d3-4c95-a91e-8ec765df2df0.png)
+![image](https://user-images.githubusercontent.com/116698180/200405989-475889ce-3677-4328-9d26-cae70318288e.png)
 
 The following restrictions apply
 * There MUST be a single return value (which can be a collection)
