@@ -10,12 +10,13 @@ The following restrictions apply
 * Other conditions tested that are not passed in should be documented
 
 The arguments may be used as conditions on their own or may be combined into more complex expressions:
-
-![image](https://user-images.githubusercontent.com/75703354/196009975-41ec210b-a16b-4768-b9a2-f53274b52b2b.png)
+### Example 1
+![image](https://user-images.githubusercontent.com/116698180/200404943-d58c0ca8-a2a6-4fff-a716-cc220a2bc080.png)
 
 Such a function may then be used in the condition (or action of another rule)
 
-![image](https://user-images.githubusercontent.com/75703354/196008343-5eedb027-a785-4220-bd56-0363a83331e2.png)
+![image](https://user-images.githubusercontent.com/116698180/200405200-004a58b0-e3ed-4b1b-85ac-24521c66d517.png)
+### Example 2
 
 ![image](https://user-images.githubusercontent.com/75703354/196058604-9e71c358-320c-4cf3-a11d-1a915f008fa0.png)
 
