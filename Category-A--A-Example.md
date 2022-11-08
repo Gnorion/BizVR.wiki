@@ -1,4 +1,4 @@
-# Category A->A Example
+# Category A->A Example (NEEDS REVISION)
 
 Applying rules independently to every instance in a collection to modify or delete that instance (effectively looping through the elements of a collection). Necessitates revisiting any element that is modified.
 ## Approach 1 - Standard DTs
