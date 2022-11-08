@@ -19,3 +19,12 @@ DT3 is a standard decision table that invokes a function to generate all the com
 The choice of colors, sizes and shapes are also obtained by making function calls
 
 ![image](https://user-images.githubusercontent.com/116698180/200220592-a409f6ff-dbd6-45fb-bcab-8a4e31f92d83.png)
+
+## Approach 3 - Collections as Input
+![image](https://user-images.githubusercontent.com/116698180/200465711-7eb75785-4861-44b1-ac7b-d57f32e3ea63.png)
+
+## Approach 4 - Collection Cross Product As Input
+![image](https://user-images.githubusercontent.com/116698180/200465663-f0afa7e5-9153-4f83-826e-af64e7cad532.png)
+
+
+
