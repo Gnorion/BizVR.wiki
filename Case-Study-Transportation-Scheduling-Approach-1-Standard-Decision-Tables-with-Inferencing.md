@@ -1,0 +1,1 @@
+# Case Study Transportation Scheduling Approach 1 Standard Decision Tables with Inferencing
