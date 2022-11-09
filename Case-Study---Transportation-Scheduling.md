@@ -17,4 +17,4 @@ There are three different approaches we could take:
 ## Approach 3 Methods and Polymorphism
 
 ![image](https://user-images.githubusercontent.com/116698180/200746977-e7c6609e-81c2-4496-b77e-7694b0decd7e.png)
-[see decision table detail]
+[see decision table detail](https://github.com/Gnorion/BizVR/wiki/Case-Study-Transportation-Scheduling-Approach-3-Methods-and-Polymorphism)
