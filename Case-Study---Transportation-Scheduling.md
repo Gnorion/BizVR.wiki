@@ -13,8 +13,8 @@ There are three different approaches we could take:
 [see decision table detail](https://github.com/Gnorion/BizVR/wiki/Case-Study-Transportation-Scheduling-Approach-1-Standard-Decision-Tables-with-Inferencing)
 ## Approach 2 Functions
 ![image](https://user-images.githubusercontent.com/116698180/200747178-0ef2c5f7-6742-49ba-b6be-b4ec89b35cca.png)
-[see decision table detail]
-## Approach 2 Methods and Polymorphism
+[see decision table detail](https://github.com/Gnorion/BizVR/wiki/Case-Study-Transportation-Scheduling-Approach-2-Functions)
+## Approach 3 Methods and Polymorphism
 
 ![image](https://user-images.githubusercontent.com/116698180/200746977-e7c6609e-81c2-4496-b77e-7694b0decd7e.png)
 [see decision table detail]
