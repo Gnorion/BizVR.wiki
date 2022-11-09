@@ -9,10 +9,10 @@ There are three different approaches we could take:
 1. We can implement the core scheduling part with standard decision tables but use functions to implement the rules about meeting requirements
 1. We can implement the core scheduling part with standard decision tables but use methods and polymorphism to implement the rules about meeting requirements
 ## Approach 1 Standard Decision Tables with Inferencing
-![image](https://user-images.githubusercontent.com/116698180/200746436-cf42374e-0616-4845-abb2-1f77b00091c1.png)
+![image](https://user-images.githubusercontent.com/116698180/200861940-7f973e22-558a-4587-bcec-2c8f1673f02a.png)
 [see decision table detail](https://github.com/Gnorion/BizVR/wiki/Case-Study-Transportation-Scheduling-Approach-1-Standard-Decision-Tables-with-Inferencing)
 ## Approach 2 Functions
-![image](https://user-images.githubusercontent.com/116698180/200747178-0ef2c5f7-6742-49ba-b6be-b4ec89b35cca.png)
+![image](https://user-images.githubusercontent.com/116698180/200864537-48ddc95c-72ca-4144-863b-7b9c7a10c9c3.png)
 [see decision table detail](https://github.com/Gnorion/BizVR/wiki/Case-Study-Transportation-Scheduling-Approach-2-Functions)
 ## Approach 3 Methods and Polymorphism
 
