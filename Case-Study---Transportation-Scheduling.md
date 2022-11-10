@@ -4,7 +4,7 @@ Customer orders need to be delivered. Suitable trucks and drivers need to be ass
 Drivers and trucks must meet certain mandatory requirements.
 Additionally customers may specify additional requirements that drivers and trucks must meet
 ## Different Approaches
-There are three different approaches we could take:
+There are four different approaches we could take:
 1. We can create standard decision tables for all the rules and allow the inferencing mechanism to control the execution.
 1. We can implement the core scheduling part with standard decision tables but use functions to implement the rules about meeting requirements
 1. We can implement the core scheduling part with standard decision tables but use methods and polymorphism to implement the rules about meeting 
