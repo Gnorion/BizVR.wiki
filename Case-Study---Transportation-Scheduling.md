@@ -26,4 +26,4 @@ requirements
 ## Approach 4 Every Decision Table is Implemented as a Function
 We use the same function tables as in approach 2 but the two standard tables are now implemented as pure functions
 ![image](https://user-images.githubusercontent.com/116698180/201186786-36ed02e4-4980-4fde-b798-cc3c894959e5.png)
-[see decision table detail]()
+[see decision table detail](https://github.com/Gnorion/BizVR/wiki/Case-Study-Transportation-Scheduling-Approach-4-Pure-Functions)
