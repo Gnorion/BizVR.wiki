@@ -5,11 +5,13 @@ Drivers and trucks must meet certain mandatory requirements.
 Additionally customers may specify additional requirements that drivers and trucks must meet
 ## Different Approaches
 There are four different approaches we could take:
-1. We can create standard decision tables for all the rules and allow the inferencing mechanism to control the execution.
-1. We can implement the core scheduling part with standard decision tables but use functions to implement the rules about meeting requirements
-1. We can implement the core scheduling part with standard decision tables but use methods and polymorphism to implement the rules about meeting 
+1. Standard decision tables for all the rules and allow the inferencing mechanism to control the execution.
+1. Standard decision tables for the core scheduling part but use functions to implement the rules about meeting requirements
+1. Standard decision tables for the core scheduling part but use methods and polymorphism to implement the rules about meeting 
 requirements
-1. We can implement every decision table as a function
+1. Every decision table is a function
+1. Every decision table is a method
+1. Mixture of standard decision tables, functions and methods
 
 ## Approach 1 Standard Decision Tables with Inferencing
 All references are to objects and their attributes. All objects are “in scope” for all tables. That is they are global across all of the decision tables, but local to the entire decision.
