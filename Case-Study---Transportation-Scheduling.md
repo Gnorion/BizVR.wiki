@@ -36,3 +36,4 @@ We use the same function tables as in approach 2 but the two standard tables are
 [see decision table detail](https://github.com/Gnorion/BizVR/wiki/Case-Study-Transportation-Scheduling-Approach-4-Pure-Functions)
 
 ## Approach 5 Every Decision Table is Implemented as a Method
+![image](https://user-images.githubusercontent.com/116698180/201244696-8e8627ea-7cc1-4465-8ebc-03a1f76b408f.png)
