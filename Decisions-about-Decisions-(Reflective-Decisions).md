@@ -16,6 +16,6 @@ Yes. BizVR provides a comprehensive set of methods and functions that allow you 
 * Methods
 
 ![image](https://user-images.githubusercontent.com/116698180/200611452-b1f38f6b-25e0-40b1-a095-1d09d41c577f.png)
-
+The following functions and methods are available
  
 This same functionality is also available in BizCod.
