@@ -18,6 +18,7 @@ Yes. BizVR provides a comprehensive set of methods and functions that allow you 
 ![image](https://user-images.githubusercontent.com/116698180/200611452-b1f38f6b-25e0-40b1-a095-1d09d41c577f.png)
 ## Traversing the workspace
 ![image](https://user-images.githubusercontent.com/116698180/201502476-926c5b60-bfcc-497b-bc08-36f49a0c6724.png)
+
 Which is equivalent to this code:
 ```
 for tenant in tenants
