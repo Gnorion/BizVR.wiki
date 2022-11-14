@@ -1,2 +1,2 @@
 # Decision Ontology
-![image](https://user-images.githubusercontent.com/116698180/201761588-c1e76982-d79d-48d6-b564-6e4d2db46ec1.png)
+![image](https://user-images.githubusercontent.com/116698180/201791527-28b5f5af-c5f8-4532-9917-7a4f25ff823d.png)
