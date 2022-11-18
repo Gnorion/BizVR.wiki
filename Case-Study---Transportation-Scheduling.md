@@ -1,7 +1,7 @@
 # Case Study - Transportation Scheduling
 ## Problem Statement
-Customer orders need to be delivered. Suitable trucks and drivers need to be assigned.
-Drivers and trucks must meet certain mandatory requirements.
+Customer orders need to be delivered. Suitable tractors and trailers and drivers need to be assigned.
+Drivers and tractors must meet certain mandatory requirements.
 Additionally customers may specify additional requirements that drivers and trucks must meet
 ## Different Approaches
 There are eight different approaches we could take:
