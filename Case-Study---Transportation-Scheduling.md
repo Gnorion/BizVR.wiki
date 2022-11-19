@@ -16,7 +16,7 @@ requirements
 1. No decision tables of any kind
 
 ## Approach 1 Standard Decision Tables with Inferencing
-All references are to objects and their attributes. All objects are “in scope” for all tables. That is they are global across all of the decision tables, but local to the entire decision.
+All references are to objects and their attributes. All objects are “in scope” for all tables. That is they are global across all of the decision tables, but local to the entire decision. Data is passed in as formal inputs and returned as formal outputs. Microservices may load additional data (for example from API calls or database queries or interactive dialogs)
 ![image](https://user-images.githubusercontent.com/116698180/202808651-39c06536-69ab-4ba3-a132-17f2e19a9989.png)
 [see decision table detail](https://github.com/Gnorion/BizVR/wiki/Case-Study-Transportation-Scheduling-Approach-1-Standard-Decision-Tables-with-Inferencing)
 
