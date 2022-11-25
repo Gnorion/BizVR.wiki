@@ -1,7 +1,7 @@
 # Alternative Decision Structures using included function libraries
 [referenced from Transportation Scheduling approach 4](https://github.com/Gnorion/BizVR/wiki/Case-Study---Transportation-Scheduling#approach-4-every-decision-table-is-implemented-as-a-function)
 
-If the various function decision tables are defined in a separate library, we could define the scheduling decision in a number of ways:
+If the various function decision tables are defined in a separate library we could define the scheduling decision in a number of ways:
 ## Option 1 Inputs and Outputs explicitly defined as objects
 ![image](https://user-images.githubusercontent.com/116698180/204037258-f181996e-734e-4e63-820a-5977e2c73e4d.png)
 
