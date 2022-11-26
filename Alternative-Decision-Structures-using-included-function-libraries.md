@@ -14,10 +14,12 @@ In this example the decision has no knowledge of where the input data is coming 
 
 Again, the internal workings of the _decision table_ does not need to know where the data is coming from. But its now defines as part of the _decision_ so the caller does not need to know where the data is coming from. This makes things easier for the caller but the decision is now very closely bound to a specific database. The rule author does not need to know that part, but the person creating and deploying the data access functions would need to know that.
 
-
 ## Option 3 No Explicit Inputs or Outputs - Data read/written using functions
 ![image](https://user-images.githubusercontent.com/116698180/204037548-6fdee04e-a78d-40d3-a7ee-ae0ac1ab4947.png)
 
 In this example the rule author has complete control over which tables and records are retrieved. This makes the decision entirely self contained but does require the rule author have more technical knowledge. The decision is now very tightly to specific tables and queries
 
 NOTE: another option would be to pass in the SQL queries as input strings - this would give the caller some flexibility over which records are processed by the decision.
+
+## Option 4 Database Query Strings passed as Inputs
+![image](https://user-images.githubusercontent.com/116698180/204050301-2f40238c-da43-4ba5-8cf2-38a3b9c3f8d4.png)
