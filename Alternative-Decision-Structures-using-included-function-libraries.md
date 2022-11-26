@@ -31,5 +31,5 @@ NOTE: another option would be to pass in the SQL queries as input strings - this
 ## Option 4 Database Query Strings passed as Inputs
 ![image](https://user-images.githubusercontent.com/116698180/204050301-2f40238c-da43-4ba5-8cf2-38a3b9c3f8d4.png)
 
-The caller would need to supply these query strings.
-The rule author doesn't need to know the source of the data.
+* The caller would need to supply these query strings.
+* The rule author doesn't need to know the source of the data.
