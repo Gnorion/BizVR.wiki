@@ -33,7 +33,7 @@
 NOTE: another option would be to pass in the SQL queries as input strings - this would give the caller some flexibility over which records are processed by the decision.
 
 ## Option 4 Database Query Strings passed as Inputs
-![image](https://user-images.githubusercontent.com/116698180/204050301-2f40238c-da43-4ba5-8cf2-38a3b9c3f8d4.png)
+![image](https://user-images.githubusercontent.com/116698180/204141451-c108a495-c44a-48a1-96d1-edd77968b980.png)
 
 * The caller would need to supply these query strings.
 * The rule author doesn't need to know the source of the data.
