@@ -22,7 +22,7 @@
 * The person creating and deploying the data access functions would need to know the source of the data.
 * Functions or microservices need to exist to handle the data retrieval logic.
 
-## Option 3 No Explicit Inputs or Outputs - Data read/written using functions
+## Option 3 No Explicit Inputs or Outputs - Data read/written using functions inside decision tables
 ![image](https://user-images.githubusercontent.com/116698180/204037548-6fdee04e-a78d-40d3-a7ee-ae0ac1ab4947.png)
 
 * In this example the rule author has complete control over which tables and records are retrieved. 
