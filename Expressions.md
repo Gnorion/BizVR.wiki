@@ -1,3 +1,5 @@
+https://github.com/Gnorion/BizCod/wiki/Functions-and-Methods
+
 # Expressions
 * [[What are Functions]]
 * [[String Functions]]
