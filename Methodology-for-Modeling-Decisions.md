@@ -108,10 +108,10 @@ it’s just too hard to see what’s happening if you do that. [[Ambiguity Check
 Add any required missing rules. [[Completeness Checker]]
 Even if you don’t care about those missing cases sometimes it’s helpful for the rules to explicitly say so just to avoid any misunderstanding. 
 You may find that the completeness checker adds a lot of extra rules to deal with null values. 
-You can write rules for them with them in the rule group if there aren’t too many and missing values are important. 
+You can write rules for them in the rule group if there aren’t too many and its important to identify missing values. 
 But a better approach is to create a validation rule group at the beginning of the decision that ensures that all required data is present. 
 If it’s not then there may be no point in trying to execute the rest of the rules. 
-If null is a valid value the rules need to deal with then handle that in the rule group that deals with it.
+If null is a valid value the rules need to deal with it in the rule group where it arises.
 
 ## Create a test case for each rule group on its own. 
  If you make sure that each rule group is giving the proper results on its own you will have less headaches when you start putting them together in a decision. [[Ruleset Test Cases]]
