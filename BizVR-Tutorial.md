@@ -16,14 +16,16 @@ Let’s also assume that we want to automate these rules so they can be applied 
 For this tutorial we will use the **BizVR Decision Modeler** (there are many other modeling tools available)
 
 Login to the Editor
-1.	Click on this URL http://45.79.18.35:3202/main and you should see this screen:
+1.	Click on this URL http://gnorion.com:3202/main and you should see this screen:
  
-![image](https://user-images.githubusercontent.com/116698180/198102465-174948e9-8ede-4237-bc6e-73a177055e7f.png)
+![image](https://github.com/Gnorion/BizVR/assets/75703354/876ccb00-a9a4-4a7f-b7ef-10af1d68f898)
 
 2.	Enter your user id and password (or choose guest mode if you do not have one)
-Once logged in you should see this:
+Once logged in you should see something similar to this:
  
 ![image](https://user-images.githubusercontent.com/116698180/198102500-efbcb073-e053-458c-b59a-a1cc356e4172.png)
+![image](https://github.com/Gnorion/BizVR/assets/75703354/992ab726-93c2-4eab-8f05-bcaad6933967)
+
 
 * The orange folder named “BizVR Examples” is a Workspace. 
 * Inside workspaces you can create Projects.
