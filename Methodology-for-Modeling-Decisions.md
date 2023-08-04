@@ -52,7 +52,7 @@ Customer Rules (not necessarily complete or consistent)
 *	Customers with one bankruptcy but more than 5 years in business **or** at current address are average risk (rules 3 and 4)
 *	Customers with no bankruptcies **and** credit score over 700 are considered excellent risk (rule 5)
 
-This can be respresented in decision table form as:
+This can be represented in decision table form as:
 ![image](https://user-images.githubusercontent.com/75703354/190698122-76036c4a-ceb2-4ffa-9bdf-f853d6f1a783.png)
 
 Property Rules and Coverage Rules would be listed similarly.
