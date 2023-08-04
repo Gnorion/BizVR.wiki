@@ -23,7 +23,6 @@ Login to the Editor
 2.	Enter your user id and password (or choose guest mode if you do not have one)
 Once logged in you should see something similar to this:
  
-![image](https://user-images.githubusercontent.com/116698180/198102500-efbcb073-e053-458c-b59a-a1cc356e4172.png)
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/992ab726-93c2-4eab-8f05-bcaad6933967)
 
 * On the left you will see a list of Partitions
