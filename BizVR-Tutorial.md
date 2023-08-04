@@ -8,7 +8,7 @@ Suppose your business needs to determine the price of toys using their color, si
 ## Business Rules 
 Let’s assume these are the business rules
 R1: small, red toys cost $5 
-R2: square, square toys cost $10 
+R2: large, square toys cost $10 
 R3: green, oval toys cost $15
 
 ## Modeling the Decision in a Formal Editor
