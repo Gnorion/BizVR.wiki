@@ -6,7 +6,7 @@ However, the decision table layout can be used for many other things:
 * [Defining Test Data as Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Test-Values-in-Decision-Tables)
 * [Defining Abstract Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Abstract-Decision-Tables)
 * [Defining Lookup Tables as Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Lookup-Tables-as-Decision-Tables)
-* Pattern Matching 
+* [Defining Pattern matching Logic as Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Pattern-Matching-Logic-as-Decision-Tables) 
 * Parallel Execution
 * Monitoring
 * Event Processing
