@@ -17,4 +17,4 @@ The other table defines some constraints on the values
 
 The validation engine will produce messages like this:
 
-![image](https://github.com/Gnorion/BizVR/assets/75703354/234ae028-437a-4e05-82b5-6069d834b4c8)
+![image](https://github.com/Gnorion/BizVR/assets/75703354/f2db45d1-b6e0-4206-b27d-eb336cd10150)
