@@ -7,12 +7,12 @@ However, the decision table layout can be used for many other things:
 * [Defining Abstract Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Abstract-Decision-Tables)
 * [Defining Lookup Tables as Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Lookup-Tables-as-Decision-Tables)
 * [Defining Pattern matching Logic as Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Pattern-Matching-Logic-as-Decision-Tables) 
-* Parallel Execution
-* Monitoring
-* Event Processing
-* Map/Reduce Functionality
-* Interactive Dialogs
-* Optimization
-* Graphs
-* Logic Programming
-* Database
+* [Defining Parallel Execution Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Parallel-Execution-Using-Decision-Tables)
+* [Defining Monitoring Logic Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Monitoring-Logic-Using-Decision-Tables)
+* [Defining Event Processing Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Event-Processing-Using-Decision-Tables)
+* [Defining Map/Reduce Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Map-Reduce-Using-Decision-Tables)
+* [Defining Interactive Dialogs Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Interactive-Dialogs-Using-Decision-Tables)
+* [Defining Optimization Logic Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Optimization-Logic-Using-Decision-Tables)n
+* [Defining Graphs and Graph Processing Logic Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Graphs-and-Graph-Processing-Logic-Using-Decision-Tables)
+* [Defining Logic Programming Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Logic-Programming-Using-Decision-Tables)
+* [Defining Database Access Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Database-Access-Using-Decision-Tables)
