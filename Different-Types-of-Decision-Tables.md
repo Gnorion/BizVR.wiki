@@ -10,6 +10,7 @@ However, the decision table layout can be used for many other things:
 * [Defining Parallel Execution Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Parallel-Execution-Using-Decision-Tables)
 * [Defining Monitoring Logic Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Monitoring-Logic-Using-Decision-Tables)
 * [Defining Event Processing Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Event-Processing-Using-Decision-Tables)
+* Defining multi-Dimensional Spreadsheets as Decision Tables
 * [Defining Map/Reduce Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Map-Reduce-Using-Decision-Tables)
 * [Defining Interactive Dialogs Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Interactive-Dialogs-Using-Decision-Tables)
 * [Defining Optimization Logic Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Optimization-Logic-Using-Decision-Tables)
