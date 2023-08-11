@@ -9,7 +9,7 @@ And we want to implement some rules of the form:
 
 **if X is a parent of Y and Y has a sibling Z then X is a parent of Z**
 
-Which will deduce some new realationships:
+Which will deduce some new parent relationships:
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/ddfa35cf-5971-4002-b041-7ab301684508)
 
