@@ -15,7 +15,7 @@ Example:
 ![image](https://user-images.githubusercontent.com/75703354/193431282-512843ea-e0de-4a68-99f5-bf50b7f12e5e.png)
 
 "color" is the condition being tested. 'red' is the value its being tested against
-:price" is the name of a data element that will be set to the value 5 if the condition is true.
+“price" is the name of a data element that will be set to the value 5 if the condition is true.
 
 This rule can be read as` "If color='red' then price=5"`
 
