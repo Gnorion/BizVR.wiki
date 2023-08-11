@@ -22,5 +22,9 @@ Which will produce these results:
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/282eab9f-d3a6-4493-97bd-9f90eba8cc18)
 
+You can also express the conditions more concisely as follows:
+
+![image](https://github.com/Gnorion/BizVR/assets/75703354/0a1044c8-86d2-4608-8597-07a48703791f)
+
 
 
