@@ -26,5 +26,15 @@ You can also express the conditions more concisely as follows:
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/0a1044c8-86d2-4608-8597-07a48703791f)
 
+And the action section can be written like this:
+
+![image](https://github.com/Gnorion/BizVR/assets/75703354/31d0f4d3-4d19-4648-b795-3d60fa9f3312)
+
+This approach can be useful sometimes as it reveals more detail on the overall decision diagram:
+
+![image](https://github.com/Gnorion/BizVR/assets/75703354/af30c4bf-fc8a-4e8c-8ca1-80f1851c4805)
+
+
+
 
 
