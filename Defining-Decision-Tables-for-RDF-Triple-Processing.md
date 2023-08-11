@@ -34,6 +34,10 @@ This approach can be useful sometimes as it reveals more detail on the overall d
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/af30c4bf-fc8a-4e8c-8ca1-80f1851c4805)
 
+This is most useful when 
+* the decision table contains a single rule, or
+* the decision table contains multiple rules but the action is simply X (i.e. execute the expression in the left most column)
+
 
 
 
