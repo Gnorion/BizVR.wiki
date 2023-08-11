@@ -24,7 +24,8 @@ Which will produce these results:
 
 You can also express the conditions more concisely as follows:
 
-![image](https://github.com/Gnorion/BizVR/assets/75703354/0a1044c8-86d2-4608-8597-07a48703791f)
+![image](https://github.com/Gnorion/BizVR/assets/75703354/383f27b6-7f03-4cf1-88a9-20f553a7dff9)
+
 
 And the action section can be written like this:
 
