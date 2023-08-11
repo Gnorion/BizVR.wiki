@@ -2,6 +2,7 @@
 * Abstract decision tables can be design to solve certain kinds of problems at a very generic level.
 * It does this by making use of function calls that have no implementation (in the abstract model)
 * In order to use an abstract decision the user will need to supply implementations of those functions as decision tables.
+* This is similar to the concept of Interfaces in programming languages
 
 In this scheduling example, the table matches resources to tasks based on the rules contained in the function canPerform.
 In the abstract decision there is no implementation of this function.
