@@ -18,4 +18,4 @@ However, the decision table layout can be used for many other things:
 *  [Defining Logic Programming Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Logic-Programming-Using-Decision-Tables)
 *  [Defining Database Access Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Database-Access-Using-Decision-Tables)
 
-*  [Defining Ontologies Using Decision Tables]()
+*  [Defining Ontologies Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Ontologies-Using-Decision-Tables)
