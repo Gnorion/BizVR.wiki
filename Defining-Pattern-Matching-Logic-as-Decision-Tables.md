@@ -6,8 +6,9 @@ In this scenario we want the following three decision tables to work cooperative
 * The second finds pairs of orders for the same product and combines them
 * The third removes orders that have been shipped
 
-![image](https://github.com/Gnorion/BizVR/assets/75703354/3d94e2e9-ec13-4a8b-8bcc-e8b2d1226a73)
-
+![image](https://github.com/Gnorion/BizVR/assets/75703354/69380158-99f9-47fc-b898-a9bdda8d2d58)
+![image](https://github.com/Gnorion/BizVR/assets/75703354/8eb557ae-7d4b-471d-b164-e27c109b377b)
+![image](https://github.com/Gnorion/BizVR/assets/75703354/f5e17fdb-2531-4080-98a7-1091a723ec76)
 
 The key here is that the highest priority table (DT3) keeps executing until it runs out of things to do.
 
