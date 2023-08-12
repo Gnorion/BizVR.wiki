@@ -28,4 +28,7 @@ When you run the rules you will see something like this:
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/4b01c97e-fecf-49c6-a302-0ba7c8448093)
 
+Something along these lines will work:
+
+![image](https://github.com/Gnorion/BizVR/assets/75703354/6365bd14-374d-4ba8-b34c-dd29f6990354)
 
