@@ -19,3 +19,13 @@ When you click the gear symbol the rules will be executed and the results will a
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/b4fe936c-a417-4d25-a04b-a716a2cdc626)
 
 [how to check the results automatically]
+1. add a property to your input data for the expected result. for example
+
+![image](https://github.com/Gnorion/BizVR/assets/75703354/08fe9003-fc00-491c-864c-09a503dd9f5f)
+
+Add a rule to your decision table to compare the actual result with the expected result and if they agree mark the test as PASS.
+When you run the rules you will see someting like this:
+
+![image](https://github.com/Gnorion/BizVR/assets/75703354/4b01c97e-fecf-49c6-a302-0ba7c8448093)
+
+
