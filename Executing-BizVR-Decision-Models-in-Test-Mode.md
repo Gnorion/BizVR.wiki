@@ -1,0 +1,21 @@
+# Executing BizVR Decision Models in Test Mode
+BizVR Decision Modeler allows you to test your rules.
+Suppose you have this decision table:
+
+![image](https://github.com/Gnorion/BizVR/assets/75703354/6461d0e5-fbfd-4fc3-9643-8dab9bad4b11)
+
+On the decision level diagram you will see a button with nine dots
+
+![image](https://github.com/Gnorion/BizVR/assets/75703354/266e2beb-996c-4bed-b558-e22b4ba672d7)
+
+This will take you to the testing environment.
+
+On this screen you can enter the JSON that represents your test data (incidentally you don't have to create that test data by hand - you can write another decision table that will automatically generate all combinations of the possible inputs - see [Test Data Generation]
+
+![image](https://github.com/Gnorion/BizVR/assets/75703354/65ed7431-1238-41ee-a4ee-5293139ab687)
+
+When you click the gear symbol the rules will be executed and the results will appear to the right.
+
+![image](https://github.com/Gnorion/BizVR/assets/75703354/b4fe936c-a417-4d25-a04b-a716a2cdc626)
+
+
