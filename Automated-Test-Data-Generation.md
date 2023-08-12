@@ -30,4 +30,6 @@ Of course, as we all know, often it is the specification for the rules that is t
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/d1d0ee4a-1df7-4553-be03-7c364aa0fc73)
 
-
+You might argue that we should include test values for other than red, green and other than large, small and other than square, round, And indeed we could do that by adding "other" to the list of values. But now if you autogenerate test data there will 3 x 3 x 3 = 27 test cases. 19 of which will include at least one "other" value. Since the decision table currently has no rules to deal with "other" you won;t get a price in these cases.
+So instead of testing 19 combinations of "other" you could simply run three test cases each with "other" for color,size and shape.
+You won;t get a price set in these cases so if you want to detect when and unexpected value is sent to the rules you might consider adding a decision table solely to generate an error message when an invalid values is received. If there are other valid values that the rules should handle then they need to be ade.
