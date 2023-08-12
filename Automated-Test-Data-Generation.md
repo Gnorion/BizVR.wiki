@@ -12,7 +12,7 @@ Fortunately its possible to write a decision table to generate all of thee autom
 
 First you need to decide what values are important and describe them in some JSON eg:
 
-** {"COLORS":["red","green"],"SIZES":["small","large"],"SHAPES":["square","round"]} ** 
+`{"COLORS":["red","green"],"SIZES":["small","large"],"SHAPES":["square","round"]}`
 
 Then you can create a decision table like this:
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/ed17606a-e584-4ef0-a358-1f21d1592147)
