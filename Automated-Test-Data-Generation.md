@@ -15,7 +15,8 @@ First you need to decide what values are important and describe them in some JSO
 `{"COLORS":["red","green"],"SIZES":["small","large"],"SHAPES":["square","round"]}`
 
 Then you can create a decision table like this:
-![image](https://github.com/Gnorion/BizVR/assets/75703354/ed17606a-e584-4ef0-a358-1f21d1592147)
+
+![image](https://github.com/Gnorion/BizVR/assets/75703354/9be5fd1d-aca7-41bb-abb9-c764a1ca04f3)
 
 This will output all possible combinations of the input values. You can then copy and paste that JSON into the input of your pricing decision.
 Obviously you cannot use this technique to generate expected results - some one on the business side has to know what answer they are expecting.
