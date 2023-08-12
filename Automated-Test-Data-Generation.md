@@ -27,3 +27,7 @@ This would, at least, provide two independent checks on the correctness of the r
 
 Of course, as we all know, often it is the specification for the rules that is the source of the errors and having two people develop rules from the same spec is not going to resolve that.
 
+
+![image](https://github.com/Gnorion/BizVR/assets/75703354/d1d0ee4a-1df7-4553-be03-7c364aa0fc73)
+
+
