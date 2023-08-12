@@ -10,7 +10,7 @@ On the decision level diagram you will see a button with nine dots
 
 This will take you to the testing environment.
 
-On this screen you can enter the JSON that represents your test data (incidentally you don't have to create that test data by hand - you can write another decision table that will automatically generate all combinations of the possible inputs - see [Test Data Generation]
+On this screen you can enter the JSON that represents your test data (incidentally you don't have to create that test data by hand - you can write another decision table that will automatically generate all combinations of the possible inputs - see [Automated Test Data Generation]
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/65ed7431-1238-41ee-a4ee-5293139ab687)
 
