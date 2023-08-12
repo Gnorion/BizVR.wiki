@@ -19,4 +19,7 @@ However, the decision table layout can be used for many other things:
 *  [Defining Database Access Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Database-Access-Using-Decision-Tables)
 
 *  [Defining Ontologies Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Ontologies-Using-Decision-Tables)
-* [Defining RDF Processing Using  Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining--RDF-Triple-Processing-Using-Decision-Tables)
+*  [Defining RDF Processing Using  Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining--RDF-Triple-Processing-Using-Decision-Tables)
+
+
+Also see [more](https://github.com/Gnorion/BizVR/wiki/Decision-Tables-Rules-about-different-Types-(*))
