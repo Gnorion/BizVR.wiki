@@ -2,7 +2,7 @@
 Suppose you want to test this decision table
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/6461d0e5-fbfd-4fc3-9643-8dab9bad4b11)
 
-Let's suppose we wan to test with color: red or green, size: large or small and shape: square or round 
+Let's suppose we want to test with color: red or green, size: large or small and shape: square or round 
 
 Some simple math tells us there are 2 (colors) x 2 (sizes) x 2 (shape) = 8 possible combinations.
 
@@ -19,7 +19,7 @@ Then you can create a decision table like this:
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/9be5fd1d-aca7-41bb-abb9-c764a1ca04f3)
 
 This will output all possible combinations of the input values. You can then copy and paste that JSON into the input of your pricing decision.
-Obviously you cannot use this technique to generate expected results - some one on the business side has to know what answer they are expecting.
+Obviously you cannot use this technique to generate expected results - someone on the business side has to know what answer they are expecting.
 
 Although if the person developing the tests wrote their own version of the pricing rules you could use that to provide the "expected" results.
 Then running the tests would flag any variation between the results produced by the two decision tables.
