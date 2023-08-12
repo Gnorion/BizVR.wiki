@@ -18,4 +18,4 @@ When you click the gear symbol the rules will be executed and the results will a
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/b4fe936c-a417-4d25-a04b-a716a2cdc626)
 
-
+[how to check the results automatically]
