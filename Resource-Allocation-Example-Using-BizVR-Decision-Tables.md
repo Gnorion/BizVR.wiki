@@ -2,7 +2,7 @@
 ## The Business Problem
 We have some tasks to perform and want to allocate appropriate resources to them.
 
-![image](https://github.com/Gnorion/BizVR/assets/75703354/0bf37163-d001-4407-bcf1-143c6addfe75)
+![image](https://github.com/Gnorion/BizVR/assets/75703354/74b72bac-f1c5-4191-be66-74347f7ceb74)
 
 We can create a decision like this
 
