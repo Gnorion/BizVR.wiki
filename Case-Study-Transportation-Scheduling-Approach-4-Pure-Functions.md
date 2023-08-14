@@ -5,4 +5,4 @@
 
 ![image](https://user-images.githubusercontent.com/116698180/201187894-1f7a7d0b-761c-41b8-a30d-1042b7e5444d.png)
 
-The other two tables are the same as in approach 2
+The other two tables are the same as in [approach 2](https://github.com/Gnorion/BizVR/wiki/Case-Study-Transportation-Scheduling-Approach-2-Functions)
