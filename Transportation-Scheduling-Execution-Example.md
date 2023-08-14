@@ -1,2 +1,3 @@
-# Transportation Scheduling Execution Example
-This example uses approach 4 where all decision tables are implemented as functions: detailed here: [Scheduling Decision Model](https://github.com/Gnorion/BizVR/wiki/Case-Study---Transportation-Scheduling)
+# Transportation Scheduling Execution Example - Functions
+In this example all decision tables are implemented as functions.
+Details of the design are here: [Scheduling Decision Model with Functions](https://github.com/Gnorion/BizVR/wiki/Case-Study---Transportation-Scheduling)
