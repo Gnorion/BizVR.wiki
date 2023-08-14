@@ -11,5 +11,5 @@ The input will be a collection of RESOURCES and TASKS
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/f98e58af-caf7-4413-9efd-bc1f2c2ae994)
 
 ## Execution
-![image](https://github.com/Gnorion/BizVR/assets/75703354/d07485f5-2b07-4a2a-b8c4-c1edb266dbac)
+![image](https://github.com/Gnorion/BizVR/assets/75703354/2bb4c5ce-1a81-4621-b7f1-605f09fb83e6)
 
