@@ -4,4 +4,4 @@
 ## Decision Table
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/d8441983-fa63-4325-85c5-c77303200172)
 ## Validation Results
-![image](https://github.com/Gnorion/BizVR/assets/75703354/ed117cd8-0749-471c-a4ba-be7b3288e182)
+![image](https://github.com/Gnorion/BizVR/assets/75703354/b0362084-acb9-4c16-9060-14fa1cae6d5e)
