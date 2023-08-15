@@ -1,4 +1,7 @@
 # TLP Insurance Example
+
+[[work in progress]]
+
 ## Decision Model
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/c57f40a6-c2e0-44da-a154-e0aadc87336c)
 ## Decision Table
