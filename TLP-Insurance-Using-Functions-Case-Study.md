@@ -24,3 +24,7 @@ If we run the Validation engine it will tell us (among other thengs) that these 
 
 The highlighted rule is the one that would have dealt with property risk in our execution example.
 Of course the VV engine does not know what the result should be - the rule author needs to determine that.
+
+
+
+[[TLP Insurance Using Functions Case Study]]
