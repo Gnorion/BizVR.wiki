@@ -37,7 +37,7 @@ TIP: If at any time things don’t seem to be working, logoff and back on again 
 
 ### 3. Select BizVR Examples Partition in the left column
   
-![image](https://github.com/Gnorion/BizVR/assets/116698180/85600ac5-97ac-4c54-af8d-08d335491605)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/e55dc525-bbc5-499f-bb4a-45b512d0c7ec)
 
 ### 4. Then click + to create a new Workspace
  
