@@ -1,8 +1,7 @@
 # BizVR Tutorial
-This tutorial covers the mechanics of creating a decision model using the BizVR Decision Modeler
+This tutorial covers the basic mechanics of creating a decision model using the BizVR Decision Modeler
 Other tutorials cover the methodologies that can be applied to decision modeling
-The tables shown in this tutorial intentionally contain common flaws. 
-See if you can find them yourself. And then use the built in Validator to check
+
 ## Business Problem 
 Suppose your business needs to determine the price of toys using their color, size and shape. 
 Let’s assume these are the business rules
