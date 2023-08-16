@@ -7,6 +7,5 @@ This section describes a few different approaches to modeling the TLP insurance 
 * [[TLP Insurance Credit Scoring Sub Decision]]
 * [[ TLP Insurance Ontology Only]]
 * [[ TLP Insurance Combined Decision and Ontology]]
-
 * [[ TLP Insurance Inheritance]]
 
