@@ -16,3 +16,5 @@
 1. Also consider 2 dimensional lookups
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/3a22e322-2fe5-4c94-9678-79bd464c18e6)
+
+see also [[Defining Multi‐Dimensional Spreadsheets as Decision Tables]]
