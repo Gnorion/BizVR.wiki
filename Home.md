@@ -1,5 +1,5 @@
 * [Index](https://github.com/AionNext/BizVR/wiki/INDEX)
-* [[Index Summary]]
+
 
 [.....BizVR........](https://github.com/AionNext/BizVR/wiki)
 [.........BizCod.........](https://github.com/AionNext/BizCod/wiki)
