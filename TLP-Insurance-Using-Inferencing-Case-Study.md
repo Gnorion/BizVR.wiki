@@ -10,5 +10,5 @@
 ## Customer Financial Risk Decision Table
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/206c3ec0-8722-4cf9-8900-c707a2b306c0)
 
-
+Next.....[[TLP Insurance Using Functions Case Study]]
 
