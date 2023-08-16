@@ -14,12 +14,12 @@
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/66158dd8-946a-45c1-bad2-4af09ee63857)
 
 Notice that no risk was assigned to the property - that usually indicates that there are some missing rules.
-`If we run the Validation engine it will tell us (among other thengs) that these rules are missing from the property risk table`
-`if property.age>25 and property.construction='straw' and property.value=10000 then result not specified `
-`**if property.age=25 and property.construction='straw' and property.value<10000 then result not specified **`
-`if property.age=25 and property.construction='straw' and property.value=10000 then result not specified `
-`if property.age=25 and property.construction='bricks' and property.value<10000 then result not specified`
-`if property.age=25 and property.construction='bricks' and property.value=10000 then result not specified `
+* `If we run the Validation engine it will tell us (among other thengs) that these rules are missing from the property risk table`
+* `if property.age>25 and property.construction='straw' and property.value=10000 then result not specified `
+* `**if property.age=25 and property.construction='straw' and property.value<10000 then result not specified **`
+* `if property.age=25 and property.construction='straw' and property.value=10000 then result not specified `
+* `if property.age=25 and property.construction='bricks' and property.value<10000 then result not specified`
+* `if property.age=25 and property.construction='bricks' and property.value=10000 then result not specified `
 
 The highlighted rule is the one that would have dealt with property risk in our execution example.
 Of course the VV engine does not know what the result should be - the rule author needs to determine that.
