@@ -8,12 +8,11 @@
 
 
 (suggestions on structure welcomed)
-[[BizVR Tutorial]]
-[[TLP Insurance Case Studies]]
+* [[BizVR Tutorial]]
+* [[TLP Insurance Case Studies]]
+* [BizDev Home](https://github.com/AionNext/BizDev/wiki)
+* [[Decision Table Syntax and Semantics]]
 
-[BizDev Home](https://github.com/AionNext/BizDev/wiki)
-
-[[Decision Table Syntax and Semantics]]
 # What is BizVR
 BizVR is a browser based environment for creating, testing and deploying decision making components. It is typically used alongside BizCOD (also browser based) which is intended for general purpose programming.
 
