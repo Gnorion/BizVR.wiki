@@ -1,5 +1,6 @@
 # BizVR Tutorial
 This tutorial covers the basic mechanics of creating a decision model using the BizVR Decision Modeler
+
 Other tutorials cover the methodologies that can be applied to decision modeling
 
 ## Business Problem 
