@@ -93,6 +93,47 @@ this symbol will generate a JSON export file containing your decision
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/cff19044-8c9a-4d3f-a1ec-ab8a1a04a94e)
 
+11. Click the + to create a new decision table and name it
+
+![image](https://github.com/Gnorion/BizVR/assets/116698180/05c76006-e86e-471c-be9a-739aadd43b64)
+ 
+Save it using 
+
+![image](https://github.com/Gnorion/BizVR/assets/116698180/1a960c68-6e2b-4d7d-aec5-9d9a01bcccfa)
+
+Now your screen should look like this:
+
+![image](https://github.com/Gnorion/BizVR/assets/116698180/25558d75-e57c-43a4-8571-b5791dd9e3d5)
+
+### 12. Now click on this decision table to enter its details (you can also add more empty decision tables and give them names)
+Initially you will see this screen 
+
+![image](https://github.com/Gnorion/BizVR/assets/116698180/422c4223-2f5d-4475-91c5-8bb10ee6e6c9)
+
+look for this symbol which allows you to add rows to the table
+
+![image](https://github.com/Gnorion/BizVR/assets/116698180/336be7af-9c9f-4a28-9caa-aff85905089b)
+
+### 13. Click to get into edit mode
+
+![image](https://github.com/Gnorion/BizVR/assets/116698180/b3c87970-2299-41f1-bb44-af6f546262cf)
+
+### 14 use the up/down arrows to add two more rows in the top part of the table (the condition section) 
+and then toggle the cell options back to the condensed view
+
+![image](https://github.com/Gnorion/BizVR/assets/116698180/e9104679-1a11-4248-83cf-cf0fdde9621d)
+
+### 15. Now enter color, size and shape as the three conditions and price as the single action and save the decision table
+
+![image](https://github.com/Gnorion/BizVR/assets/116698180/7df30657-61a9-4e7e-8c3c-d0c4f5f6f15b)
+
+16. Now click the + symbol three times to add three rule columns
+
+![image](https://github.com/Gnorion/BizVR/assets/116698180/e50863c4-c165-4e83-9f5d-ab00bdebf9ab)
+
+17. Now complete the table by filling in the rules
+
+![image](https://github.com/Gnorion/BizVR/assets/116698180/e3fc17f0-a9e9-40f6-b8c8-53f11db04494)
 
 
 
