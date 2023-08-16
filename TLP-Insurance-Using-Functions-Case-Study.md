@@ -27,4 +27,4 @@ Of course the VV engine does not know what the result should be - the rule autho
 
 
 
-Next........[[TLP Insurance Using Functions Case Study]]
+Next........[[TLP Insurance Using Credit Scoring Sub Decision]]
