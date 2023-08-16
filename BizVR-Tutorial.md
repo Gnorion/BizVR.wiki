@@ -127,22 +127,22 @@ and then toggle the cell options back to the condensed view
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/7df30657-61a9-4e7e-8c3c-d0c4f5f6f15b)
 
-16. Now click the + symbol three times to add three rule columns
+### 16. Now click the + symbol three times to add three rule columns
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/e50863c4-c165-4e83-9f5d-ab00bdebf9ab)
 
-17. Now complete the table by filling in the rules
+### 17. Now complete the table by filling in the rules
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/e3fc17f0-a9e9-40f6-b8c8-53f11db04494)
 
-18. Don't forget to save it
-19. Return to the decision diagram
+### 18. Don't forget to save it
+### 19. Return to the decision diagram
 Use this button 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/7223184e-099d-4eb1-a65a-db056a803096)
 
 **DO NOT USE THE BROWSER BACK BUTTON SINCE THAT WILL LOG YOU OFF**
 
-20. You should see this
+### 20. You should see this
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/853e9c88-6998-4e3b-96b6-27601b3febab)
 
