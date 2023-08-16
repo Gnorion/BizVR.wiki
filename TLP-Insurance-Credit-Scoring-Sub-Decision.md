@@ -2,4 +2,4 @@
 
 
 
-Next.....[[ TLP Insurance Combined Decision and Ontology]]
+Next.....[[ TLP Insurance Ontology Only]]
