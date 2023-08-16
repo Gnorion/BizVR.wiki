@@ -3,3 +3,5 @@ This section describes a few different approaches to modeling the TLP insurance 
 
 * [[TLP Insurance Using Inferencing Case Study]]
 * [[TLP Insurance Using Functions Case Study]]
+
+* [[TLP Insurance Ontology]]
