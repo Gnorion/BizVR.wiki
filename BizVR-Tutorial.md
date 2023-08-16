@@ -135,6 +135,26 @@ and then toggle the cell options back to the condensed view
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/e3fc17f0-a9e9-40f6-b8c8-53f11db04494)
 
+18. Don't forget to save it
+19. Return to the decision diagram
+Use this button 
+![image](https://github.com/Gnorion/BizVR/assets/116698180/7223184e-099d-4eb1-a65a-db056a803096)
 
+**DO NOT USE THE BROWSER BACK BUTTON SINCE THAT WILL LOG YOU OFF**
 
+20. You should see this
+
+![image](https://github.com/Gnorion/BizVR/assets/116698180/853e9c88-6998-4e3b-96b6-27601b3febab)
+
+21. Now try adding another decision table to implement this rule:
+if price >25 then shipping is free
+
+![image](https://github.com/Gnorion/BizVR/assets/116698180/e6faf1b5-dbf4-4dca-880e-3c6a9f68d7dd)
+
+22. Save it and return to the decision diagram
+Notice how the two tables are now connected (automatically). This is because the output of DT01 (price) is an input to DT02
+
+![image](https://github.com/Gnorion/BizVR/assets/116698180/f60af757-303c-4687-b738-ad8e67656174)
+
+23. Try adding more tables to see how they connect.
                     
