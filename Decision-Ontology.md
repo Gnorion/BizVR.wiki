@@ -1,6 +1,6 @@
 # Decision Ontology
-![image](https://user-images.githubusercontent.com/116698180/201791527-28b5f5af-c5f8-4532-9917-7a4f25ff823d.png)
-_BizVRRuleModelUML Basic.gv_
+![image](https://github.com/Gnorion/BizVR/assets/75703354/fab8b1c5-3c65-48f7-a9e9-130901492753)
+
 
 
 Rulesets (or decision tables) can be:
