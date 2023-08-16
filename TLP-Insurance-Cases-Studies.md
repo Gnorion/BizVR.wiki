@@ -9,4 +9,3 @@ This section describes a few different approaches to modeling the TLP insurance 
 * [[ TLP Insurance Ontology Only]]
 * [[ TLP Insurance Inheritance]]
 
-* [[TLP Insurance Ontology]]
