@@ -180,4 +180,4 @@ The inputs and outputs are defined, the decision logic is defined and the tables
 
 Congratulations!
 
-[[Using The Validation Tool]]
+[[Tutorial - Using The Validation Tool]]
