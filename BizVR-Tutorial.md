@@ -175,6 +175,9 @@ Go back to this screen
 Now it should look like this
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/38dc2e19-7887-4d4b-8f51-4568bfbfef69)
+
 The inputs and outputs are defined, the decision logic is defined and the tables are connected.
 
 Congratulations!
+
+[[Using The Validation Tool]]
