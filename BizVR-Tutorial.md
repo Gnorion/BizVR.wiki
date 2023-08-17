@@ -168,10 +168,10 @@ Go back to this screen
 ### 25.and then select the Input/Output tab 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/4f194a7c-bb42-4001-8830-ffc98c081ffb)
                    
-26. Click + to add inputs and outputs and enter the following
+### 26. Click + to add inputs and outputs and enter the following
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/971b9209-33d2-43a3-ab86-f5aed68e6550)
 
-27. Save and return to the decision diagram
+### 27. Save and return to the decision diagram
 Now it should look like this
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/38dc2e19-7887-4d4b-8f51-4568bfbfef69)
