@@ -1,4 +1,5 @@
 * [OWL Reasoner](https://github.com/Gnorion/BizOnt/wiki/OWL-Reasoner)
+* [Prolog Examples](https://github.com/AionNext/BizCod/wiki/Prolog-Examples)
 
 # Defining Decision Tables for RDF Triple Processing
 Suppose you have some data about relationships between family members:
