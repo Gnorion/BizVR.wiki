@@ -34,7 +34,7 @@ Execution Method|Inferencing|Procedural|n/a|n/a
 Execution Control|Automatic|Programmer specifies the execution sequence in code
 Modeling Paradigm|Formatted Decision tables |Free form programmatic Code|Diagram or Code|Graph
 Example|Similar to creating a spreadsheet|Similar to writing an essay|Similar to creating a UML model|Similar to creating a network diagram
-Validation|Automatic|Manual|Automatic|
+Validation|Automatic or explicit|Manual|Automatic|
 Learning Time|hours|days|hours|hours
 Layout|Tabular - fill in cells in a table|Textual - write everything out in a document|Graphical or textual|Graphical
 Views|Decision tables may be viewed from different perspectives|no equivalent for code|Ontologies may be viewed from different perspectives
