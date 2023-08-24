@@ -1,3 +1,5 @@
+* [OWL Reasoner](https://github.com/Gnorion/BizOnt/wiki/OWL-Reasoner)
+
 # Defining Decision Tables for RDF Triple Processing
 Suppose you have some data about relationships between family members:
 
