@@ -31,10 +31,10 @@ Feature|BizVR|BizCOD|BizOnt|BizGraph
 Intended User|Business (and programmers)|Programmers|Both|Both|
 Intended Use|Modeling Business Decisions|Any kind of programming|Defining the meaning of the data|Showing the relationships between things
 Execution Method|Inferencing|Procedural|n/a|n/a
-Execution Control|Automatic|Programmer specifies the execution sequence in code
+Execution Control|Automatic or explicit|Programmer specifies the execution sequence in code
 Modeling Paradigm|Formatted Decision tables |Free form programmatic Code|Diagram or Code|Graph
 Example|Similar to creating a spreadsheet|Similar to writing an essay|Similar to creating a UML model|Similar to creating a network diagram
-Validation|Automatic or explicit|Manual|Automatic|
+Validation|Automatic|Manual|Automatic|
 Learning Time|hours|days|hours|hours
 Layout|Tabular - fill in cells in a table|Textual - write everything out in a document|Graphical or textual|Graphical
 Views|Decision tables may be viewed from different perspectives|no equivalent for code|Ontologies may be viewed from different perspectives
