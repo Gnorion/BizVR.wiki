@@ -30,8 +30,6 @@ And now there will be a lot more (potential) assignments in the output:
 You can see that task1 has only one possible resource but task2 has three possible resources. truck3 is not suitable for either task.
 
 Its important to remember that if you refer to additional variables in the rules then need to be declared in the input box on the decision diagram. The validation engine will remind you with a message if you forget: 
-![image](https://github.com/Gnorion/BizVR/assets/75703354/126556cb-bc4f-41ff-a997-9b7351c03a32)
-
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/e3749bd1-060f-4d5b-b8ce-cb3254b7d883)
 
