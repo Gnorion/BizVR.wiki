@@ -8,6 +8,7 @@ function|The decision table is defined as a function with formal arguments and a
 entity|The decision table defines an entity and its component attributes|entity TOYS
 association|The decision table defines a relationship between two entities|association TOYS->COLORS
 constraints|The decision table defines constraints on the values of the attributes|constraints on color
+values|The decision table defines sets of values that attributes may take|
 
 * [[Defining Functions]] (a self contained decision table with well defined inputs and outputs and no side effects)
 * [[Defining Entities]] (the business objects and their component attributes)
