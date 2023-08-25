@@ -54,3 +54,5 @@ We could also have done this instead of line 3:
 This is reminiscent of a SQL query
 
 [[Alternate Representation for Resource Allocation]]
+
+back to [[BizVR Tutorial]]
