@@ -67,3 +67,5 @@ As soon as a resource is allocated it is marked as unavailable. This means we mi
 An alternative approach is to let the rules allocate all suitable resources to all possible tasks in one decision table and then in a second decision table review the assignments and pick the cheapest option.
 
 There's an example of that here: [[Transportation Scheduling Execution Example]]
+
+The decision tables are shown here [[Case Study Transportation Scheduling Approach 4 Pure Functions]]
