@@ -1,4 +1,4 @@
-back to [[Tutorial Creating Decision Table Functions]]
+back to [[Tutorial   Creating Decision Table Functions]]
 
 # Alternate Representation
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/d8260891-93c3-4c43-b93b-9f909b4fa8f5)
