@@ -61,3 +61,7 @@ This allows you to reveal a little more detail on the high level decision diagra
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/1b347fe6-c313-433a-a9db-ef955dc8de80)
 
+
+# NOTES
+As soon as a resource is allocated it is marked as unavailable. This means we might not allocate the least expensive option.
+An alternative approach is to let the rules allocate all suitable resources to all possible tasks in one decision table and then in a second decision table review the assignments and pick the cheapest option.
