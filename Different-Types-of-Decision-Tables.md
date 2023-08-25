@@ -1,6 +1,7 @@
 # Types of Decision Table
 Normally, decision tables are used as a grid layout for representing rules (i.e. conditions and actions)
 However, the decision table layout can be used for many other things:
+By starting the DT name with a keyword you can designate the type of the DT (and hence how it will be processed)
 *  [Defining Functions as Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Functions-as-Decision-Tables)
 *  [Defining Constraints in Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Constraints-in-Decision-Tables)
 *  [Defining Test Data as Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Test-Values-in-Decision-Tables)
