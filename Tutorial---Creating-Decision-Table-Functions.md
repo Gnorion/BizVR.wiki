@@ -55,7 +55,7 @@ This is reminiscent of a SQL query
 # Alternate Representation
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/d8260891-93c3-4c43-b93b-9f909b4fa8f5)
 
-This allows you to reveal a littl more detail on the high level decision diagram.
+This allows you to reveal a little more detail on the high level decision diagram.
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/1b347fe6-c313-433a-a9db-ef955dc8de80)
 
