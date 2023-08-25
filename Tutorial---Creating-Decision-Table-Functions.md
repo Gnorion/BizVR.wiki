@@ -1,3 +1,4 @@
+back to [[BizVR Tutorial]]
 # Tutorial   Creating Decision Table Functions
 
 BizVR supports many [[Different Types of Decision Tables]]
