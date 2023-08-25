@@ -1,5 +1,5 @@
 # Defining Abstract Decision Tables
-* Abstract decision tables can be design to solve certain kinds of problems at a very generic level.
+* Abstract decision tables can be designed to solve certain kinds of problems at a very generic level.
 * It does this by making use of function calls that have no implementation (in the abstract model)
 * In order to use an abstract decision the user will need to supply implementations of those functions as decision tables.
 * This is similar to the concept of Interfaces in programming languages
