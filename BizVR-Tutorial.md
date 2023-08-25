@@ -180,4 +180,5 @@ The inputs and outputs are defined, the decision logic is defined and the tables
 
 Congratulations!
 
+[[Tutorial - Creating Decision Table Functions]]
 [[Tutorial - Using The Validation Tool]]
