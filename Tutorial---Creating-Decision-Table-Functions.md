@@ -25,7 +25,7 @@ The output will also be json and will look like this
 
 In the middle is the decision table which implements the function **allocate(RESOURCES,TASKS)**
 
-Its important that the order of the arguments is the same in each place (inputs, Decision Table and Outputs)
+Its important that the order of the arguments is the same in each place (Inputs, Decision Table and Outputs)
 
 The decision table detail looks like this:
 
