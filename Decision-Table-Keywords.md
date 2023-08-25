@@ -18,6 +18,9 @@ parallel|defines logic that can be processed in parallel
 monitor|defines logic that can respond in real time to external events
 event|defines logic that can analyse complex event streams
 map/reduce|defines logic similar to Hadoop map/reduce
+dialogs|defines logic that can conduct manage user dialogs
+optimization|defines logic that can be processed by an optimization or constraint engine
+graphs|defines logic that can be processed by a graphing tool (eg graphDB)
 
 * [[Defining Functions]] (a self contained decision table with well defined inputs and outputs and no side effects)
 * [[Defining Entities]] (the business objects and their component attributes)
