@@ -35,5 +35,6 @@ Its important to remember that if you refer to additional variables in the rules
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/e3749bd1-060f-4d5b-b8ce-cb3254b7d883)
 
+back to [[Tutorial   Creating Decision Table Functions]]
 
 
