@@ -9,6 +9,7 @@ entity|The decision table defines an entity and its component attributes|entity 
 association|The decision table defines a relationship between two entities|association TOYS->COLORS
 constraints|The decision table defines constraints on the values of the attributes|constraints on color
 values|The decision table defines sets of values that attributes may take|
+abstract|The decision table solves a generic problem with empty placeholder functions. The user will need to supply concrete implementations of these functions that are relevant to their problem domain|allocate(RESOURCES,TASKS)
 
 * [[Defining Functions]] (a self contained decision table with well defined inputs and outputs and no side effects)
 * [[Defining Entities]] (the business objects and their component attributes)
