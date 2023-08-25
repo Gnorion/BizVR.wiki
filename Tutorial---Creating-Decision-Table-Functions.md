@@ -52,20 +52,4 @@ We could also have done this instead of line 3:
 
 This is reminiscent of a SQL query
 
-# Alternate Representation
-![image](https://github.com/Gnorion/BizVR/assets/75703354/d8260891-93c3-4c43-b93b-9f909b4fa8f5)
-
-Most likely there would be a separate function for checking that the resource capabilities meet the task requirements.
-
-This allows you to reveal a little more detail on the high level decision diagram.
-
-![image](https://github.com/Gnorion/BizVR/assets/75703354/1b347fe6-c313-433a-a9db-ef955dc8de80)
-
-
-# NOTES
-As soon as a resource is allocated it is marked as unavailable. This means we might not allocate the least expensive option.
-An alternative approach is to let the rules allocate all suitable resources to all possible tasks in one decision table and then in a second decision table review the assignments and pick the cheapest option.
-
-There's an example of that here: [[Transportation Scheduling Execution Example]]
-
-The decision tables are shown here [[Case Study Transportation Scheduling Approach 4 Pure Functions]]
+[[Alternate Representation for Resource Allocation]]
