@@ -13,6 +13,6 @@ Go back to this screen
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/4f194a7c-bb42-4001-8830-ffc98c081ffb)
                    
 ### 4. Click + to add inputs and outputs and enter the following
-![image](https://github.com/Gnorion/BizVR/assets/75703354/971b9209-33d2-43a3-ab86-f5aed68e6550)
+![image](https://github.com/Gnorion/BizVR/assets/75703354/bad55ece-d95a-4f4a-a2b7-f0acd9680c3f)
 
 ### 5. Save and return to the decision diagram
