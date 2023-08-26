@@ -44,7 +44,9 @@ Inputs and Output changes
 
 Here are the changes to make to the decision table (we'll go through what they mean a bit further down)
 
-![image](https://github.com/Gnorion/BizVR/assets/75703354/b62799e1-c27d-42e8-ac76-fd57805bef0b)
+**CAUTION - make sure you use curly braces { and }**
+
+![image](https://github.com/Gnorion/BizVR/assets/75703354/09445563-eb06-416d-bb45-e0c9154d96f8)
 
 After making these changes, the decision diagram will look like this
 
@@ -54,4 +56,20 @@ After making these changes, the decision diagram will look like this
 Some explanation:
 The expression (toy in TOYS} tells the decision table to apply the rules one toy at a time to every toy in the input collection.
 Each toy is processed independently of every other toy. For each toy the rules will determine the price. At the end the updated TOYS collection is returned.
+
+Now you should be able to run a test with multiple toys:
+
+![image](https://github.com/Gnorion/BizVR/assets/75703354/384eea40-490b-41e1-b743-405bafb5414b)
+
+What happens if you run a test for small green square?
+
+![image](https://github.com/Gnorion/BizVR/assets/75703354/416e1fbd-cdb6-444f-afc3-b8bdd1bfb281)
+
+You get no price. That's because there is no rule for that particular combination. Actually there are many other combinations for which price is undefined.
+
+So how can we identify those cases?
+
+Well, we could create a test case for every combination. Since there are two possibilities for color, size and shape there are 2x2x2=8 possible test cases. Not too hard to create those by hand. But what if there were seven colors (red, green, blue, white, yellow, purple, orange) and there were seven sizes (miniscule, tiny, small, medium, large, huge, gargantuan) and seven shapes (square, round, oval, cubic, oblate, tetrahedral, rhombicosidodecahedral)? Then we would have 7x7x7=343 different combinations. That would be time consuming to create by hand.
+
+So is there a way we can automate this? Yes, of course. [[Automating test data generation]]
 
