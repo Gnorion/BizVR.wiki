@@ -148,8 +148,6 @@ Use this button
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/853e9c88-6998-4e3b-96b6-27601b3febab)
 
-
-
 Congratulations!
 
 * [[How to test a decision model]]
