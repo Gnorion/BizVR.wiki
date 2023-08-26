@@ -153,5 +153,6 @@ Congratulations!
 
 * [[Tutorial How to test a decision model]]
 * [[Tutorial Testing with a collection of inputs]]
+* [[Tutorial Automating test data generation]]
 * [[Tutorial - Creating Decision Table Functions]]
 * [[Tutorial - Using The Validation Tool]]
