@@ -1,4 +1,4 @@
-# How to test a decision model
+# Tutorial How to test a decision model
 Your decision currently looks like this:
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/853e9c88-6998-4e3b-96b6-27601b3febab)
