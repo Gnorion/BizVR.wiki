@@ -3,7 +3,7 @@ In the previous section we showed how to set up the decision for execution as a 
 Each time you want to determine a price you need to call the decision with those three arguments.
 Generally this is how most decisions are structured.
 
-But suppose you want to invoke the decision ONCE as pass it a collection of MANY values of color, size and shape?
+But suppose you want to invoke the decision ONCE and pass it a collection of MANY values of color, size and shape?
 
 For example, maybe color, size and shape are characteristics of things called TOYS.
 In json we might represent this as:
