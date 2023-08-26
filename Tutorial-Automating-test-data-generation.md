@@ -26,4 +26,4 @@ This is very powerful! Its what generates all the possible combinations. So the 
 
 
 
-Ok, so now we can generate a whole bunch of test cases and run them, but is there a way we could automate the checking of the results too? Yes, of course. [[Automating the checking of results]]
+Ok, so now we can generate a whole bunch of test cases and run them, but is there a way we could automate the checking of the results too? Yes, of course. [[Tutorial Automating the checking of results]]
