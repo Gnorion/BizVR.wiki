@@ -5,11 +5,9 @@ The output from such a decision might look like this:
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/eeedcc1a-d19b-4aa6-969b-807c6a9c4d27)
 
-Which is exactly the input structure we need to  our toy pricing decision.
+Which is exactly the input structure we need to  our toy pricing decision. Of course, as we already discovered, many of these won't get a price since the rules don't yet cover a lot of these values. [[setting default price with exceptions covered by explicit rules]]
 
 Let's explore how this can be done using decision tables.
-
-# TODO step by step details on how to set up test data generation tables
 
 The decision will now look like this
 
