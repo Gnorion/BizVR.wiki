@@ -48,5 +48,10 @@ Here are the changes to make to the decision table (we'll go through what they m
 
 After making these changes, the decision diagram will look like this
 
+![image](https://github.com/Gnorion/BizVR/assets/75703354/f17e32ba-9010-46ab-9f27-588f190c8c83)
 
+
+Some explanation:
+The expression (toy in TOYS} tells the decision table to apply the rules one toy at a time to every toy in the input collection.
+Each toy is processed independently of every other toy. For each toy the rules will determine the price. At the end the updated TOYS collection is returned.
 
