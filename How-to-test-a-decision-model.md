@@ -20,18 +20,15 @@ Here are the detailed steps
 
 Also make sure the values are in single quotes like this:
 
-![image](https://github.com/Gnorion/BizVR/assets/75703354/2dfd288a-dfc2-4c03-a10a-764d092a4364)
+![image](https://github.com/Gnorion/BizVR/assets/75703354/0f7b249f-da4f-437b-9db3-5f87c54c0b01)
 
-With one more action line to return the result. **Make sure to save it**
+And modify the action line to return the result. **Make sure to save it**
 
 ### Now edit the inputs and outputs to look like this:
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/e0d9165e-c7ee-47b0-861e-f6ce1beef72d)
 
-# How to edit inputs and outputs
-
-### 2. Let's now return to the Inputs and Outputs
-Go back to this screen
+### 2. To do this, exit to this screen
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/50f423bb-a3a1-4e1b-8206-594e919f889b)
 
