@@ -45,7 +45,8 @@ And modify the action line to return the result. **Make sure to save it**
 ### 5. Save and return to the decision diagram
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/45d5349c-01e2-43fd-a5a1-a1452cbce32d)
-click on the symbol with none dots (execution)
+
+Click on the symbol with nine dots (execution)
 
 You will see this screen:
 
