@@ -1,12 +1,29 @@
-### 21. Now try adding another decision table to implement this rule:
-if price >25 then shipping is free
+# How to test a decision model
+Your decision currently looks like this:
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/e6faf1b5-dbf4-4dca-880e-3c6a9f68d7dd)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/853e9c88-6998-4e3b-96b6-27601b3febab)
 
-### 22. Save it and return to the decision diagram
-Notice how the two tables are now connected (automatically). This is because the output of DT01 (price) is an input to DT02
+While this correctly captures the decision and its component decision table, it is not yet executable.
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/f60af757-303c-4687-b738-ad8e67656174)
+In order to make it executable there are a number of additional steps:
+
+1. Define the decision table as a function with input and output arguments
+2. Define the inputs
+3. Define the output (as an invocation of the decision table function)
+
+Here are the detailed steps
+
+### 1. Click on the decision table and change its name to this:
+
+![image](https://github.com/Gnorion/BizVR/assets/75703354/ad31b501-27fa-4a7a-9caf-d6a9b45275e0)
+
+
+Also make sure the values are in single quotes like this:
+
+![image](https://github.com/Gnorion/BizVR/assets/75703354/2dfd288a-dfc2-4c03-a10a-764d092a4364)
+
+With one more action line to return the result. **Make sure to save it**
+
 
 ### 23. Let's now return to the Inputs and Outputs
 Go back to this screen
