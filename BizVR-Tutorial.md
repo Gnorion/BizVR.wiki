@@ -1,3 +1,4 @@
+* [[Tutorial How to test a decision model]]
 * [[Tutorial - Creating Decision Table Functions]]
 * [[Tutorial - Using The Validation Tool]]
 # BizVR Basic Tutorial - How to create your first decision model and decision table
@@ -150,6 +151,6 @@ Use this button
 
 Congratulations!
 
-* [[How to test a decision model]]
+* [[Tutorial How to test a decision model]]
 * [[Tutorial - Creating Decision Table Functions]]
 * [[Tutorial - Using The Validation Tool]]
