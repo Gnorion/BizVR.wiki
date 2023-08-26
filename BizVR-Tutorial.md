@@ -182,6 +182,6 @@ The inputs and outputs are defined, the decision logic is defined and the tables
 
 Congratulations!
 
-[[How to test a decision model]]
+* [[How to test a decision model]]
 * [[Tutorial - Creating Decision Table Functions]]
 * [[Tutorial - Using The Validation Tool]]
