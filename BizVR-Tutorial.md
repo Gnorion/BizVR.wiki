@@ -152,5 +152,6 @@ Use this button
 Congratulations!
 
 * [[Tutorial How to test a decision model]]
+* [[Tutorial Testing with a collection of inputs]]
 * [[Tutorial - Creating Decision Table Functions]]
 * [[Tutorial - Using The Validation Tool]]
