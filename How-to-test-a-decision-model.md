@@ -26,7 +26,7 @@ And modify the action line to return the result. **Make sure to save it**
 
 ### Now edit the inputs and outputs to look like this:
 
-![image](https://github.com/Gnorion/BizVR/assets/75703354/e0d9165e-c7ee-47b0-861e-f6ce1beef72d)
+![image](https://github.com/Gnorion/BizVR/assets/75703354/e6ff588f-e962-4414-bd84-6194d83cc29d)
 
 ### 2. To do this, exit to this screen
 
@@ -44,4 +44,25 @@ And modify the action line to return the result. **Make sure to save it**
 
 ### 5. Save and return to the decision diagram
 
-The inputs and outputs are defined, the decision logic is defined and the tables are connected.
+![image](https://github.com/Gnorion/BizVR/assets/75703354/45d5349c-01e2-43fd-a5a1-a1452cbce32d)
+click on the symbol with none dots (execution)
+
+You will see this screen:
+
+![image](https://github.com/Gnorion/BizVR/assets/75703354/ab0b44ea-8597-4175-b4bd-aaf30dac68eb)
+
+#### Enter the following json for your input values.
+
+{
+ "color":"red","size":"small","shape":"square"
+}
+
+![image](https://github.com/Gnorion/BizVR/assets/75703354/3d9a84ae-bc3a-424d-ada4-30f44435e56b)
+
+And then click the little gear symbol to execute the rules.
+
+You should see this (if you don't, carefully check the spelling and punctuation) :
+
+![image](https://github.com/Gnorion/BizVR/assets/75703354/92096002-4ded-43a8-9f21-1c97e305daba)
+
+
