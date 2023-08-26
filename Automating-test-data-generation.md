@@ -9,6 +9,21 @@ Which is exactly the input structure we need to  our toy pricing decision.
 
 Let's explore how this can be done using decision tables.
 
+# TODO step by step details on how to set up test data generation tables
+
+The decision will now look like this
+
+![image](https://github.com/Gnorion/BizVR/assets/75703354/a8fdbb4f-3766-42e0-a13e-aa8ce3cde60d)
+
+and the decision table looks like this
+
+![image](https://github.com/Gnorion/BizVR/assets/75703354/b8938a8a-fb17-4cd8-88f5-27370a5b6e9c)
+
+Notice that there are three collection binding statements eg {color in COLORS} {size in SIZES} and {shape in SHAPES}.
+
+This is very powerful! Its what generates all the possible combinations. So the output will be a collection of things each of which has an attribute for color, size and shape. Every thing generated will be different.
+
+
 
 
 Ok, so now we can generate a whole bunch of test cases and run them, but is there a way we could automate the checking of the results too? Yes, of course. [[Automating the checking of results]]
