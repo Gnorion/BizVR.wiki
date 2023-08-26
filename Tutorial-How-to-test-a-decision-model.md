@@ -66,4 +66,4 @@ You should see this (if you don't, carefully check the spelling and punctuation)
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/92096002-4ded-43a8-9f21-1c97e305daba)
 
-[[Testing with a collection of inputs]]
+[[Tutorial Testing with a collection of inputs]]
