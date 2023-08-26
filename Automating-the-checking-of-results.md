@@ -24,7 +24,7 @@ But notice that we have added some more actions:
 * We record the rule that was involved in making the decision
 * We also describe the reasoning in a bit more detail
 
-Of course someone has to determine what the expected price should be. Ideally that should be a business user who was not involved in creating the decision table. Essentially it serves as the acceptance criteria for determining if the solve the original business problem.
+Of course someone has to determine what the expected price should be. Ideally that should be a business user who was not involved in creating the decision table. Essentially it serves as the acceptance criteria for determining if the decision solves the original business problem.
 
 ## Discussion Point
 Do we really need to have a test case for every possible combination of the input values?
