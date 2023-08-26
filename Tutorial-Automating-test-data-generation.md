@@ -19,6 +19,8 @@ and the decision table looks like this
 
 Notice that there are three collection binding statements eg {color in COLORS} {size in SIZES} and {shape in SHAPES}.
 
+_Note: The reference to the "dummy" input is a temporary workaround - the rule conditions actually need some thing to test - without it you won't get any results_
+
 This is very powerful! Its what generates all the possible combinations. So the output will be a collection of things each of which has an attribute for color, size and shape. Every thing generated will be different.
 
 
