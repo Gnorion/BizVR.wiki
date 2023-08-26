@@ -28,6 +28,23 @@ With one more action line to return the result. **Make sure to save it**
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/e0d9165e-c7ee-47b0-861e-f6ce1beef72d)
 
-[[How to edit inputs and outputs]]
+# How to edit inputs and outputs
+
+### 2. Let's now return to the Inputs and Outputs
+Go back to this screen
+
+![image](https://github.com/Gnorion/BizVR/assets/75703354/50f423bb-a3a1-4e1b-8206-594e919f889b)
+
+### 3. Click on this symbol to edit the decision meta data
+
+![image](https://github.com/Gnorion/BizVR/assets/75703354/e72ddc39-cd51-4557-a89c-f50e0982266a)
+
+### 4.and then select the Input/Output tab 
+![image](https://github.com/Gnorion/BizVR/assets/75703354/4f194a7c-bb42-4001-8830-ffc98c081ffb)
+                   
+### 4. Click + to add inputs and outputs and enter the following
+![image](https://github.com/Gnorion/BizVR/assets/75703354/bad55ece-d95a-4f4a-a2b7-f0acd9680c3f)
+
+### 5. Save and return to the decision diagram
 
 The inputs and outputs are defined, the decision logic is defined and the tables are connected.
