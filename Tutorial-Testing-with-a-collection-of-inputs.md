@@ -71,5 +71,5 @@ So how can we identify those cases?
 
 Well, we could create a test case for every combination. Since there are two possibilities for color, size and shape there are 2x2x2=8 possible test cases. Not too hard to create those by hand. But what if there were seven colors (red, green, blue, white, yellow, purple, orange) and there were seven sizes (miniscule, tiny, small, medium, large, huge, gargantuan) and seven shapes (square, round, oval, cubic, oblate, tetrahedral, rhombicosidodecahedral)? Then we would have 7x7x7=343 different combinations. That would be time consuming to create by hand.
 
-So is there a way we can automate this? Yes, of course. [[Automating test data generation]]
+So is there a way we can automate this? Yes, of course. [[Tutorial Automating test data generation]]
 
