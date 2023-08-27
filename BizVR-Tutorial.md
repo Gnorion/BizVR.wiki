@@ -112,7 +112,7 @@ Exit to the decision diagram using this button:![image](https://github.com/Gnori
 
 **DO NOT USE THE BROWSER BACK BUTTON SINCE THAT WILL LOG YOU OFF**
 
-### 20. You should now see this
+### You should now see this
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/853e9c88-6998-4e3b-96b6-27601b3febab)
 
