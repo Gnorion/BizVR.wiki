@@ -151,8 +151,10 @@ Use this button
 
 Congratulations!
 
-* [[Tutorial How to test a decision model]]
+* [[Tutorial How to test a decision model]]  <<<< NEXT
 * [[Tutorial Testing with a collection of inputs]]
 * [[Tutorial Automating test data generation]]
+* [[Tutorial Automating the checking of results]]
+
 * [[Tutorial - Creating Decision Table Functions]]
 * [[Tutorial - Using The Validation Tool]]
