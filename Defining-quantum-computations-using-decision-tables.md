@@ -12,6 +12,7 @@ Shor's algorithm consists of two parts:
 2. A quantum algorithm to solve the order-finding problem.
 
 [Deutsch Algorithm for determining if a function is balanced](https://people.vcu.edu/~sgharibian/courses/CMSC491/notes/Lecture%206%20-%20Deutsch's%20algorithm.pdf)
+
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/0fc08b96-2783-4052-adc3-b025270794a3)
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/06a0ae58-edf9-4b8e-86f3-2bd6bde5c78e)
