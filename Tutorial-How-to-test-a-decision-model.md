@@ -52,7 +52,7 @@ You will see this screen:
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/ab0b44ea-8597-4175-b4bd-aaf30dac68eb)
 
-#### Enter the following json for your input values.
+#### Enter the following json for your input values (or just copy/paste).
 
 {
  "color":"red","size":"small","shape":"square"
