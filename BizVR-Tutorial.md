@@ -61,7 +61,7 @@ Once logged in you should see something similar to this. Your partition may be e
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/6329e46b-cfbe-45a5-9553-ae917a13d73f)
 
-Notice the extra tab for Inputs/Outputs. Well come back to that later.
+Notice the extra tab for Inputs/Outputs. We’ll come back to that later.
 
 The empty decision will look like this
 
