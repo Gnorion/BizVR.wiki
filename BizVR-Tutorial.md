@@ -67,11 +67,8 @@ The empty decision will look like this
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/470c22e8-2956-46c6-bc8b-2476aa181b13)
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/3e60a954-fde1-4746-ada6-011c51a96bde) this symbol will go back one level 
-
-![image](https://github.com/Gnorion/BizVR/assets/116698180/de6c28e7-5cb1-4c5b-9bb5-34d6255f8d05) this symbol will create a decision table inside your decision
-
-![image](https://github.com/Gnorion/BizVR/assets/116698180/cff19044-8c9a-4d3f-a1ec-ab8a1a04a94e) this symbol will generate a JSON export file containing your decision 
+![image](https://github.com/Gnorion/BizVR/assets/116698180/3e60a954-fde1-4746-ada6-011c51a96bde) this symbol will go back one level. 
+![image](https://github.com/Gnorion/BizVR/assets/116698180/de6c28e7-5cb1-4c5b-9bb5-34d6255f8d05) this symbol will create a decision table. 
 
 ### 11. Click the + to create a new decision table and name it
 
@@ -107,18 +104,15 @@ and then toggle the cell options back to the condensed view
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/e50863c4-c165-4e83-9f5d-ab00bdebf9ab)
 
-### 17. Now complete the table by filling in the rules
+### 17. Now complete the table by filling in the rules. Don't forget to save it
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/e3fc17f0-a9e9-40f6-b8c8-53f11db04494)
 
-### 18. Don't forget to save it
-### 19. Return to the decision diagram
-Use this button 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/7223184e-099d-4eb1-a65a-db056a803096)
+Exit to the decision diagram using this button:![image](https://github.com/Gnorion/BizVR/assets/116698180/7223184e-099d-4eb1-a65a-db056a803096)
 
 **DO NOT USE THE BROWSER BACK BUTTON SINCE THAT WILL LOG YOU OFF**
 
-### 20. You should see this
+### 20. You should now see this
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/853e9c88-6998-4e3b-96b6-27601b3febab)
 
