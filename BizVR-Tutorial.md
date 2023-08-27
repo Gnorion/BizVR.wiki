@@ -63,13 +63,9 @@ Once logged in you should see something similar to this. Your partition may be e
 
 Notice the extra tab for Inputs/Outputs. Well come back to that later.
 
-### 10. Now click on the decision to open it.
-
-![image](https://github.com/Gnorion/BizVR/assets/116698180/911c24cc-47c7-483a-9ff2-3600f71bc77e)
-
 The empty decision will look like this
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/b14888a8-b804-4ebe-ba54-4c042a638a4b)
+![image](https://github.com/Gnorion/BizVR/assets/75703354/470c22e8-2956-46c6-bc8b-2476aa181b13)
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/3e60a954-fde1-4746-ada6-011c51a96bde) this symbol will go back one level 
 
@@ -81,9 +77,7 @@ The empty decision will look like this
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/05c76006-e86e-471c-be9a-739aadd43b64)
  
-Save it using 
-
-![image](https://github.com/Gnorion/BizVR/assets/116698180/1a960c68-6e2b-4d7d-aec5-9d9a01bcccfa)
+Save it using ![image](https://github.com/Gnorion/BizVR/assets/116698180/1a960c68-6e2b-4d7d-aec5-9d9a01bcccfa)
 
 Now your screen should look like this:
 
@@ -94,9 +88,7 @@ Initially you will see this screen
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/422c4223-2f5d-4475-91c5-8bb10ee6e6c9)
 
-look for this symbol which allows you to add rows to the table
-
-![image](https://github.com/Gnorion/BizVR/assets/116698180/336be7af-9c9f-4a28-9caa-aff85905089b)
+look for this symbol which allows you to add rows to the table ![image](https://github.com/Gnorion/BizVR/assets/116698180/336be7af-9c9f-4a28-9caa-aff85905089b)
 
 ### 13. Click to get into edit mode
 
