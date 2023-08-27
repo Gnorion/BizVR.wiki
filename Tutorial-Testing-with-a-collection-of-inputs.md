@@ -54,8 +54,8 @@ After making these changes, the decision diagram will look like this
 
 
 Some explanation:
-The expression (toy in TOYS} tells the decision table to apply the rules one toy at a time to every toy in the input collection.
-Each toy is processed independently of every other toy. For each toy the rules will determine the price. At the end the updated TOYS collection is returned.
+The expression **{toy in TOYS}** tells the decision table to apply the rules one toy at a time to every toy in the input collection.
+Each toy is processed independently of every other toy. For each toy the rules will determine the price. At the end the updated **TOYS** collection is returned.
 
 Now you should be able to run a test with multiple toys:
 
