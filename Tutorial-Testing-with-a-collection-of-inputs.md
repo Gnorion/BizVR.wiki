@@ -8,11 +8,11 @@ But suppose you want to invoke the decision ONCE and pass it a collection of MAN
 For example, maybe color, size and shape are characteristics of things called TOYS.
 In json we might represent this as:
 
-{
-"TOYS":[
-{"color": "red","shape": "square","size": "small"},
-{"color": "green","shape": "round","size": "large"}
-]}
+**{**
+**"TOYS":[**
+**{"color": "red","shape": "square","size": "small"},**
+**{"color": "green","shape": "round","size": "large"}**
+**]}**
 
 At this point I recommend you make a copy of the decision.
 To do this click the down arrow to export the json form of the decision model
