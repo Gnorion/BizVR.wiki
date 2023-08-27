@@ -1,7 +1,7 @@
 # Automating test data generation
 
 In this section we will see how you can create a decision that will generate all possible combinations of various input values.
-The output from such a decision might look like this:
+The inputs and output from such a decision might look like this:
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/eeedcc1a-d19b-4aa6-969b-807c6a9c4d27)
 
