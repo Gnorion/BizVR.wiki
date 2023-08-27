@@ -54,9 +54,9 @@ You will see this screen:
 
 #### Enter the following json for your input values (or just copy/paste).
 
-{
- "color":"red","size":"small","shape":"square"
-}
+**{**
+ **"color":"red","size":"small","shape":"square"**
+**}**
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/3d9a84ae-bc3a-424d-ada4-30f44435e56b)
 
