@@ -1,4 +1,5 @@
 # Tutorial Some Examples of JSON
+You can copy/paste this JSON if you need it in order to execute the tutorial examples.
 ## Tutorial 1: Three unrelated properties (color, size and shape)
 ```js
 { "color":"red","size":"small","shape":"square"}
