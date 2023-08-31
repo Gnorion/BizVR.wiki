@@ -74,11 +74,11 @@ Note the name "toy" does not appear in the json, just the name of the collection
    {"type":"retail","name":"jones",
     "ORDERS":[
 	{"method":"online","order number":1,
-         "ITEMS":[{"sku":"1108","qty":5},
-                  {"sku":"2639","qty":5}]},
+         "ITEMS":[{"sku":"1108","qty":3},
+                  {"sku":"2639","qty":3}]},
         {"method":"online","order number":2,
-         "ITEMS":[{"sku":"5508","qty":1},
-                  {"sku":"2639","qty":2}]}
+         "ITEMS":[{"sku":"5508","qty":4},
+                  {"sku":"2639","qty":1}]}
 	]}
 ]}
 ```
