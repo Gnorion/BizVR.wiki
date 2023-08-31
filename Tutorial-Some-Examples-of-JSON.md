@@ -59,3 +59,14 @@ Note the name "toy" does not appear in the json, just the name of the collection
   ]
 }
 ```
+## CUSTOMERS, ORDERS and ITEMS
+```js
+{"CUSTOMERS":[
+    {"type":"retail",
+    "ORDERS":[
+	{"method":"online",
+         "ITEMS":[{"sku":"1108","qty":5},
+                  {"sku":"2639","qty":5}]}
+	]}
+]}
+```
