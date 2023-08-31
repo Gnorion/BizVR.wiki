@@ -76,21 +76,21 @@ Note the name "toy" does not appear in the json, just the name of the collection
 ## CUSTOMERS, ORDERS and ITEMS
 ```js
 {"CUSTOMERS":[
-    {"type":"retail","name":"smith",
+    {"type":"retail","name":"smith","customer number":"A123456",
     "ORDERS":[
-	{"method":"online","order number":1,
+	{"method":"online","order number":"A1",
          "ITEMS":[{"sku":"1108","qty":5},
                   {"sku":"2639","qty":5}]},
-        {"method":"online","order number":2,
+        {"method":"online","order number":"A2",
          "ITEMS":[{"sku":"5508","qty":1},
                   {"sku":"2639","qty":2}]}
 	]},
-   {"type":"retail","name":"jones",
+   {"type":"retail","name":"jones",,"customer number":"B987654",
     "ORDERS":[
-	{"method":"online","order number":1,
+	{"method":"online","order number":"B1",
          "ITEMS":[{"sku":"1108","qty":3},
                   {"sku":"2639","qty":3}]},
-        {"method":"online","order number":2,
+        {"method":"online","order number":"B2",
          "ITEMS":[{"sku":"5508","qty":4},
                   {"sku":"2639","qty":1}]}
 	]}
