@@ -20,7 +20,7 @@ Note the name "toy" does not appear in the json, just the name of the collection
 "TOYS":[
     {"color": "red",  "shape": "square","size": "small"},
     {"color": "green","shape": "square","size": "large"},
-    {"color": "blue", "shape": "round", "size": "large"},
+    {"color": "blue", "shape": "round", "size": "large"}
        ]
 }
 ```
