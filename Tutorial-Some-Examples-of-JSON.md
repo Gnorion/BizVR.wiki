@@ -62,6 +62,16 @@ Note the name "toy" does not appear in the json, just the name of the collection
   ]
 }
 ```
+## A Collection of PERSONS
+```js
+{"PERSONS":[
+    {"name":"tom","gender":"m","hobby":"skydiving","zip":"12345","available":"yes"},
+    {"name":"mary","gender":"f","hobby":"skydiving","zip":"12345","available":"yes"},
+    {"name":"jill","gender":"f","hobby":"skydiving","zip":"12345","available":"yes"},
+    {"name":"john","gender":"m","hobby":"skydiving","zip":"12345","available":"yes"}
+    ]
+}
+```
 ## CUSTOMERS, ORDERS and ITEMS
 ```js
 {"CUSTOMERS":[
