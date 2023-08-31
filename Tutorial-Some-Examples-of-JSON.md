@@ -28,12 +28,12 @@ Note the name "toy" does not appear in the json, just the name of the collection
 ```js
 {"CHILDREN":[
     {"name":"billy",
-     "TOYS":[{"name":"train","color":"red"},
-             {"name":"teddy bear","color":"brown"}]
+     "TOYS":[{"type":"train","color":"red"},
+             {"type":"teddy bear","color":"brown"}]
      },
    {"name":"mary",
-     "TOYS":[{"name":"bicycle","color":"blue"},
-             {"name":"roller skates","color":"pink"}]
+     "TOYS":[{"type":"bicycle","color":"blue"},
+             {"type":"roller skates","color":"pink"}]
      }
   ]
 }
