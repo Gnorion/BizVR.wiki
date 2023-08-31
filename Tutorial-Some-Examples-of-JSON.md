@@ -38,6 +38,9 @@ Note the name "toy" does not appear in the json, just the name of the collection
   ]
 }
 ```
+## A Collection of colors
+```js
+{"COLORS":["red","green","blue","yellow","orange"]}
 
 ## A Collection of the nine digits from 1 thru 9
 ```js
@@ -47,15 +50,15 @@ Note the name "toy" does not appear in the json, just the name of the collection
 ```js
 {
 "REINDEER":[
-    {"name":"Blitzen"},
-    {"name":"Dasher"},
-    {"name":"Rudolph"},
-    {"name":"Cupid"},
-    {"name":"Prancer"},
-    {"name":"Vixen"},
-    {"name":"Comet"},
-    {"name":"Donder"},
-    {"name":"Dancer"} 
+    {"name":"Blitzen","gender":"male"},
+    {"name":"Dasher", "gender":"female"},
+    {"name":"Rudolph","gender":"male"},
+    {"name":"Cupid",  "gender":"male"},
+    {"name":"Prancer","gender":"male"},
+    {"name":"Vixen",  "gender":"female"},
+    {"name":"Comet",  "gender":"male"},
+    {"name":"Donder", "gender":"male"},
+    {"name":"Dancer", "gender":"female"} 
   ]
 }
 ```
