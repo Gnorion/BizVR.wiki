@@ -1,0 +1,61 @@
+# Tutorial Some Examples of JSON
+## Tutorial 1: Three unrelated properties (color, size and shape)
+```js
+{ "color":"red","size":"small","shape":"square"}
+```
+## Tutorial 2: single object named "toy" with three properties
+```js
+{  "toy": 
+  {
+    "color": "red",
+    "size":  "small",
+    "shape": "square"
+  }
+}
+```
+## A collection (named TOYS) consisting of one or more toy (as defined above)
+Note the name "toy" does not appear in the json, just the name of the collection (TOYS)
+```js
+{
+"TOYS":[
+    {"color": "red",  "shape": "square","size": "small"},
+    {"color": "green","shape": "square","size": "large"},
+    {"color": "blue", "shape": "round", "size": "large"},
+       ]
+}
+```
+## A collection named CHILDREN each of which has a name and a collection of TOYS
+```js
+{"CHILDREN":[
+    {"name":"billy",
+     "TOYS":[{"name":"train","color":"red"},
+             {"name":"teddy bear","color":"brown"}]
+     },
+   {"name":"mary",
+     "TOYS":[{"name":"bicycle","color":"blue"},
+             {"name":"roller skates","color":"pink"}]
+     }
+  ]
+}
+```
+
+## A Collection of the nine digits from 1 thru 9
+```js
+{"DIGITS":[1,2,3,4,5,6,7,8,9]}
+```
+## Santa's Reindeer
+```js
+{
+"REINDEER":[
+    {"name":"Blitzen"},
+    {"name":"Dasher"},
+    {"name":"Rudolph"},
+    {"name":"Cupid"},
+    {"name":"Prancer"},
+    {"name":"Vixen"},
+    {"name":"Comet"},
+    {"name":"Donder"},
+    {"name":"Dancer"} 
+  ]
+}
+```
