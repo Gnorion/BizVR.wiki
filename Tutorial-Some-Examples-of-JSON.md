@@ -41,7 +41,7 @@ Note the name "toy" does not appear in the json, just the name of the collection
 ## A Collection of colors
 ```js
 {"COLORS":["red","green","blue","yellow","orange"]}
-
+```
 ## A Collection of the nine digits from 1 thru 9
 ```js
 {"DIGITS":[1,2,3,4,5,6,7,8,9]}
