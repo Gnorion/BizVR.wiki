@@ -1,4 +1,4 @@
-# Defining Test Values in Decision Tables
+# Defining Test Values as Decision Tables
 These values can be used for automatic generation of test data
 
 * The validation engine will automatically include values that are set or tested in the actual rules. 
