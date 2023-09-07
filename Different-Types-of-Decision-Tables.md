@@ -19,11 +19,11 @@ However, the decision table layout can be used for many other things:
 *  [[Defining Logic Programming Using Decision Tables]]
 *  [[Defining Database Access Using Decision Tables]]
 *  [[Defining Ontologies Using Decision Tables]]
-*  [[Defining RDF Triples Processing Using Decision Tables]]
+*  [[Defining RDF Triple Processing Using Decision Tables]]
 *  [[Defining Grammars using Decision Tables]]
 *  [[Defining Quantum computations using decision tables]]
 *  [[Defining AI models using Decision Tables]]
-*  [[Defining electrical circuits using Decision Tables]]
+*  [[Defining Electrical Circuits using Decision Tables]]
 
 By starting the DT name with a keyword you can designate the type of the DT (and hence how it will be processed) [[Decision Table Keywords]]
 
