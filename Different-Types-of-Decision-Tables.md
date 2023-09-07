@@ -22,7 +22,7 @@ However, the decision table layout can be used for many other things:
 *  [Defining Ontologies Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Ontologies-Using-Decision-Tables)
 *  [Defining RDF Processing Using  Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining--RDF-Triple-Processing-Using-Decision-Tables)
 *  [Defining Formal Grammars using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Grammars-Using-Decision-Tables)
-*  [[Defining quantum computations using decision tables]]
+*  [[Defining Quantum computations using decision tables]]
 
 By starting the DT name with a keyword you can designate the type of the DT (and hence how it will be processed) [[Decision Table Keywords]]
 
