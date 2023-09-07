@@ -4,7 +4,7 @@ However, the decision table layout can be used for many other things:
 
 *  [[Defining Functions as Decision Tables]]
 *  [[Defining Constraints in Decision Tables]]
-*  [[Defining Test Data as Decision Tables]]
+*  [[Defining Test Values as Decision Tables]]
 *  [[Defining Abstract Decision Tables]]
 *  [[Defining Lookup Tables as Decision Tables]]
 *  [[Defining Pattern matching Logic as Decision Tables]]
