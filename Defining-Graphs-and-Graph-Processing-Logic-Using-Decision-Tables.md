@@ -26,3 +26,13 @@ This can also be represented as a json structure:
   ]
 }
 ```
+
+Or as a GraphViz definition:
+```js
+digraph U {size="20,20";
+    mike->richard	[label=parent,color=red]
+    richard->ryan	[label=sibling,color=blue,style=dotted]
+    richard->jonathan	[label=sibling,color=blue,style=dotted]
+}
+```
+
