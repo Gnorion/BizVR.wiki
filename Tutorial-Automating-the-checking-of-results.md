@@ -40,22 +40,22 @@ So what is the price of a large red square? Is it 5 (according to rule 1). Or, i
 Whether we get a price of 5 or 15 depends entirely on what order the rules get executed. So we really need the business to refine the rules to remove any ambiguity
 
 More to follow on
-* Checking the consistency of the rules
-* Checking the completeness of the rule
-* Checking the rules for redundancies
-* Checking the rules for values set but not tested
-* Checking the rules for values tested but not set
-* Checking the rules for constraint violations
-* Checking the rules for refactoring opportunities
-* Checking the rules for paths from the inputs to the outputs
-* Defining an Ontology (Entities, Attributes, Associations)
-* Including javascript libraries to extend functionality
-* Defining different kinds of decision table
-* Drawing graphs of the various dependencies within and across decision models
-* * Dependencies between attributes
-* * Dependencies between rules
-* * Dependencies between decision tables
-* * Dependencies between decisions
+* [[Checking the consistency of the rules]]
+* [[Checking the completeness of the rule]]
+* [[Checking the rules for redundancies]]
+* [[Checking the rules for values set but not tested]]
+* [[Checking the rules for values tested but not set]]
+* [[Checking the rules for constraint violations]]
+* [[Checking the rules for refactoring opportunities]]
+* [[Checking the rules for paths from the inputs to the outputs]]
+* [[Defining an Ontology (Entities, Attributes, Associations)]]
+* [[Including javascript libraries to extend functionality]]
+* [[Defining different kinds of decision table]]
+* [[Drawing graphs of the various dependencies within and across decision models]]
+* * [[Dependencies between attributes]]
+* * [[Dependencies between rules]]
+* * [[Dependencies between decision tables]]
+* * [[Dependencies between decisions]]
 
 
 
