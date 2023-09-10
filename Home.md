@@ -30,7 +30,7 @@ Feature|BizVR|BizCOD|BizOnt|BizGraph
 -|-|-|-|-
 Intended User|Business (and programmers)|Programmers|Both|Both|
 Intended Use|Modeling Business Decisions|Any kind of programming|Defining the meaning of the data|Showing the relationships between things
-Execution Method|Inferencing|Procedural|n/a|n/a
+Execution Method|Inferencing, functional|Procedural|n/a|n/a
 Execution Control|Automatic or explicit|Programmer specifies the execution sequence in code
 Modeling Paradigm|Formatted Decision tables |Free form programmatic Code|Diagram or Code|Graph
 Example|Similar to creating a spreadsheet|Similar to writing an essay|Similar to creating a UML model|Similar to creating a network diagram
