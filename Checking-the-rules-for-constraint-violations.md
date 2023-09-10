@@ -12,7 +12,7 @@ In this decision there is one decision table (DCM03) that contains the business 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/6dabd153-12da-4841-8049-a8d5972450fa)
 
 At design time, the validation engine will detect these issues:
-```js
+```
 R1 DCM03  sets a value that breaks a constraint on attribute age 
 age=999 does not meet any of these constraints in[0..100] or >1000
 
