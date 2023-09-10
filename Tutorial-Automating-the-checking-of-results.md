@@ -41,7 +41,7 @@ Whether we get a price of 5 or 15 depends entirely on what order the rules get e
 
 More to follow on
 * [[Checking the consistency of the rules]]
-* [[Checking the completeness of the rule]]
+* [[Checking the completeness of the rules]]
 * [[Checking the rules for redundancies]]
 * [[Checking the rules for values set but not tested]]
 * [[Checking the rules for values tested but not set]]
