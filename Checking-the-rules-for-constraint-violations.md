@@ -1,5 +1,5 @@
 # Checking the rules for constraint violations 
-BizVR allows you to define constraints on the values that variables may take. These constraints are used at design time to check if you have written any rules that might break a constraint
+BizVR allows you to define constraints on the values that variables may take. These constraints are used at design time to check if you have written any rules that might break a constraint either by testing a value that is not allowed or by setting a value that is not allowed.
 This differs from actual business rules that you might write to check the values of variables - those rules are only effective at execution time. You might use both techniques in a decision model.
 Here's an example:
 
@@ -24,3 +24,5 @@ if color ='purple' does not meet any of these constraints ='red' or ='green' or 
 ```
 Constraints apply independently to the variable they constrain.
 If you have constraints that are conditional then they need to be defined as business rules in a decision table.
+
+Most likely the definitions of the constraints would be a  part of the ontology that is shared by all decisions in a project in the same way that entity and attribute definitions can be shared.
