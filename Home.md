@@ -39,7 +39,7 @@ Learning Time|hours|days|hours|hours
 Layout|Tabular - fill in cells in a table|Textual - write everything out in a document|Graphical or textual|Graphical
 Views|Decision tables may be viewed from different perspectives|no equivalent for code|Ontologies may be viewed from different perspectives
 Appearance|Consistent layout for all problems|Layouts typically different for each problem
-Interaction|Tables can invoke code|Code can invoke tables|Tables and code refer to Ontology|Tables and Code can traverse graph
+Interaction|Tables can invoke code|Code can invoke tables|Tables and code refer to Ontology|Tables and Code can traverse graph. Decisions can be modeled as graphs
 Methods|Defined as decision tables|Defined in Code
 Functions|Defined as decision tables|Defined in Code
 Abstract Functions|Can be specified as Decision tables|Can be specified in code
