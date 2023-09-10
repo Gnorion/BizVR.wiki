@@ -1,0 +1,25 @@
+# Checking the rules for constraint violations 
+BizVR allows you to define constraints on the values that variables may take. These constraints are used at design time to check if you have written any rules that might break a constraint
+This differs from actual business rules that you might write to check the values of variables - those rules are only effective at execution time. You might use both techniques in a decision model.
+Here's an example:
+
+![image](https://github.com/Gnorion/BizVR/assets/75703354/8911a0e3-42fb-473b-badd-e69cc70ce09e)
+
+In this decision there is one decision table that contains the business rules (DCM03) and a second table named "constraints on Color,Age,Category" that contains the constraints
+
+![image](https://github.com/Gnorion/BizVR/assets/75703354/681f1a65-fec7-4349-ae3d-0a2634bbc335)
+
+![image](https://github.com/Gnorion/BizVR/assets/75703354/6dabd153-12da-4841-8049-a8d5972450fa)
+
+At design time, the validation engine will detect these issues:
+```js
+R1 DCM03  sets a value that breaks a constraint on attribute age 
+age=999 does not meet any of these constraints in[0..100] or >1000
+
+R1 DCM03 Business Rules sets a value that breaks a constraint on attribute category 
+category='YY' does not meet any of these constraints in['AA'..'XX']
+
+R1 DCM03 Business Rules tests a condition with a value that breaks a constraint on attribute color
+if color ='purple' does not meet any of these constraints ='red' or ='green' or ='blue' or ='yellow'
+```
+
