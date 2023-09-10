@@ -15,6 +15,7 @@
 * [[TLP Insurance Case Studies]]
 * [BizDev Home](https://github.com/AionNext/BizDev/wiki)
 * [[Decision Table Syntax and Semantics]]
+* [[Rule Validation]]
 
 # What is BizVR
 BizVR is a cloud based environment for creating, testing, deploying and managing [[Business Decisions]]. It is typically used alongside BizCOD (also browser based) which is intended for general purpose programming.
