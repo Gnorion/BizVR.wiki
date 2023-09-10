@@ -19,11 +19,11 @@ The decision box in between represents a mapping from the input(s) to the output
 Often these rules exist in the heads of the business experts or they may have been written down in some documentation.
 For example, here are some rules for determining price based on color, size and shape:
 
-* small red toys are 
-* large, square toys are 0
-* round, green toys are 5
+* red toys are $5
+* large, square toys are $10
+* round, green toys are $15
 
-These rules can be represented in a decision table inside the decision:
+These rules can be represented by a table inside the decision:
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/f89dd25f-a894-45d5-8e22-720c9b03a647)
 
@@ -43,6 +43,7 @@ Once the rules are represented in table format we can apply some verification ch
 For example what is the price of a small red square? Is it $5 (rule 1) or is it $10 (rule 2)? In this case the rules are ambiguous and need to be updated to resolve the inconsistency.
 
 We might do this by modifying rule 1 slightly so that small red toys are $5
+
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/1817dfdf-ccb8-493c-a12e-a0dc4eb5d182).
 
 But we also need to check that the rules cover all possibilities. 
@@ -57,7 +58,11 @@ For example:
 
 Note: This table makes the assumption that colors are red or green, sizes are small or large and shapes are square or round.
 
-If at some point blue toys are allowed then we need to add rules to cover blue toys
+If at some point blue toys are allowed then we need to add rules to cover blue toys. We might also consider adding rules to reject any toys with invalid color, size or shape. Most likely that would be done in a separate "data validation" table though it could also be done in the pricing table.
+
+Whether we add tables to handle invalid data or not depends a lot on how much we "trust" the data. If its raw data being typed on a keyboard then it could be anything. But if its data that has already gone through some previous validation processing then we may not need to repeat those checks in our decision table.
+
+When a decision makes some assumptions about the quality of the inputs we can specify those using "constraints". Any inputs not meeting those constraints will not be processed by the decision.
 
 
 
