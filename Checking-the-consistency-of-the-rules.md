@@ -33,5 +33,13 @@ _Attribute group is set to 'A' by rule R1 DT01 and 'C' by rule R1 DT02 when  (he
 
 Actually there are some other conflicts - can you find them?
 
+## Conflicting Conditions
+Its also possible to create conditions that are in conflict - meaning the rule can never execute.
+
+![image](https://github.com/Gnorion/BizVR/assets/75703354/915c4242-026e-47e1-b5ea-8eed615316e4)
+
+_R1 DT01: condition length  in[0..100] excludes  >100_
+
+
 
 
