@@ -9,10 +9,6 @@ In this example the conditions for the rules are different but they overlap for 
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/5b768820-616d-44f8-9025-90a5abec2e29)
 
-In this example the conditions do not overlap, but the actions (within each rule) are in conflict:
-
-![image](https://github.com/Gnorion/BizVR/assets/75703354/a24571bf-f8c0-45f9-895c-ae95cc20e088)
-
 It can be harder to spot overlaps when numeric ranges are involved.
 
 In this example the conflict occurs when length and height are both 10:
@@ -32,6 +28,15 @@ The conflict occurs because
 _Attribute group is set to 'A' by rule R1 DT01 and 'C' by rule R1 DT02 when  (height  <50) or (width  <50) and length in (50..100]_
 
 Actually there are some other conflicts - can you find them?
+
+
+## Conflicting Actions
+In this example the conditions do not overlap, but the actions (within each rule) are in conflict:
+
+![image](https://github.com/Gnorion/BizVR/assets/75703354/a24571bf-f8c0-45f9-895c-ae95cc20e088)
+
+_R1 DT03 attribute price is set to both 10 and 5 when this rule is executed_
+_R2 DT03 attribute price is set to both 10 and 15 when this rule is executed_
 
 ## Conflicting Conditions
 Its also possible to create conditions that are in conflict - meaning the rule can never execute.
