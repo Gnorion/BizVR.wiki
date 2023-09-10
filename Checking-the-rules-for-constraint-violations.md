@@ -5,7 +5,7 @@ Here's an example:
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/8911a0e3-42fb-473b-badd-e69cc70ce09e)
 
-In this decision there is one decision table that contains the business rules (DCM03) and a second table named "constraints on Color,Age,Category" that contains the constraints
+In this decision there is one decision table (DCM03) that contains the business rules and a second table named "constraints on Color,Age,Category" that contains the constraints.
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/681f1a65-fec7-4349-ae3d-0a2634bbc335)
 
@@ -22,4 +22,5 @@ category='YY' does not meet any of these constraints in['AA'..'XX']
 R1 DCM03 Business Rules tests a condition with a value that breaks a constraint on attribute color
 if color ='purple' does not meet any of these constraints ='red' or ='green' or ='blue' or ='yellow'
 ```
-
+Constraints apply independently to the variable they constrain.
+If you have constraints that are conditional then they need to be defined as business rules in a decision table.
