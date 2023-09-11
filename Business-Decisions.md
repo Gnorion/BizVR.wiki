@@ -60,7 +60,7 @@ Note: This table makes the assumption that colors are red or green, sizes are sm
 
 If at some point blue toys are allowed then we need to add rules to cover blue toys. We might also consider adding rules to reject any toys with invalid color, size or shape. Most likely that would be done in a separate "data validation" table though it could also be done in the pricing table.
 
-Whether we add tables to handle invalid data or not depends a lot on how much we "trust" the data. If its raw data being typed on a keyboard then it could be anything. But if its data that has already gone through some previous validation processing then we may not need to repeat those checks in our decision table.
+Whether we add tables to handle invalid data or not depends a lot on how much we "trust" the data. If it is raw data being typed on a keyboard then it could be anything. But if its data that has already gone through some previous validation processing then we may not need to repeat those checks in our decision table.
 
 When a decision makes some assumptions about the quality of the inputs we can specify those using "constraints". Any inputs not meeting those constraints will not be processed by the decision.
 
