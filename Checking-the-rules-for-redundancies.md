@@ -32,7 +32,7 @@ what's left:
 if x in [600..700] or in [0..500] or in [800..900] or > 70 then w is 1 
 R6 : if x < 0 then w is 2  
 ```
-This expression can be further simplified to the following
+These expressions can be further simplified to the following
 ```
 R1 DT01 if x >= 0 then w = 1
 R2 DT01 if x < 0 then w=2
