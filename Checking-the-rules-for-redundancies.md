@@ -20,12 +20,12 @@ In this example:
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/b659a8fe-3a1a-4697-9849-c69595b25c22)
 ```
-(eliminate R3) because R1 in[0..500] is more general than R3 in[450..495]  
-(eliminate R4) because R1 in[0..500] is more general than R4 in[40..50]    
-(merge R1 with R2) because in[600..700] or in[0..500] can be combined as [0..500],[600..700] ->R1+R2
-(merge R5 with R1+R2): because these in[600..700] or in[0..500] or in[800..900] can be combined as [0..500],[600..700],[800..900] -> R5+R2+R1
+(eliminate R3) because R1 [0..500] is more general than R3 [450..495]  
+(eliminate R4) because R1 [0..500] is more general than R4 [40..50]    
+(merge R1 with R2) because [600..700] or [0..500] can be combined as [0..500],[600..700]
+(merge R5 with R1+R2) because [600..700] or [0..500] or [800..900] can be combined as [0..500],[600..700],[800..900]
 (eliminate R7): because R8: >70 is more general than  >900 
-(merge R8 with R2+R1+R5): because  in[600..700] or  in[0..500] or  in[800..900] or  >70 can be combined as  [0..500],[600..700],[800..900],>70
+(merge R8 with R2+R1+R5): because [600..700] or [0..500] or [800..900] or >70 can be combined as  [0..500],[600..700],[800..900],>70
 ```
 what's left:
 ```
