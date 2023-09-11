@@ -1,4 +1,4 @@
-# Checking the rules for values set but not tested
+# Checking the rules for values set and tested
 
 Suppose we have these two decision tables.
 
