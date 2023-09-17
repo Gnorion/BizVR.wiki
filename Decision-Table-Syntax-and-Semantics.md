@@ -32,4 +32,4 @@ This represents three rules:
 1. The rule columns represent alternative possibilities i.e. either rule 1 or rule 2 or rule 3 etc may apply.
 1. Within a single cell, values separated by commas represent alternative values for that variable.
 1. In order for the action(s) of a rule column to be executed, ALL of the conditions in that column must be met.
-1. Empty condition cell mean that particular factor is not relevant to that rule.
+1. Empty condition cell means that particular factor is not relevant to that rule.
