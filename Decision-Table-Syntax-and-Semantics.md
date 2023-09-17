@@ -8,7 +8,7 @@ The generic structure of a decision table is this:
 * Cells above the blue line are conditions to be tested. 
 * Those below the blue line are actions to be performed.
 * The first column contains the conditions and actions.
-* The second (and subsequent) columns each represent distinct rules.
+* The second (and subsequent) columns each represent distinct rules (or situations).
 
 Example:
 
