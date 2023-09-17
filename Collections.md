@@ -51,6 +51,8 @@ Example|Explanation
 `{p in Persons, c in Cars where p.colorPref=c.color }`| would produce a collection of tuples <p,c> where the car has a color the person prefers
 
 NOTE: As you go from left to right in the expression you are getting more and more specific
+
+Example: [Generating cross products](https://github.com/Gnorion/BizVR/wiki/Tutorial-Automating-test-data-generation)
   
 Business Question                                                 | Possible Implementation| Return Value
 ----------------------------------------------------------------- | ---------------------------------------------------------------------------------------|-
