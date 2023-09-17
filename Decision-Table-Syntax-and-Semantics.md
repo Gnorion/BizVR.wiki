@@ -28,3 +28,6 @@ This represents three rules:
 * if size  = 'small' and shape= = 'square' then price = 10 and shipping = '$10'
 * if color = 'green' then price = 15 and shipping = '$20'
 
+The rule columns represent alternative possibilities i.e. either rule 1 or rule 2 or rule 3 etc may apply.
+Within a single cell values separated by commas represent alternative values for that variable.
+In order for the action(s) of a rule column to be executed, ALL of the conditions in that column must be met.
