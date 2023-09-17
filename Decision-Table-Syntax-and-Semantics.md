@@ -29,6 +29,7 @@ This represents three rules:
 * if color = 'green' then price = 15 and shipping = '$20'
 
 ### Interpretation
-The rule columns represent alternative possibilities i.e. either rule 1 or rule 2 or rule 3 etc may apply.
-Within a single cell values separated by commas represent alternative values for that variable.
-In order for the action(s) of a rule column to be executed, ALL of the conditions in that column must be met.
+1. The rule columns represent alternative possibilities i.e. either rule 1 or rule 2 or rule 3 etc may apply.
+1. Within a single cell, values separated by commas represent alternative values for that variable.
+1. In order for the action(s) of a rule column to be executed, ALL of the conditions in that column must be met.
+1. Empty condition cell mean that particular factor is not relevant to that rule.
