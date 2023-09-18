@@ -1,4 +1,4 @@
-# Testing with a collection of inputs
+# Tutorial Testing with a collection of inputs
 In the previous section we showed how to set up the decision for execution as a function with three input arguments (color, size and shape).
 Each time you want to determine a price you need to call the decision with those three arguments.
 Generally this is how most decisions are structured.
