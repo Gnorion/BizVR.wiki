@@ -1,8 +1,8 @@
-[[Creating Named and Dynamic Collections]]
-[[Decision Tables and Collections]]
-[[Processing Collections With Decision Tables]]
-[[Sep 2015 Collections of Cars]]
-[[Testing with a collection of inputs]]
+* [[Creating Named and Dynamic Collections]]
+* [[Decision Tables and Collections]]
+* [[Processing Collections With Decision Tables]]
+* [[Sep 2015 Collections of Cars]]
+* [[Tutorial Testing with a collection of inputs]]
 
 # Collections
 ![image](https://user-images.githubusercontent.com/75703354/193466609-d49720ce-2c91-4e1f-ae01-c9b7639743a3.png)
