@@ -1,3 +1,5 @@
+[[Creating Named and Dynamic Collections]]
+
 # Collections
 ![image](https://user-images.githubusercontent.com/75703354/193466609-d49720ce-2c91-4e1f-ae01-c9b7639743a3.png)
 
