@@ -1,4 +1,4 @@
-# Creating Named Collections
+# Creating Named and Dynamic Collections
 Assume there are collections called PERSONS and DUCKS.
 We can now define some subsets of these collections:
 ```
