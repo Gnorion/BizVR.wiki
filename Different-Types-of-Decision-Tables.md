@@ -25,6 +25,7 @@ However, the decision table layout can be used for many other things:
 *  [[Defining AI models using Decision Tables]]
 *  [[Defining Electrical Circuits using Decision Tables]]
 *  [[Defining Process Orchestrations Using Decision Tables]]
+*  [[Defining Performance Monitoring Logic Using Decision Tables]]
 
 By starting the DT name with a keyword you can designate the type of the DT (and hence how it will be processed) [[Decision Table Keywords]]
 
