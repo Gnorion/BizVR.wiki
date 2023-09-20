@@ -25,3 +25,7 @@ But if we also know that its size is large then its more likely to be a submarin
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/d55eac5d-63a2-4ce1-9091-afbecb59c809)
 
+## What about Partial Evidence
+If the only thing we know is that its yellow it could be a banana, a lemon or a submarine.
+
+So is there a way we can accommodate the several possible for and given variable?
