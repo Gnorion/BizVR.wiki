@@ -29,3 +29,19 @@ But if we also know that its size is large then its more likely to be a submarin
 If the only thing we know is that its yellow it could be a banana, a lemon or a submarine.
 
 So is there a way we can accommodate the several possible for and given variable?
+
+If we only know its yellow it could be a banana, a lemon or a submarine
+So how do we accommodate the several possibilities?
+
+If We Know the Color Then we can assign some certainties about EACH of the things it might be.
+-1.0 means it cannot be that thing
+* If we know the Shape
+* Based on the object’s shape we can assign other certainties about what it might be
+* If We Know The Size
+* Then there are other certainties about what it might be
+* Combining Certainties
+* Different degrees of certainty that it might be a particular thing can be combined
+* Choose the Most Likely Outcome
+* Compare the certainty of two conclusions
+* Remove the conclusion that’s less likely
+* Display the remaining Conclusion(s)
