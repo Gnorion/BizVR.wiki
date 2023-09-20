@@ -14,3 +14,14 @@ And if I say that its small, this adds more weight to it being a banana.
 But at no point can we conclusively say what it is.
 
 So how can we model rules that deal with this uncertainty
+
+Each new piece of data about the object (eg color=yellow, size=small, shape=long) will increase or decrease the likelihood of the object being a particular thing (eg submarine or banana)
+So we need to be able to maintain a collection of things that the object might be (along with a measure of certainty that it is that thing)
+Then as other rules fire we need to be able to adjust our certainty. 
+
+If we know the color is red then its definitely NOT a banana
+If we know the color is yellow then it might be a banana with a certainty of .5 or a submarine with a certainty of 0.0001
+But if we also know that its size is large then its more likely to be a submarine than a banana
+
+![image](https://github.com/Gnorion/BizVR/assets/75703354/d55eac5d-63a2-4ce1-9091-afbecb59c809)
+
