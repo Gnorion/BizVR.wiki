@@ -2,10 +2,10 @@
 Normally, decision tables are used as a grid layout for representing rules (i.e. conditions and actions)
 However, the decision table layout can be used for many other things:
 
-### *  [[Defining Functions as Decision Tables]]
-### *  [[Defining Constraints in Decision Tables]] (design time constraints)
-### *  [[Defining Constraint Models Using Decision Tables]] (execution  time constraints)
-### *  [[Defining Test Values as Decision Tables]]
+###  [[Defining Functions as Decision Tables]]
+###  [[Defining Constraints in Decision Tables]] (design-time constraints)
+###  [[Defining Constraint Models Using Decision Tables]] (execution-time constraints)
+###  [[Defining Test Values as Decision Tables]]
 ### *  [[Defining Abstract Decision Tables]]
 ### *  [[Defining Lookup Tables as Decision Tables]]
 ### *  [[Defining Pattern matching Logic as Decision Tables]]
