@@ -29,6 +29,7 @@ However, the decision table layout can be used for many other things:
 *  [[Defining Performance Monitoring Logic Using Decision Tables]]
 *  [[Defining Probabilistic Models Using Decision Tables]]
 *  [[Defining Fuzzy Models Using Decision Tables]]
+*  [[Defining Access Control Using Decision Tables]]
 
 
 By starting the DT name with a keyword you can designate the type of the DT (and hence how it will be processed) [[Decision Table Keywords]]
