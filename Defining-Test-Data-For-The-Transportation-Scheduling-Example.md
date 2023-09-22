@@ -23,7 +23,7 @@ And then the customers can be attached to the orders like this:
 We could also have done it the other way around if the orders were embedded within the customer object
 
 
-Notes:
+### Notes:
 Since the order contains an embedded customer we need two tables (one for each):
 We define the customers here with info on which order they go with
 And then define the orders
