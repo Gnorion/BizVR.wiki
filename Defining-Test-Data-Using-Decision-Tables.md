@@ -8,7 +8,7 @@ Then in the tester you could just refer to the table that contains your test dat
 
 For simple data its very easy:
 
-![image](https://github.com/Gnorion/BizVR/assets/75703354/c6ca0861-3480-4741-ba9a-40a7e76251ab)
+![image](https://github.com/Gnorion/BizVR/assets/75703354/2d72d7fa-7946-46a1-8da3-22330262e0b7)
 
 This would result in the creation of the following json:
 ```
@@ -23,7 +23,7 @@ This would result in the creation of the following json:
 
 After execution (see below for a possible DT)the results might look like this with any discrepancies highlighted in red:
 
-![image](https://github.com/Gnorion/BizVR/assets/75703354/83923355-c0e5-494e-9317-95aacfb4b670)
+![image](https://github.com/Gnorion/BizVR/assets/75703354/e44b4637-59e8-44d6-bc54-3d1599c43e1e)
 
 Note: the testing person who is creating this data should only have access to the specification not the decision model.
 If fact the test data and the decision model can be in completely different workspaces and access controls can prevent cheating.
