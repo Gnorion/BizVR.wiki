@@ -38,3 +38,28 @@ The other two tables fill in the details of the toys for each child.
 
 
 NOTE: You can also combine Billy and Mary into a single table if you prefer
+
+We can also adda table for additional collections that belong the CHILDREN (for example FRIENDS)
+
+![image](https://github.com/Gnorion/BizVR/assets/75703354/59b4ffe5-42a8-4510-8aed-c0819c424315)
+
+To get this json
+
+```
+{"CHILDREN":[
+   {"name":"Billy","age":9,
+    "TOYS":[
+    {"color":"red","size":"small","shape":"square"},
+    {"color":"green","size":"small","shape":"square"}],
+   "FRIENDS":[{"name":"Jimmy"}]
+   },
+   {"name":"Mary","age":7,
+    "TOYS":[
+    {"color":"blue","size":"large","shape":"round"},
+    {"color":"blue","size":"large","shape":"square"}],
+   "FRIENDS":[{"name":"Jenny"},{"name":"Sarah"}]
+   }
+ ]
+}
+```
+
