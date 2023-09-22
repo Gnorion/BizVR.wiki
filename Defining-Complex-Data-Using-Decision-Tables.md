@@ -39,7 +39,7 @@ The other two tables fill in the details of the toys for each child.
 
 NOTE: You can also combine Billy and Mary into a single table if you prefer
 
-We can also add a table for additional collections that belong the CHILDREN (for example FRIENDS)
+We can also add a table for additional collections that belong to the CHILDREN (for example FRIENDS)
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/59b4ffe5-42a8-4510-8aed-c0819c424315)
 
