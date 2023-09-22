@@ -31,3 +31,6 @@ If fact the test data and the decision model can be in completely different work
 The decision table that processes this data might look like this
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/6dae703c-d3f8-4fbe-bae9-5f7c45f4f1b9)
+
+
+What about more complex data structures? [[Defining Complex Data Using Decision Tables]]
