@@ -8,23 +8,26 @@ Then in the tester you could just refer to the table that contains your test dat
 
 For simple data its very easy:
 
-![image](https://github.com/Gnorion/BizVR/assets/75703354/bf6eabd2-7f62-4440-8d9e-45ac3214fcf0)
+![image](https://github.com/Gnorion/BizVR/assets/75703354/c6ca0861-3480-4741-ba9a-40a7e76251ab)
 
 This would result in the creation of the following json:
 ```
-{"DATA":[
+{"TOYS":[
 {"testid":"T1","color":"red","size":"small","shape":"square","expected price":5},
-{"testid":"T2","color":"green","size":"large","shape":"round","expected price":10},
-{"testid":"T3","color":"yellow","size":"small","shape":"square","expected price":15},
-{"testid":"T4","color":"purple","size":"large","shape":"oval","expected price":20}
+{"testid":"T2","color":"green","size":"small","shape":"square","expected price":20},
+{"testid":"T3","color":"blue","size":"large","shape":"round","expected price":15},
+{"testid":"T4","color":"blue","size":"large","shape":"square","expected price":20}
 ]
 }
 ```
 
-After execution the results might look like this with any discrepancies highlighted in red:
+After execution (see below for a possible DT)the results might look like this with any discrepancies highlighted in red:
 
-![image](https://github.com/Gnorion/BizVR/assets/75703354/4b0d16cb-8da8-49d7-a279-53f05ea7f208)
-
+![image](https://github.com/Gnorion/BizVR/assets/75703354/83923355-c0e5-494e-9317-95aacfb4b670)
 
 Note: the testing person who is creating this data should only have access to the specification not the decision model.
 If fact the test data and the decision model can be in completely different workspaces and access controls can prevent cheating.
+
+The decision table that processes this data might look like this
+
+![image](https://github.com/Gnorion/BizVR/assets/75703354/6dae703c-d3f8-4fbe-bae9-5f7c45f4f1b9)
