@@ -5,7 +5,6 @@ However, the decision table layout can be used for many other things:
 ####   [[Defining Functions as Decision Tables]]    
 ####   [[Defining Constraints in Decision Tables]] (design-time constraints)
 ####   [[Defining Constraint Models Using Decision Tables]] (execution-time constraints)
-####   [[Defining Test Values as Decision Tables]]
 ####   [[Defining Abstract Decision Tables]]
 ####   [[Defining Lookup Tables as Decision Tables]]
 ####   [[Defining Pattern matching Logic as Decision Tables]]
@@ -31,6 +30,7 @@ However, the decision table layout can be used for many other things:
 ####   [[Defining Fuzzy Models Using Decision Tables]]
 ####   [[Defining Access Control Using Decision Tables]]
 ####   [[Defining Test Data Using Decision Tables]]
+####   [[Defining Test Values as Decision Tables]]
 
 By starting the DT name with a keyword you can designate the type of the DT (and hence how it will be processed) [[Decision Table Keywords]]
 
