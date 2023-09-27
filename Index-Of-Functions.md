@@ -1,0 +1,44 @@
+## String Functions
+ [[Methods Summary]]
+ [[Decode Method]]
+ [[DecodeArray Method]]
+ [[DecodeList Method]]
+ [[Format Method]]
+ [[FormatGraphic Method]]
+ [[FormatList Method]]
+ [[Index Method]]
+ [[ItoS Method]]
+ [[Length Method]]
+ [[NextWord Method]]
+ [[Overwrite Method]]
+ [[SearchReplace Method]]
+ [[StoI Method]]
+ [[Substring Method]]
+ [[SubstringFast Method]]
+
+## Real Functions
+[Abs Method](https://github.com/Gnorion/BizVR/wiki/Functions/3068.html)
+[ArcCos Method](https://github.com/Gnorion/BizVR/wiki/Functions/3069.html)
+[ArcSin Method](https://github.com/Gnorion/BizVR/wiki/Functions/3070.html)
+[ArcTan Method](https://github.com/Gnorion/BizVR/wiki/Functions/3071.html)
+[Ceiling Method](https://github.com/Gnorion/BizVR/wiki/Functions/3072.html)
+[Cos Method](https://github.com/Gnorion/BizVR/wiki/Functions/3073.html)
+[Decode Method](https://github.com/Gnorion/BizVR/wiki/Functions/3074.html)
+[DecodeArray Method](https://github.com/Gnorion/BizVR/wiki/Functions/3075.html)
+[DecodeList Method](https://github.com/Gnorion/BizVR/wiki/Functions/3076.html)
+[Exp Method](https://github.com/Gnorion/BizVR/wiki/Functions/3077.html)
+[Floor Method](https://github.com/Gnorion/BizVR/wiki/Functions/3078.html)
+[Format Method](https://github.com/Gnorion/BizVR/wiki/Functions/3079.html)
+[FormatGraphic Method](https://github.com/Gnorion/BizVR/wiki/Functions/3080.html)
+[FormatList Method](https://github.com/Gnorion/BizVR/wiki/Functions/3081.html)
+[Log10 Method](https://github.com/Gnorion/BizVR/wiki/Functions/3082.html)
+[LogE Method](https://github.com/Gnorion/BizVR/wiki/Functions/3083.html)
+[Max Method](https://github.com/Gnorion/BizVR/wiki/Functions/3084.html)
+[Min Method](https://github.com/Gnorion/BizVR/wiki/Functions/3085.html)
+[Power Method](https://github.com/Gnorion/BizVR/wiki/Functions/3086.html)
+[Round Method](https://github.com/Gnorion/BizVR/wiki/Functions/3087.html)
+[SetTolerance Method](https://github.com/Gnorion/BizVR/wiki/Functions/3088.html)
+[Sin Method](https://github.com/Gnorion/BizVR/wiki/Functions/3089.html)
+[Sqrt Method](https://github.com/Gnorion/BizVR/wiki/Functions/3090.html)
+[Tan Method](https://github.com/Gnorion/BizVR/wiki/Functions/3091.html)
+[Trunc Method](https://github.com/Gnorion/BizVR/wiki/Functions/3092.html)
