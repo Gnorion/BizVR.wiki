@@ -2,7 +2,7 @@ https://github.com/Gnorion/BizCod/wiki/Functions-and-Methods
 
 # Expressions
 # What are Functions
-A function is a predefined operation that takes zero of more inputs and produces one of more outputs.
+A function is a predefined operation that takes zero of more inputs and produces one or more outputs.
 
 Conceptually its the same idea as a decision table but you don't have to define how they work.
 
