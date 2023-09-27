@@ -10,7 +10,7 @@ Here are some ways you can use functions in decision table cells:
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/50a740ae-b2ed-402d-bda5-1da358e87e2c)
 
-When used in a condition its only the return value that you care about.
+When used in a condition it's only the return value that you care about.
 When its used in an action it must be part of an assignment in one of the two formats shown
 
 Conceptually its the same idea as a decision table (and also a Decision) but you don't have to define how they work.
@@ -31,6 +31,7 @@ There are three formats that you can use:
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/1d6b5136-32a9-4155-991d-c5402a31d5ff)
 
 ### METHODS - These are convenient if you want to build sequences of operations
+The operations are applied from left to right
 * `customerName.contains('SMITH')` returns true if the variable customerName has 'SMITH' anywhere within it
 * `customerName.toUpper.contains('SMITH')` returns true if the uppercase for of customername contains 'SMITH'
 
@@ -38,7 +39,8 @@ There are three formats that you can use:
 
 
 ### TRUE FUNCTIONS
-You can also use the operations in the formal function syntax but this form can be harder to follow if you are nesting function calls
+You can also use the operations in the formal function syntax but this form can be harder to follow if you are nesting function calls.
+The operations are applied from inside outward,
 * `contains(customerName,'SMITH')` returns true if the variable customerName has 'SMITH' anywhere within it
 * `contains(toUpper(customerName)`,'SMITH') returns true if the uppercase form of customerName contains 'SMITH'
 
