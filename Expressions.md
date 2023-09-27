@@ -8,22 +8,27 @@ Conceptually its the same idea as a decision table but you don't have to define 
 
 BizVR comes with a comprehensive set of function that can be used anywhere inside a decision table - in conditions and in actions.
 
-Although BizVR does not have every possible function that could exist it does a mechanism for you to import predefined function libraries (written in javascript) that you can then use in your decision tables. see
+Although BizVR does not have every possible function that could exist it does a mechanism for you to import predefined function libraries (written in javascript) that you can then use in your decision tables. [[Including externally defined function libraries]]
 
+## Types of Function
 There are three formats that you can use:
-INFIX
-x+=y Adds y to x (or concatenates them if they are strings)
-x < y Compares x and y returns true if x is smaller than y
-METHODS - These are convenient if you want to build sequences of operations
-customerName.contains('SMITH') returns true if the variable customerName has 'SMITH' anywhere within it
-customerName.toUpper.contains('SMITH') returns true if the uppercase for of customername contains 'SMITH'
-TRUE FUNCTIONS
+
+### INFIX
+* `x+=y` Adds y to x (or concatenates them if they are strings)
+* `x < y` Compares x and y returns true if x is smaller than y
+### METHODS - These are convenient if you want to build sequences of operations
+* `customerName.contains('SMITH')` returns true if the variable customerName has 'SMITH' anywhere within it
+* `customerName.toUpper.contains('SMITH')` returns true if the uppercase for of customername contains 'SMITH'
+### TRUE FUNCTIONS
 You can also use the operations in the formal function syntax but this form can be harder to follow if you are nesting fucntion calls
-contains(customerName,'SMITH') returns true if the variable customerName has 'SMITH' anywhere within it
-contains(toUpper(customerName),'SMITH') returns true if the uppercase for of customername contains 'SMITH'
+* `contains(customerName,'SMITH')` returns true if the variable customerName has 'SMITH' anywhere within it
+* `contains(toUpper(customerName)`,'SMITH') returns true if the uppercase for of customername contains 'SMITH'
+
 Its clearer if you says
-customerNameUP=toUpper(customerName)
-contains(customerNameUP,'SMITH)
+* `customerNameUP=toUpper(customerName)`
+* `contains(customerNameUP,'SMITH')`
+
+## Different Functions are available Depending on the Data Type
 * [[String Functions]]
 * [[Integer Functions]]
 * [[Decimal Functions]]
