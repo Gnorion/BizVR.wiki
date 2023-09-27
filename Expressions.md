@@ -4,11 +4,13 @@ https://github.com/Gnorion/BizCod/wiki/Functions-and-Methods
 # What are Functions
 A function is a predefined operation that takes zero of more inputs and produces one or more outputs.
 
-Conceptually its the same idea as a decision table but you don't have to define how they work.
+Conceptually its the same idea as a decision table (and also a Decision) but you don't have to define how they work.
 
-BizVR comes with a comprehensive set of function that can be used anywhere inside a decision table - in conditions and in actions.
+BizVR comes with a comprehensive set of functions that can be used anywhere inside a decision table - in conditions and in actions.
 
-Although BizVR does not have every possible function that could exist it does a mechanism for you to import predefined function libraries (written in javascript) that you can then use in your decision tables. [[Including externally defined function libraries]]
+Although BizVR does not have every possible function that could exist it does have a mechanism for you to import external javascript libraries whose functions you can then use in your decision tables. 
+
+These may be libraries that you write or find on the internet  [[Including externally defined function libraries]]
 
 ## Types of Function
 There are three formats that you can use:
