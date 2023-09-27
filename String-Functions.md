@@ -47,6 +47,9 @@ INSTANCE METHODS|
  .toLower|`'THE CAT SAT ON THE MAT'.toLower` returns 'the cat sat on the mat'
  .toUpper|`'the cat sat on the mat'.toUpper` returns 'THE CAT SAT ON THE MAT'
  .trimSpaces|`'    THE CAT SAT ON THE MAT     '.trimSpaces` returns 'THE CAT SAT ON THE MAT' 
+FUNCTIONS|
+characterAt(string,i)|`characterat('THE CAT SAT ON THE MAT',6)` returns A. Null if i not in 1..string length
+concat(string,string)|`concat('THE CAT',' SAT ON THE MAT')` returns 'THE CAT SAT ON THE MAT'
 
 Note: Any string literal in the examples may be replaced with any expression that evaluates to a string. Even a complex one involving collections.
 For example `person.gender[age>65]->sortedBy(age)->first.equalsIgnoreCase('male')`
