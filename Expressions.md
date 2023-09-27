@@ -1,7 +1,5 @@
-https://github.com/Gnorion/BizCod/wiki/Functions-and-Methods
-
-# Expressions
-# What are Functions
+# Expressions Involving Functions
+## What are Functions
 A function is a predefined operation that takes zero or more inputs and produces one or more outputs.
 
 For example y = f(x)
@@ -19,7 +17,7 @@ BizVR comes with a comprehensive set of functions that can be used anywhere insi
 
 Although BizVR does not have every possible function that could exist it does have a mechanism for you to import external javascript libraries whose functions you can then use in your decision tables. 
 
-These may be libraries that you write or find on the internet  [[Including externally defined function libraries]]
+There may be libraries that you write or find on the internet  [[Including externally defined function libraries]]
 
 ## Types of Function
 There are three formats that you can use:
