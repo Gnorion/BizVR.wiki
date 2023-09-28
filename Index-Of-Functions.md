@@ -1,27 +1,17 @@
 ## String Functions
- [[Decode ]]
- [[DecodeArray ]]
- [[DecodeList ]]
  [[Format ]]
- [[FormatGraphic ]]
  [[FormatList ]]
  [[Index ]]
  [[ItoS ]]
  [[Length ]]
  [[NextWord ]]
- [[Overwrite ]]
  [[SearchReplace ]]
  [[StoI ]]
  [[Substring ]]
- [[SubstringFast ]]
 
 ## Integer Functions
 [[Abs ]]
-[[Decode ]]
-[[DecodeArray ]]
-[[DecodeList ]]
 [[Format ]]
-[[FormatGraphic ]]
 [[FormatList ]]
 [[Max ]]
 [[Min ]]
@@ -33,13 +23,9 @@
 [[ArcTan ]]
 [[Ceiling ]]
 [[Cos ]]
-[[Decode ]]
-[[DecodeArray ]]
-[[DecodeList ]]
 [[Exp ]]
 [[Floor ]]
 [[Format ]]
-[[FormatGraphic ]]
 [[FormatList ]]
 [[Log10 ]]
 [[LogE ]]
@@ -54,21 +40,13 @@
 [[Trunc ]]
 
 ## Boolean Functions
-[[Decode ]]
-[[DecodeArray ]]
-[[DecodeList ]]
 [[ Format ]]
-[[FormatGraphic ]]
 [[FormatList ]]
 
 ## Date Functions
 [[CurrentDate ]]
-[[Decode ]]
-[[DecodeArray ]]
-[[DecodeList ]]
 [[DtoJ ]]
 [[Format ]]
-[[FormatGraphic ]]
 [[FormatList ]]
 [[GetDay ]]
 [[GetDayOfWeek ]]
@@ -81,12 +59,8 @@
 ## Time Functions
 [[CurrentTime ]]
 [[DaylightTimeIsActive ]]
-[[Decode ]]
-[[DecodeArray ]]
-[[DecodeList ]]
 [[DtoT ]]
 [[Format ]]
-[[FormatGraphic ]]
 [[FormatList ]]
 [[GetDay ]]
 [[GetDayofWeek ]]
@@ -108,8 +82,6 @@
 [[Add ]]
 [[Append ]]
 [[Difference ]]
-[[GetValueClass ]]
-[[GetValueType ]]
 [[Intersection ]]
 [[Location ]]
 [[Remove ]]
@@ -150,7 +122,7 @@
 [[_Quoted ]]
 
 ## System Functions
-[[WhenAttributeModified ]]2785.html)
+[[WhenAttributeModified ]]
 
 ## Object Functions
 [[Attach ]]
