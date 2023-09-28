@@ -28,3 +28,5 @@ Expression|Description
 * [[Composition of Methods Example]]
 * [[Toy Example]]
 
+
+Also see [Index Of Functions](https://github.com/Gnorion/BizVR/wiki/Index-Of-Functions)
