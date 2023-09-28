@@ -9,12 +9,16 @@
  [[StoI ]]
  [[Substring ]]
 
+also see https://github.com/Gnorion/BizVR/wiki/String-Functions
+
 ## Integer Functions
 [[Abs ]]
 [[Format ]]
 [[FormatList ]]
 [[Max ]]
 [[Min ]]
+
+Also see https://github.com/Gnorion/BizVR/wiki/Integer-Functions
 
 ## Real Functions
 [[Abs ]]
@@ -39,9 +43,13 @@
 [[Tan ]]
 [[Trunc ]]
 
+Also see https://github.com/Gnorion/BizVR/wiki/Decimal-Functions
+
 ## Boolean Functions
 [[ Format ]]
 [[FormatList ]]
+
+Also see https://github.com/Gnorion/BizVR/wiki/Logical-Functions
 
 ## Date Functions
 [[CurrentDate ]]
