@@ -21,7 +21,7 @@ Also the disadvantage of using a single tree  is that in can introduce spurious 
 Notice that in the rules we have tested for < and > but the = test is missing.
 This will result in some missing rules.
 
-* For the single table we find there are (apparently) 162 missing rules (because the single table needs to consider all combinations - even if they don't apply)
+* For the single table we find there are (apparently) 162 missing rules (because the single table needs to consider all combinations - even if they don't apply). This may then make it harder to find the 4 missing rules that are real (see below)
 * For the tree structured tables we find there are only 4 missing rules (one for each place where we forgot the = test)
 
 
