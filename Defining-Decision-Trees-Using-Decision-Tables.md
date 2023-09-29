@@ -1,7 +1,7 @@
 # Defining Decision Trees Using Decision Tables
 Suppose you want to model this decision tree:
 
-![image](https://github.com/Gnorion/BizVR/assets/75703354/54a6d26f-7d98-4ba5-a763-a0b1cbb21359)
+![image](https://github.com/Gnorion/BizVR/assets/75703354/44ee0604-7314-4e1c-a0e7-8d0de101cbf4)
 
 You could do it with a single decision table but the tree structure is not obvious and every attribute needs to be included even though they are not used by most of the rules.
 
