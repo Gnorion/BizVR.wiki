@@ -28,7 +28,7 @@ This will result in some missing rules.
 
 ### Missing Rules
 The true missing rules as identified by the validator are these:
-``
+```
 if red things=T and weight=10 then result not specified in ruleset Classify By Weight 
 if green things=T and density=1 then result not specified in ruleset Classify by Density 
 if blue things=T and length=30 then result not specified in ruleset Classify by Length 
