@@ -23,7 +23,7 @@ While the single table appears more concise the disadvantage of using a single t
 Notice that in the rules we have tested for < and > but the = test is missing.
 This will result in some missing rules.
 
-* For the single table we find there are (apparently) 162 missing rules (because the single table needs to consider all combinations - even if they don't apply). This may then make it harder to find the 4 missing rules that are real (see below)
+* For the single table we find there are (apparently) 270 missing rules (because the single table needs to consider all combinations - even if they don't apply). This may then make it harder to find the 4 missing rules that are real (see below)
 * For the tree structured tables we find there are only 4 missing rules (one for each place where we forgot the = test)
 
 ### Missing Rules
@@ -50,4 +50,4 @@ if color=blue and weight=10 and price=100 and taste=bitter and density<1 and len
 if color=blue and weight=10 and price=100 and taste=bitter and density>1 and length=30 then result not specified in ruleset Classify 
 if color=blue and weight=10 and price=100 and taste=bitter and density=1 and length=30 then result not specified in ruleset Classify 
 ```
-You can see how hard it would be to indentify the 4 that are real missing rules
+You can see how hard it would be to identify the 4 that are real missing rules
