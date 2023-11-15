@@ -1,3 +1,3 @@
 # Decision Tables as the Universal Modeling Paradigm
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/90103b14-1272-481c-82d8-0cd5b7459817)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/0b921331-a6fd-4b4b-9588-06ec62c8b304)
