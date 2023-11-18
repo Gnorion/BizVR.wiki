@@ -7,6 +7,7 @@
 * No action is required for validation-only constraints
 * Constraints may also be used to specify the behavior when a constraint is broken at execution time 
 * For execution time constraints just add the the optional “warn” or “stop” actions 
+* NOTE Only the first rule column is used for the constraints. If there are multiple constraints for an attribute enter them separated by commas
 
 ## Example
 Table DCM03 is a standard decision table containing the business rules.
