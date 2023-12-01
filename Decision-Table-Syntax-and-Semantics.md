@@ -14,7 +14,8 @@ Example:
 
 ![image](https://user-images.githubusercontent.com/75703354/193431282-512843ea-e0de-4a68-99f5-bf50b7f12e5e.png)
 
-"color" is the condition being tested. 'red' is the value its being tested against
+"color" is the condition being tested. 'red' is the value its being tested against.
+
 “price" is the name of a data element that will be set to the value 5 if the condition is true.
 
 This rule can be read as` "If color='red' then price=5"`
@@ -29,7 +30,7 @@ This represents three rules:
 * if color = 'green' then price = 15 and shipping = '$20'
 
 ### Interpretation
-1. The rule columns represent alternative possibilities i.e. either rule 1 or rule 2 or rule 3 etc may apply.
+1. The rule columns represent alternative possibilities i.e. either rule 1 or rule 2 or rule 3 etc may apply. Or possibly more than one rule may apply.
 1. Within a single cell, values separated by commas represent alternative values for that variable.
 1. In order for the action(s) of a rule column to be executed, ALL of the conditions in that column must be met.
 1. An empty condition cell means that particular factor is not relevant to that rule.
