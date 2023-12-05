@@ -66,7 +66,15 @@ Click Create. Now your screen should look like this:
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/7cc5a032-4449-4486-a040-a7ca9afb4f1f)
 
-### 11. Now click on this decision table to enter its details (you can also add more empty decision tables and give them names)
+### 11 Click on Table to create a decision table
+
+![image](https://github.com/Gnorion/BizVR/assets/116698180/6467bfaa-c9df-41ec-92aa-25b280f81ec3)
+
+The diagram will look lik this
+
+![image](https://github.com/Gnorion/BizVR/assets/116698180/c2de8a8f-b7d4-418f-9fae-2ce71b0d39d7)
+
+### 12. Now click on this decision table to enter its details (you can also add more empty decision tables and give them names)
 Initially you will see this screen 
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/422c4223-2f5d-4475-91c5-8bb10ee6e6c9)
