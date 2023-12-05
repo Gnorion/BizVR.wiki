@@ -109,10 +109,17 @@ Use this button to return to the main diagram
 
 Congratulations!
 
-* [[Tutorial How to test a decision model]]  <<<< NEXT
+If you click this 
+![image](https://github.com/Gnorion/BizVR/assets/116698180/fba96ea5-e5b3-4e99-95e4-37bb155127da)
+ you can get feedback from the validator on any problems with the rules.
+
+Currently its in json format but eventually the messages will appear with the objects they refer to
+* [[Tutorial - Using The Validation Tool]]
+
+* [[Tutorial How to test a decision model]]  <<<< NEXT BUT MAREK IS REWORKING THIS SO ITS NOT CURRENTLY AVAILABLE BUT STILL WORTH READING
 * [[Tutorial Testing with a collection of inputs]]
 * [[Tutorial Automating test data generation]]
 * [[Tutorial Automating the checking of results]]
 
 * [[Tutorial - Creating Decision Table Functions]]
-* [[Tutorial - Using The Validation Tool]]
+
