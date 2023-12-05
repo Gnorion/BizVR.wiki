@@ -21,47 +21,45 @@ Let’s also assume that we want to automate these rules so they can be applied 
 ### 2. Enter your user id and password (or choose guest mode if you do not have one)
 Once logged in you should see something similar to this. Your partition may be empty.
  
-![image](https://github.com/Gnorion/BizVR/assets/75703354/8cf601ef-9ee3-4409-b1e6-1d271066bfe3)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/6d8d6f1c-cedd-4851-9611-85ba443a1125)
 
-* On the left you will see a list of Partitions
-* The orange folder named “BizVR Examples” is a Workspace. 
+
+* The default partition will be DECISION TABLE SAMPLES
+* The folder named “Reference Examples” is a Workspace. 
 * Inside workspaces you can create Projects.
 * Inside projects you can create Decisions. 
 * Inside decisions you can create Decision Tables and Ontology Definitions. 
 
-### 3. Select BizVR Examples Partition in the left column  and then click + to create a new Workspace
+### 3. Select DECISION TABLE SAMPLES in the left column  and then click on **Space** to create a new Workspace
   
-![image](https://github.com/Gnorion/BizVR/assets/116698180/e55dc525-bbc5-499f-bb4a-45b512d0c7ec)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/e815fc7c-0117-4cf1-a704-146004a0ac53)
 
 ### 4. Give your workspace a unique name (other fields don't work yet). 
  
-![image](https://github.com/Gnorion/BizVR/assets/116698180/80bf1676-4d9e-4e93-897f-18a347813a19)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/a7e47839-66d9-49a2-86d7-0c362e5f3efe)
 
-### 5. Click the little cloud symbol to save your workspace (be careful not to click the trash can or you will delete it) 
+### 5. Your workspace should show up in the list
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/e27259dd-c233-45d8-bcca-e47f81c2a439)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/ed06fc51-4865-4d0c-9326-9ac6af13d2e3)
 
-### 6. Your workspace should show up in the list
+### 6. It will show up like this
 
-![image](https://github.com/Gnorion/BizVR/assets/75703354/f4e0951a-e477-4051-b371-b5dffc33d6b5)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/6ec652bc-8b73-4deb-be12-c0c0c82ef3c3)
 
-### 7. Now click + to create a project in your workspace, name it and save it.
+### 7. Select it and click **Project**
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/32d3b71b-258a-46b7-b9e3-7d30dad4daf8)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/ae9a3569-1924-47f4-90df-a24ee2cc191a)
 
-### 8. It will show up like this
+### 8. Name the project and save it
 
-![image](https://github.com/Gnorion/BizVR/assets/75703354/68d691c4-fcff-41eb-a048-d547d090d7cf)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/456243c8-9b33-4722-b946-5bf198d882f6)
 
-### 9. Click to open the project
+### 11. Select the project and click **Decision**
+Fill out the fields and click **Create**
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/1b713338-073c-4f07-84d8-3617b43da737)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/76101024-bb30-41a7-afed-3a9c4572e4ed)
 
-### 10. Click + to create a decision, name it and save it
-
-![image](https://github.com/Gnorion/BizVR/assets/75703354/6329e46b-cfbe-45a5-9553-ae917a13d73f)
-
-Notice the extra tab for Inputs/Outputs. We’ll come back to that later.
+Notice the items for Properties/Inputs/Outputs/Documentation. We’ll come back to that later.
 
 The empty decision will look like this
 
