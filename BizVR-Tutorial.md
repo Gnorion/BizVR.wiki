@@ -77,24 +77,19 @@ The diagram will look lik this
 ### 12. Now click on this decision table to enter its details (you can also add more empty decision tables and give them names)
 Initially you will see this screen 
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/422c4223-2f5d-4475-91c5-8bb10ee6e6c9)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/512fad54-f2e9-4e2b-8325-d0498180af89)
 
-look for this symbol which allows you to add rows to the table ![image](https://github.com/Gnorion/BizVR/assets/116698180/336be7af-9c9f-4a28-9caa-aff85905089b)
+look for this symbol which allows you to add rows to the table ![image](https://github.com/Gnorion/BizVR/assets/116698180/52b523c0-9e57-47da-9bef-12261c060b1e)
 
 ### 13. Click to get into edit mode
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/b3c87970-2299-41f1-bb44-af6f546262cf)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/dc313229-c864-4920-822f-53cb16b5317c)
 
-### 14 use the up/down arrows to add two more rows in the top part of the table (the condition section) 
-and then toggle the cell options back to the condensed view
-
-![image](https://github.com/Gnorion/BizVR/assets/116698180/e9104679-1a11-4248-83cf-cf0fdde9621d)
-
-### 15. Now enter color, size and shape as the three conditions and price as the single action and save the decision table
+### 14. Now enter color, size and shape as the three conditions and price as the single action and save the decision table
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/7df30657-61a9-4e7e-8c3c-d0c4f5f6f15b)
 
-### 16. Now click the + symbol three times to add three rule columns
+### 16. Now click the ![image](https://github.com/Gnorion/BizVR/assets/116698180/5edb94f8-2916-4bc4-932d-05e4548cca75) symbol three times to add three rule columns
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/e50863c4-c165-4e83-9f5d-ab00bdebf9ab)
 
@@ -102,7 +97,9 @@ and then toggle the cell options back to the condensed view
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/e3fc17f0-a9e9-40f6-b8c8-53f11db04494)
 
-Exit to the decision diagram using this button:![image](https://github.com/Gnorion/BizVR/assets/116698180/7223184e-099d-4eb1-a65a-db056a803096)
+Save to the decision diagram using this button:![image](https://github.com/Gnorion/BizVR/assets/116698180/ee5a6d29-a658-4483-b64a-d79aa604a95a)
+Use this button to return to the main diagram 
+![image](https://github.com/Gnorion/BizVR/assets/116698180/5304008d-99d1-4caa-b58b-9928cb3b68ba)
 
 **DO NOT USE THE BROWSER BACK BUTTON SINCE THAT WILL LOG YOU OFF**
 
