@@ -38,10 +38,6 @@ Once logged in you should see something similar to this. Your partition may be e
  
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/a7e47839-66d9-49a2-86d7-0c362e5f3efe)
 
-### 5. Your workspace should show up in the list
-
-![image](https://github.com/Gnorion/BizVR/assets/116698180/ed06fc51-4865-4d0c-9326-9ac6af13d2e3)
-
 ### 6. It will show up like this
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/6ec652bc-8b73-4deb-be12-c0c0c82ef3c3)
@@ -54,31 +50,23 @@ Once logged in you should see something similar to this. Your partition may be e
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/456243c8-9b33-4722-b946-5bf198d882f6)
 
-### 11. Select the project and click **Decision**
+### 9 It will show up like this
+
+![image](https://github.com/Gnorion/BizVR/assets/116698180/9371be10-6f30-4bdb-a709-973bf199b3bb)
+
+
+### 10. Select the project and click **Decision**
 Fill out the fields and click **Create**
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/76101024-bb30-41a7-afed-3a9c4572e4ed)
 
 Notice the items for Properties/Inputs/Outputs/Documentation. We’ll come back to that later.
 
-The empty decision will look like this
+Click Create. Now your screen should look like this:
 
-![image](https://github.com/Gnorion/BizVR/assets/75703354/470c22e8-2956-46c6-bc8b-2476aa181b13)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/7cc5a032-4449-4486-a040-a7ca9afb4f1f)
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/3e60a954-fde1-4746-ada6-011c51a96bde) this symbol will go back one level. 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/de6c28e7-5cb1-4c5b-9bb5-34d6255f8d05) this symbol will create a decision table. 
-
-### 11. Click the + to create a new decision table and name it
-
-![image](https://github.com/Gnorion/BizVR/assets/116698180/05c76006-e86e-471c-be9a-739aadd43b64)
- 
-Save it using ![image](https://github.com/Gnorion/BizVR/assets/116698180/1a960c68-6e2b-4d7d-aec5-9d9a01bcccfa)
-
-Now your screen should look like this:
-
-![image](https://github.com/Gnorion/BizVR/assets/116698180/25558d75-e57c-43a4-8571-b5791dd9e3d5)
-
-### 12. Now click on this decision table to enter its details (you can also add more empty decision tables and give them names)
+### 11. Now click on this decision table to enter its details (you can also add more empty decision tables and give them names)
 Initially you will see this screen 
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/422c4223-2f5d-4475-91c5-8bb10ee6e6c9)
