@@ -110,10 +110,6 @@ Use this button to return to the main diagram
 Congratulations!
 Next step - Update the decision properties with input and out put definitions [[Tutorial Defining The Decision Properties]]
 
-If you click this 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/fba96ea5-e5b3-4e99-95e4-37bb155127da)
- you can get feedback from the validator on any problems with the rules.
-
 * [[Tutorial Defining The Decision Properties]] You need to set the inputs and outputs before you can use the validator
 * [[Tutorial - Using The Validation Tool]] Currently its in json format but eventually the messages will appear with the objects they refer to
 * [[Tutorial How to test a decision model]]  <<<< NEXT BUT MAREK IS REWORKING THIS SO ITS NOT CURRENTLY AVAILABLE BUT STILL WORTH READING
