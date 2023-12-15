@@ -108,7 +108,7 @@ Use this button to return to the main diagram
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/853e9c88-6998-4e3b-96b6-27601b3febab)
 
 Congratulations!
-Next step - Update the decision properties with input and out put definitions [[Tutorial Defining The Decision Properties]]
+Next step - Update the decision properties with input and out put definitions 
 
 * [[Tutorial Defining The Decision Properties]]     You need to set the inputs and outputs before you can use the validator
 * [[Tutorial - Using The Validation Tool]]          Currently its in json format but eventually the messages will appear with the objects they refer to
