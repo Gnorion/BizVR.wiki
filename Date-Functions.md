@@ -2,7 +2,7 @@
 
 Function|Example
 -|-
-addDays(date,days)|`addDays(date('2021/2/27'),4)` would return date('2021/3/5') in the US
+addDays(date,days)|`addDays(date('2021/2/27'),4)` would return date('2021/3/3') in the US
 addBusinessDays(date,days,country)|`addBusinessdays(date('2022/7/1'),2,'US')` returns date('2022/7/6')
 addMonths(date,months)|
 addYears(date,years)|
