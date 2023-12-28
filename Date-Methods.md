@@ -1,6 +1,6 @@
-# Date Functions
+# Date Methods
 
-Function|Example
+Method|Example
 -|-
 .addDays|`date('2021/2/27').addDays(4)` would return date('2021/5/3')
 .addBusinessDays(country)|`date('2022/7/1').addBusinessdays(2)` returns date('2022/7/6')
