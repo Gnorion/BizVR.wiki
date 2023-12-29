@@ -1,5 +1,5 @@
-# Decimal Functions
-Function|Example
+# Decimal Methods
+Method|Example
 -|-
 `+ - * / ** = += -= *= < <= > >= <>`| standard infix operators
 .absVal|`-3.1415.absVal` returns 3.1415
