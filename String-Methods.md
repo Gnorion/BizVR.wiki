@@ -1,6 +1,6 @@
-# String Functions
+# String Methods
 
-Function|Example
+Method|Example
 -|-
 INFIX|
 +=|`'ABC'+='XYZ'`Produces 'ABCXYZ'
