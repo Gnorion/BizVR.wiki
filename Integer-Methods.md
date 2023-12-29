@@ -1,5 +1,5 @@
-# Integer Functions
-Function|Example
+# Integer Methods
+Method|Example
 -|-
 `+ - * / ** = += -= *= < <= > >= <>`|
 .absVal|`-42.absVal` returns 42
