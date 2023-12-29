@@ -17,6 +17,7 @@ Expression|Description
 ` X=function(A,B)`|           function of two arguments that returns some value
 ` X=classMethod(A,B)`|        class method with two arguments and one return value
 
+
 * [[What are Functions]]
 * [[String Functions]]
 * [[Integer Functions]]
