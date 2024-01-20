@@ -1,6 +1,6 @@
 # Defining Test Data Using Decision Tables
 
-There also seems, to be no reason why we couldn't use the decision table format for defining test data. This would be a lot more user friendly than expecting them to handcraft complex json structures (even I can't get those right half the time!).
+There also seems to be no reason why we couldn't use the decision table format for defining test data. This would be a lot more user friendly than expecting them to handcraft complex json structures (even I can't get those right half the time!).
 
 In fact, most likely business users are already defining test data in spreadsheet format - which we could probably import into our tables.
 
