@@ -19,6 +19,6 @@ J8 |constraint violations		|Identifies any violations of constraints supplied in
 J26 |decision inputs not referenced	|Identifies any declared decision inputs that are never tested in a rule
 J27 |decision outputs not set		|Identifies any declared decision outputs that are never set in a rule action
 J28 |attributes tested but not set	|Identifies attributes tested in rule conditions but not set in rule actions
-J31 |testcases				|Provides a test case for every combination of the values of the declared inputs based on the values (or ranges) actually tested in the rules) 
+J31 |testcases				|Provides a test case for every combination of the values of the declared inputs based on the values (or ranges) actually tested in the rules 
 
 NOTE: ambiguities and incompleteness should be resolved in order to get a comprehensive set of test cases
