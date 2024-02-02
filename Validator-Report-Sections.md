@@ -1,5 +1,5 @@
 # Validator Report Sections
-Summary of VV Report Sections 
+Summary of VV Report Sections (clicking the section number in blue will show an example)
 Section|Title|Description
 -|-|-
 [J8](https://github.com/Gnorion/BizVR/wiki/Checking-the-rules-for-constraint-violations) |constraint violations		|Identifies any violations of constraints supplied in the form of constraint tables
