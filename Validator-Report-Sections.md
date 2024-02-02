@@ -6,7 +6,7 @@ Section|Title|Description
 [J9](https://github.com/Gnorion/BizVR/wiki/Checking-the-rules-for-redundancies) |compression analysis 		|Identifies redundant rules
 [J10](https://github.com/Gnorion/BizVR/wiki/Checking-the-completeness-of-the-rules) |completeness			|Identifies missing rules
 J11|dependency				|Graph of the dependencies between the rules in the decision
-J12 |conflict analysis			|Identifies any conflicts between rules	
+[J12](https://github.com/Gnorion/BizVR/wiki/Checking-the-consistency-of-the-rules) |conflict analysis			|Identifies any conflicts between rules	
 J13 |untested attributes		|Identifies any attributes never tested in the condition of any rule nor specified as a decision output
 J14 |catalog    	 		|Catalog of decision components
 J15 |rules in json format      		|The rules as json format
