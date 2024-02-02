@@ -1,5 +1,5 @@
 # Validator Report Sections
-Summary of VV Report Sections shown in the order they appear in the results json file
+Summary of VV Report Sections 
 Section|Title|Description
 -|-|-
 J8 |constraint violations		|Identifies any violations of constraints supplied in the form of constraint tables
