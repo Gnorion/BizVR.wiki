@@ -15,12 +15,12 @@ J17 |original parts 			|Lists the original unsimplified conditions
 J18 |parts 				|Lists conditions by attribute within each rule. For each attribute tested the conditions are simplified where possible
 J19 |gaps 				|Identifies values of attributes not covered by any rule
 J20 |mismatches				|Identifies any mismatches between values set in actions and tested in conditions
-J21 |rule action values not tested	|Identifies values set by rule actions that are never tested by other rules(excludes declared decision outputs)
-J22 |rule condition values not set	|Identifies any values tested in conditions that are not set by any rule (includes decision inputs)
+J21 |rule action values not tested	|Identifies values set by rule actions that are never tested by other rules (excludes declared decision outputs)
+J22 |rule condition values not set	|Identifies any values tested in conditions that are not set by any rule (excludes declared decision inputs)
 J23 |decision input values handled	|Identifies values of declared inputs that are handled by the decision
-J24 |decision input value gaps		|Identifies any values of the decision inputs that are not tested by the rules
+J24 |decision input value gaps		|Identifies values of the decision inputs that are not tested by the rules
 J25 |statistics         		|Statistics
-J26 |decision inputs not referenced	|Identifies any declared decision inputs that are never tested in a rule
+J26 |decision inputs not referenced	|Identifies any declared decision inputs that are never tested in a rule condition
 J27 |decision outputs not set		|Identifies any declared decision outputs that are never set in a rule action
 J28 |attributes tested but not set	|Identifies attributes tested in rule conditions but not set in rule actions
 J29 |values set but not tested  	|Lists the values of any attribute that is set in an action but not tested in a condition (may duplicate J21)
