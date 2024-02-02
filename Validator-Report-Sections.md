@@ -2,7 +2,7 @@
 Summary of VV Report Sections 
 Section|Title|Description
 -|-|-
-J8 |constraint violations		|Identifies any violations of constraints supplied in the form of constraint tables
+[J8](https://github.com/Gnorion/BizVR/wiki/Checking-the-rules-for-constraint-violations) |constraint violations		|Identifies any violations of constraints supplied in the form of constraint tables
 J9 |compression analysis 		|Identifies redundant rules
 J10 |completeness			|Identifies missing rules
 J11|dependency				|Graph of the dependencies between the rules in the decision
