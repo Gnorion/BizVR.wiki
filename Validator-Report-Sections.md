@@ -20,7 +20,7 @@ J22 |rule condition values not set	|Identifies any values tested in conditions t
 J23 |decision input values handled	|Identifies values of declared inputs that are handled by the decision
 J24 |decision input value gaps		|Identifies values of the decision inputs that are not tested by the rules
 J25 |statistics         		|Statistics
-J26 |decision inputs not referenced	|Identifies any declared decision inputs that are never tested in a rule condition
+J26 |decision inputs not tested         |Identifies any declared decision inputs that are never tested in a rule condition
 J27 |decision outputs not set		|Identifies any declared decision outputs that are never set in a rule action
 J28 |attributes tested but not set	|Identifies attributes tested in rule conditions but not set in rule actions
 J29 |values set but not tested  	|Lists the values of any attribute that is set in an action but not tested in a condition (may duplicate J21)
