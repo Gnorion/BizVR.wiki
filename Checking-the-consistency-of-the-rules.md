@@ -35,8 +35,8 @@ In this example the conditions do not overlap, but the actions (within each rule
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/a24571bf-f8c0-45f9-895c-ae95cc20e088)
 
-_R1 DT03 attribute price is set to both 10 and 5 when this rule is executed_
-_R2 DT03 attribute price is set to both 10 and 15 when this rule is executed_
+* _R1 DT03 attribute price is set to both 10 and 5 when this rule is executed_
+* _R2 DT03 attribute price is set to both 10 and 15 when this rule is executed_
 
 ## Conflicting Conditions
 Its also possible to create conditions that are in conflict - meaning the rule can never execute.
