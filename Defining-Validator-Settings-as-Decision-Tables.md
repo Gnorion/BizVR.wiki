@@ -7,6 +7,7 @@ We could just create a standard decision (named "settings") that would contain t
 Option 1 would require Marek to do some programming and continually update the options available
 Option 2 is the simplest and easiest to achieve. It doesn't require any changes to the current BizVR - the user just creates a special table like this (named "settings"). New options can be easily added - only VV needs to be updated to respond to entries made in the settings table
 Example:
+
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/d2575645-b315-4add-91d2-9e84a159a071)
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/2ffddab8-6d7a-46cb-9194-c8cb8443c7c3)
