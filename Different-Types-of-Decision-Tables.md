@@ -2,6 +2,7 @@
 Normally, decision tables are used as a grid layout for representing rules (i.e. conditions and actions)
 However, the decision table layout can be used for many other things:
 
+*    [[Defining Validator Settings as Decision Tables]]
 *    [[Defining Functions as Decision Tables]]   _needs update_
 *    [[Defining Declarative Logic Using Decision Tables]] 
 *    [[Defining Decision Trees Using Decision Tables]] 
