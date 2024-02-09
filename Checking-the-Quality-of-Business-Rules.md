@@ -3,7 +3,7 @@ Most of them are based on decision tables.
 
 Decision tables can be constructed in Excel, DMN tools and numerous proprietary products but they all follow a very similar format
 
-Decision tables provide a convenient way for people to define the logic of their business policies in a way that doesn't require them to be professional programmers and that is also easy to communicate to other people. Showing the CEO your business rules in java simply does not work!!!
+Decision tables provide a convenient way for people to define the logic of their business policies in a way that doesn't require them to be professional programmers and that is also easy to communicate to other people. Showing the CEO your business rules in java simply does not work! But everyone is familiar with an excel spreadsheet.
 
 So given that creating decision tables to represent business rules is much easier today there still remains the issue of checking those rules to make sure they are correct.
 There are two tests we must perform:
