@@ -21,9 +21,11 @@ Here's an example
 * rows 1 thru n must contain the **values of the conditions and actions**. 
 * row n+1 column A should contain the word **Input** to signify the end of the table
 * strings need to be in single quotes eg 'red' (note Excel won't display the initial quote)
+* VV will still work without the quotes but it may think the string is the name of a variable rather than a literal value and flag an error)
 * Discussion point: do we need the quotes (VV needs to distinguish literal string from variable names)
 * no merged cells
 * ranges as [x..y]
+* must use >=, <=, <> (not the excel condensed symbols)
 * don't care conditions should be indicated by an empty cell not -
 * **other** should be used instead of otherwise (to indicate any value not explicitly mentions in the rule
 * Cells must be color coded to indicate what they represent: (green E2EFDA for conditions, orange FFFFC000 for actions)
