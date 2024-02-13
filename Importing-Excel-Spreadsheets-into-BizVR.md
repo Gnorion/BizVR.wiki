@@ -21,6 +21,7 @@ Here's an example
 * rows 1 thru n must contain the **values of the conditions and actions**. 
 * row n+1 column A should contain the word **Input** to signify the end of the table
 * strings need to be in single quotes eg 'red' (note Excel won't display the initial quote)
+* Discussion point: do we need the quotes (VV needs to distinguish literal string from variable names)
 * no merged cells
 * ranges as [x..y]
 * don't care conditions should be indicated by an empty cell not -
