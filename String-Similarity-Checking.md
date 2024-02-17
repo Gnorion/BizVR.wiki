@@ -10,7 +10,7 @@ The validator can help you identify these. You will see a warning message like t
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/0f69ff34-dd4f-40e3-821c-bba0aed918cd)
 
 
-When it doesn't find an exact match for an input variable, it will look for the closest matching one and describe it in the report so you can fix your rules.
+When it doesn't find an exact match for an input variable, it will look for the closest matching one and show it in the report so you can fix your rules.
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/a38b630e-1e9b-41ad-824e-eb90d5c1d9f3)
 
