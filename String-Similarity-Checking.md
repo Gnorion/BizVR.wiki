@@ -18,6 +18,11 @@ You can configure the threshold above which VV considers two string to be misspe
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/5c999fdc-25a1-4211-94e3-35d1242f3938)
 
+If you lowered the threshold then you might see other options
+
+![image](https://github.com/Gnorion/BizVR/assets/116698180/cff61819-abf8-4e25-8c97-808002e98ab2)
+
+
 A similar process operates for the declared output variables.
 
 VV will also use this method when checking that values set in rules are actually tested in later rules.
