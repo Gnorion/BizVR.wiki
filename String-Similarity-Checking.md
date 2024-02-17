@@ -3,9 +3,7 @@ Suppose you have this decision:
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/61194815-8b44-4ada-9d4c-8793fe9642e2)
 
-Notice that (technically) none of the declared inputs are actually used in any rule.
-
-This is because the user has made simple typos in the names.
+Notice that (technically) none of the declared inputs are actually used in any rule because the user has made simple typos in the names.
 
 The validator can help you identify these. You will see a warning message like this
 
