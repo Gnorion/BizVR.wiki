@@ -6,9 +6,9 @@ We provide insurance to the porcine community.
 We need to be able to determine the overall risk associated with a particular policy application in order to determine the premium
 The overall risk is based  on a number of factors:
 * property risk
-* financial stability has a number of rules
+* financial stability
 * coverage risk
-Each of these factors 
+
 ## The Business Rules
 ### RULE STATEMENTS
 **Rules for determining overall risk**
@@ -30,7 +30,7 @@ Each of these factors
 1. if years_at_current_address <= 5 and bankruptcies = 1 then financial_risk is 'medium'
 1. if years_in_business <= 5 and years_at_current_address > 5 and bankruptcies = 1 then financial_risk is 'medium'   
 1. if years_in_business > 5 and years_at_current_address > 5 and bankruptcies = 1 then financial_risk is 'low'   
-1. if bankruptcies < 1 then financial_risk is 'low' _   
+1. if bankruptcies < 1 then financial_risk is 'low'  
   
 **Rules for determining property risk**
 1. if value > 100000 then property_risk is 'high'    
