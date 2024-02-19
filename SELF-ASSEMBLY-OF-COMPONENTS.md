@@ -22,3 +22,21 @@ Its a bit more complex than just checking the name. The data type  has to be com
 
 
 But the idea is that you should be able to grab various components, drop them into bizvr and have them connect where possible regardless of what kind of object they are to assemble more complex components from simpler ones.
+
+Example
+## BizVR Components
+
+![image](https://github.com/Gnorion/BizVR/assets/116698180/095c8834-7737-4792-a9a1-10521e8f34a0)
+
+## An API Component
+
+![image](https://github.com/Gnorion/BizVR/assets/116698180/27c38b17-6216-49bc-bb66-8da3c8583a0e)
+
+## Traditional Code Components
+
+![image](https://github.com/Gnorion/BizVR/assets/116698180/c967e1d8-9642-462c-8908-3fe1e2184bca)
+
+## Adding an event monitoring component
+
+![image](https://github.com/Gnorion/BizVR/assets/116698180/d9c028f0-00bb-4af6-8a90-a423c875c104)
+
