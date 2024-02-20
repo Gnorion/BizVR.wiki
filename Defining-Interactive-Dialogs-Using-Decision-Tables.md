@@ -5,13 +5,13 @@ In this decision there are two tables. The first is the business rules. The seco
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/ef772c21-7346-4a73-a6b6-b5c42292acc4)
 
-The rule table might look like this (using just the action section)
+The business rule table might look like this 
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/5dfcb629-1108-445a-a763-534f8a7f94ce)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/8cd608f0-f235-453a-81af-67e3bf067260)
 
-And the dialog table like this:
+And the dialog table like this (using just the action section):
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/8e8ec79a-e0cc-4018-9827-172eec88fb5b)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/81b5e0cf-45b8-4a30-8487-04dce0a42c60)
 
 Depending on the execution environment this dialog could be rendered in many different ways.
 
