@@ -17,4 +17,4 @@ Depending on the execution environment this dialog could be rendered in many dif
 
 It could be a browser window, or popup.
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/f7044904-57e8-4a70-9681-c4e6ce905424)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/41bcb4a6-4659-4af6-a15d-fe91d411d5ca)
