@@ -3,11 +3,11 @@ We can use the table format to specify the content (and appearance) of an intera
 
 In this decision there are two tables. The first is the business rules. The second is the dialog specification
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/d2bc1b9a-9a72-44a0-ad0b-72463dff149e)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/ef772c21-7346-4a73-a6b6-b5c42292acc4)
 
-The rule table might look like this
+The rule table might look like this (using just the action section)
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/a3a172e0-5af1-4136-a9d5-7b0c8986f6ae)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/5dfcb629-1108-445a-a763-534f8a7f94ce)
 
 And the dialog table like this:
 
