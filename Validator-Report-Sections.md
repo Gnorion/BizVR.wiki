@@ -28,3 +28,10 @@ J30 |attributes 			|Lists all attributes in the decision including name, type an
 J31 |testcases				|Provides a test case for every combination of the values of the declared inputs based on the values (or ranges) actually tested in the rules 
 
 NOTE: ambiguities and incompleteness should be resolved in order to get a comprehensive set of test cases
+
+## JSON Format
+### Summary Section
+![image](https://github.com/Gnorion/BizVR/assets/116698180/418a4d52-db2d-4a59-a7ae-cf54cd238391)
+
+### Detailed Sections
+![image](https://github.com/Gnorion/BizVR/assets/116698180/7db22ddc-9463-4752-863e-d785a63d04b0)
