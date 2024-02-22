@@ -1,6 +1,4 @@
-* [[Tutorial How to test a decision model]]
-* [[Tutorial - Creating Decision Table Functions]]
-* [[Tutorial - Using The Validation Tool]]
+
 # BizVR Basic Tutorial - How to create your first decision model and decision table
 This tutorial covers the basic mechanics of creating a decision model using the BizVR Decision Modeler. Other tutorials cover the methodologies that can be applied to decision modeling
 
@@ -118,4 +116,6 @@ Next step - Update the decision properties with input and out put definitions
 * [[Tutorial Automating the checking of results]]
 
 * [[Tutorial - Creating Decision Table Functions]]
-
+* [[Tutorial How to test a decision model]]
+* [[Tutorial - Creating Decision Table Functions]]
+* [[Tutorial - Using The Validation Tool]]
