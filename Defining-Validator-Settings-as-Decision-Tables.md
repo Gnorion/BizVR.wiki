@@ -10,6 +10,7 @@ The action entries contain the settings and values. The conditions are ignored.
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/72402763-a516-4cb5-a248-0a63fb761ce2)
 
+## String Handling Method
 For example VV has four different ways that it can handle gaps in string values:
 
 1. Assume string values are complete and don't add any other values
@@ -19,4 +20,23 @@ For example VV has four different ways that it can handle gaps in string values:
 
 #2 is the current default
 This would be one of the user configurable settings.
-Another might be to set a limit on the number of missing rules or test cases that are generated
+
+## Missing Rules Limit
+If you have a lot of conditions with a lot of gaps in the various ranges you may have a considerable number of missing rules.
+Figuring out the missing rules is a time consuming process and so the Validator by default limits its search to 50 missing rules.
+If you have more missing rules than this you have two options
+1. Examine the list of gaps in your rules and add rules to cover those gaps. This will reduce the number of missing rules.
+2. Increase the missing rules limit by adding an entry in the settings table. Try to eliminate gaps first.
+
+## Test Cases Limit
+Test case generation can be a time consuming process to since the validator will generate a test case for every possible combination of every value tested for every attribute that is specified as a decision input.
+For example if you had 6 input variables and each variable was tested in the rules for 2 possible outcomes then the total number of test cases would be 2x2x2x2x2x2 = 64.
+During the initial stages of testing when you just need a few sample test cases you can list this generation by adding a setting named "test cases limit".
+Once your decision is complete, consistent and redundancy free you can increase this limit.
+
+Generally however its better to test each decision table independently first before you try to test the entire decision.
+
+Validator will generate test cases on a table by table basis if you specify which table in the settings. 
+
+For example
+![image](https://github.com/Gnorion/BizVR/assets/116698180/07d4bcad-f29b-4ac8-822f-f1fa88d2ca05)
