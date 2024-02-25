@@ -8,3 +8,8 @@
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/c9df9740-f5ff-4dfb-a0a2-29c98fc420f2)
 
 
+https://github.com/Gnorion/BizVR/wiki/Decision-Model-Structure
+
+https://github.com/Gnorion/BizVR/wiki/Decision-Ontology
+
+https://github.com/Gnorion/BizVR/wiki/BizVR-Entity-Relationship-Diagram
