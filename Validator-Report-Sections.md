@@ -26,6 +26,7 @@ J28 |attributes tested but not set	|Identifies attributes tested in rule conditi
 J29 |values set but not tested  	|Lists the values of any attribute that is set in an action but not tested in a condition (may duplicate J21)
 J30 |attributes 			|Lists all attributes in the decision including name, type and values. 
 J31 |testcases				|Provides a test case for every combination of the values of the declared inputs based on the values (or ranges) actually tested in the rules 
+J32 |differences                        |Provides a list of the differences between two decisions
 
 NOTE: ambiguities and incompleteness should be resolved in order to get a comprehensive set of test cases
 
