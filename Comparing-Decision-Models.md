@@ -1,10 +1,16 @@
-[11/16 1:30 PM] Mike Parish
-COMPARING DECISION MODELS
-VV now has the ability to compare two decisions. If the export file contains two decisions in the decisions array then it can compare them and produce results like this. However, since BizVR cannot yet export two decision in a single export file this feature only exists in my test environment. But eventually we can add it.
+# COMPARING DECISION MODELS
+VV now has the ability to compare two decisions. If the export file contains two decisions in the decisions array then it can compare them and produce results like this. 
 
-In principle you could send VV any number of decisions and it could figure out the differences.
+![image](https://github.com/Gnorion/BizVR/assets/116698180/89b66ef1-bfb0-43c6-a00e-b5f467cde7f5)
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/80468dc0-1245-4deb-8ba0-651de857e88f)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/10aaa58f-01e5-47a7-9a5e-2a71e26c5604)
+
+![image](https://github.com/Gnorion/BizVR/assets/116698180/e3f24a5a-5622-4164-8159-a7ef8d7e9b25)
+
+![image](https://github.com/Gnorion/BizVR/assets/116698180/22765962-b123-4433-b238-92acf5153c70)
+
+![image](https://github.com/Gnorion/BizVR/assets/116698180/34392101-1ea2-439f-b63f-9758f920c66f)
+
 
 VV will also identify conflicts between the rules in the two decisions - as might occur with two versions of the same decision when a rule in one of them inadvertently gets changed.
 
