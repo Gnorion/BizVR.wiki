@@ -10,7 +10,7 @@ Here is a simple example that uses string condition values (RGB01)
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/a783631d-049e-4336-ade7-7d9e92ccb2fc)
 
-VV will generate 2x2x2=8 test cases
+VV will generate 2 colors x 2 sizes x 2 shapes = 8 test cases
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/4a7cf575-30a5-4d33-b035-ef143b620b6f)
 
@@ -36,10 +36,22 @@ Although the conditions in the table look complicated, VV is able to greatly sim
 ```
 How many test cases are required and what are they?
 
-VV will determine that 40 test cases are require.
+VV will determine that 28 test cases are required (4 incomes x 7 ages =28).
 
-Here are the first few
+Here are the first and last few
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/feb683f6-2371-44ee-be07-5148c9c141f3)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/c8e26de3-eb26-4ac6-b7e1-66583e189eed)
 
+![image](https://github.com/Gnorion/BizVR/assets/116698180/4c6cc434-75c6-4420-a83e-a026450fee9a)
+
+Again, note that these rules are not yet complete. There are many gaps between the ranges such as these for age:
+```
+if age in(90..100] then result not specified
+if age in(50..60) then result not specified
+if age in[-2..0) then result not specified
+if age<=-4 then result not specified
+```
+The test cases are generated only from the rules and values in the table.
+
+Once you add rules for all the missing cases the number of test cases may increase significantly
 
