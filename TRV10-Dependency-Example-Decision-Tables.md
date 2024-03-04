@@ -2,15 +2,6 @@
 
 Here is the overall decision diagram (DRD) followed by the detail of a few of the decision tables.
 
-The are all artificial rules for the purpose of example but how do we know if this is a good rule model?
-
-* Are there any conflicting rules (not just within a table but across tables)
-* Are there gaps in the conditions being tested?
-* Are there missing rules (and what are they?)
-* Are there any redundant rules (could we express the same logic with fewer rules?)
-
-If you had to figure this out manually it could take a very long time.
-
 ## Decision Diagram
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/bc3dce92-863d-46df-b651-7fc52924356e)
 
