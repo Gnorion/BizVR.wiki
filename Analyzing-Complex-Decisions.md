@@ -14,4 +14,6 @@ The are all artificial rules for the purpose of example but how do we know if th
 
 If you had to figure this out manually it could take a very long time. Fortunately the BizVR Auditor can do a lot of this for you.
 
+Follow this link to see the kinds of problems that can be discovered automatically [[TRV10 Dependency Audit Report]]
+
 And even after this we still need to confirm that the rules modeled are the correct one to solve the business problem - that's where testing comes into play.
