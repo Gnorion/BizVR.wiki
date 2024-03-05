@@ -17,3 +17,16 @@ Condition I999 is tested in a rule but is never set in a rule nor declared as a 
 ```
 
 ## Completeness Analysis
+
+![image](https://github.com/Gnorion/BizVR/assets/116698180/56682a7a-3a2e-4d56-9624-0ab4a5d10374)
+
+```
+Gaps by Table and Attribute
+"DT100: X10: = 50
+```
+![image](https://github.com/Gnorion/BizVR/assets/116698180/428d0da7-aadb-4e4c-9512-c15f48f63cde)
+```
+"DT9: X10: = in (10..11), in (11..12), < 10, > 12"
+"DT9: X11: < 11, >= 14",
+"DT9: X12: in (12..34), < 12, > 34",
+```
