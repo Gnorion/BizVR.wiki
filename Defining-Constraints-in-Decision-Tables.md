@@ -13,8 +13,9 @@
 Table DCM03 is a standard decision table containing the business rules.
 The other table defines some constraints on the values
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/1038c9fd-fd31-403b-b5f8-e8247ad8679d)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/ce75492f-09b6-4744-b599-25966774a458)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/bdd63bc5-b125-4335-beb8-bf732613b87f)
 
-![image](https://github.com/Gnorion/BizVR/assets/75703354/556a9331-ef73-422d-a2e0-20703fb7a2ae)
 
 The validation engine will produce messages like this:
 
