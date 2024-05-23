@@ -14,6 +14,7 @@ The validation results will now appear as tabs at the bottom of the screen (to s
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/848f39ab-cafe-4f12-adf6-72f84d3ea407)
 ## SUMMARY TAB
 The summary will look something like this
+
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/e87bb6b2-a15b-4f4a-8f6d-3b821c87d530)
 ## CONSISTENCY TAB
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/d636dba2-dcb1-44e3-b71e-68962a84a229)
