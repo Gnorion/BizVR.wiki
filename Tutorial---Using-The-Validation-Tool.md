@@ -7,15 +7,31 @@
 
 You can invoke the validator using this button 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/e567c326-b459-4de8-9222-4a68bb06fcd0)
+The validation results will now appear as tabs at the bottom of the screen (to see the underlying json click the 
+![image](https://github.com/Gnorion/BizVR/assets/116698180/b004525b-258f-490b-bfc6-1efeb815a592)
+ button on the right.
 
+![image](https://github.com/Gnorion/BizVR/assets/116698180/848f39ab-cafe-4f12-adf6-72f84d3ea407)
+## SUMMARY TAB
+The summary will look something like this
+![image](https://github.com/Gnorion/BizVR/assets/116698180/e87bb6b2-a15b-4f4a-8f6d-3b821c87d530)
+## CONSISTENCY TAB
+![image](https://github.com/Gnorion/BizVR/assets/116698180/d636dba2-dcb1-44e3-b71e-68962a84a229)
+## COMPLETENESS TAB
+![image](https://github.com/Gnorion/BizVR/assets/116698180/5adfd991-59e4-48fc-bb7a-6b667580ecda)
+## INPUT/OUTPUT
+![image](https://github.com/Gnorion/BizVR/assets/116698180/18841067-ae08-45a3-8305-18a52c7131fd)
+## RULES
+![image](https://github.com/Gnorion/BizVR/assets/116698180/809bd404-fe15-4ee9-beeb-d40f6aca1e36)
+## STATISTICS
+![image](https://github.com/Gnorion/BizVR/assets/116698180/8b42913d-2a7c-4d12-9f9e-9510ba284007)
 
-**INITIALLY**
-The validation results will appear in a popup window in BizVR in json format.
-
+## JSON REPORT FILE
 There are a number of sections
 ## 1 Summary
 The first section will look something like this and gives a quick summary of the state of your decision.
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/5a38a310-18bb-4002-8c15-29b8611b79c0)
+
 
 ### 2 Conflict Section
 This section will list and items that may cause problems.
