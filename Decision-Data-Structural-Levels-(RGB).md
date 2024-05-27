@@ -14,8 +14,8 @@ The decision is designed to accept a single set of inputs and produce a single s
 Technical Note
 Since this data will eventually be consumed by an Aion app the attributes will need to belong to a class even if the user didn't explicitly declare one.
 Perhaps in this case we simply assume the class to which the attributes belong is called "INPUT"
- **{"INPUT":{"color": "red", "length": 11}}**
- **{"OUTPUT":{"price":5, "shipping":5}}**
+{"INPUT":{"color": "red", "length": 11}}
+{"OUTPUT":{"price":5, "shipping":5}}
 ````
 However, if we think about it a bit more we may conclude that the various attributes can be grouped according to the thing they describe.
 For example the attributes color and length might be characteristics of a toy.
