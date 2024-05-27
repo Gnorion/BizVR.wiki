@@ -19,3 +19,6 @@ And the output mightlook like this:
 ```
 {"overall_risk":"high"}
 ```
+
+However, if we think about it a bit more we may conclude that the various attributes can be grouped according to the thing they describe.
+For example
