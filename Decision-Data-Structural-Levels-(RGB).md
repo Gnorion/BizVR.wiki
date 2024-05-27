@@ -10,7 +10,13 @@ The input to this decision, in json format, might look like this:  **{"color": "
 And the output might look like this: **{"price":5, "shipping":5}**
 
 The decision is designed to accept a single set of inputs and produce a single set of outputs.
-
+````
+Technical Note
+Since this data will eventually be consumed by an Aion app the attributes will need to belong to a class even if the user didn't explicitly declare one.
+Perhaps in this case we simply assume the class to which the attributes belong is called "INPUT"
+ **{"INPUT":{"color": "red", "length": 11}}**
+ **{"OUTPUT":{"price":5, "shipping":5}}**
+````
 However, if we think about it a bit more we may conclude that the various attributes can be grouped according to the thing they describe.
 For example the attributes color and length might be characteristics of a toy.
 So we could make the model a bit more explicit by recognizing that fact:
@@ -22,10 +28,11 @@ The input for this decision would now look like this: **{"toy":{"color": "red", 
 
 And the output would be: **{"toy":{"price":5, "shipping":5}}**
 
+
 Again the decision is modeled to accept only one toy at a time.
 If we need to apply the decision to many toys then we have two choices
 1. Invoke the decision for each toy in the collection - in this case the client application would need a loop to iterate through the toys and pass them one at a time to the decision.
-2. Invoke the decision for the entre collection of toys - In this case the decision would contain the necessary logic for process every item in the collection
+2. Invoke the decision for the entire collection of toys - In this case the decision would contain the necessary logic for process every item in the collection
 
 ## Level 3 Collections of Structured Attributes
 
