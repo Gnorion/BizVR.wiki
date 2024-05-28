@@ -42,9 +42,9 @@ If we need to apply the decision to many toys then we have two choices
 By using the statement **{toy in TOYS}** we are indicating that the rules should be applied to every toy in the collection
 The logic for iterating over the elements in the collection will be handled automatically by BizVR.
 There are two different ways this may happen:
-###Iteration
+### Iteration
 This simply processes each element in the collection one at a time and then moving on to the next.
-This method is used when the actions of the rules do not add new elements to the collection and do not modify any attribute that is tested in the conditions. Iteration never revisits any element of the collection once process (so its fast)
+This method is used when the actions of the rules do not add new elements to the collection and do not modify any attribute that is tested in the conditions. Iteration never revisits any element of the collection once processed (so its fast)
 ### Pattern Matching
 This is a more complex process that also iterates over the elements of the collection but may revisit elements previously processed if they were changed by the rules. 
 This can happen if the rules modify an attribute that is tested or they create (or delete) elements of the collection.
