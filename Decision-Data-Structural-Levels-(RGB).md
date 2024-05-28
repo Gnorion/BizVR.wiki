@@ -20,6 +20,10 @@ Perhaps in this case we simply assume the class to which the attributes belong i
 ````
 However, if we think about it a bit more we may conclude that the various attributes can be grouped according to the thing they describe.
 For example the attributes color and length might be characteristics of a toy.
+In fact the user might create an ontology to define the properties of the entity toy:
+
+![image](https://github.com/Gnorion/BizVR/assets/116698180/79629b7d-5bbc-44a8-b787-331072c73813)
+
 So we could make the model a bit more explicit by recognizing that fact:
 
 ## Level 2 Structured Attributes
