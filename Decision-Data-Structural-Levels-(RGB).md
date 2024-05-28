@@ -32,8 +32,8 @@ And the output would be: **{"toy":{"price":5, "shipping":5}}**
 
 Again the decision is modeled to accept only one toy at a time.
 If we need to apply the decision to many toys then we have two choices
-1. Invoke the decision for each toy in the collection - in this case the client application would need a loop to iterate through the toys and pass them one at a time to the decision.
-2. Invoke the decision for the entire collection of toys - In this case the decision would contain the necessary logic for process every item in the collection
+1. Invoke the decision above multiple times (once for each toy in the collection) - in this case the client application would need a loop to iterate through the toys and pass them one at a time to the decision. Each execution is completely independent of the other executions. In fact they could be done in parallel.
+2. Invoke the decision once for the entire collection of toys - In this case the decision would contain the necessary logic for processing every item in the collection. This kind of processing is often needed when we have rules about the collection as a whole such as the number of elements or the total of a particular field
 
 ## Level 3 Collections of Structured Attributes
 
