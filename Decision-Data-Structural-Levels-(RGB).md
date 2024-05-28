@@ -12,7 +12,8 @@ And the output might look like this: **{"price":5, "shipping":5}**
 The decision is designed to accept a single set of inputs and produce a single set of outputs.
 ````
 Technical Note
-Since this data will eventually be consumed by an Aion app the attributes will need to belong to a class even if the user didn't explicitly declare one.
+Since this data will eventually be consumed by an Aion app the attributes will need to belong to a class 
+even if the user didn't explicitly declare one.
 Perhaps in this case we simply assume the class to which the attributes belong is called "INPUT"
 {"INPUT":{"color": "red", "length": 11}}
 {"OUTPUT":{"price":5, "shipping":5}}
