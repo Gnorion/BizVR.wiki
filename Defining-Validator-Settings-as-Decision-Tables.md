@@ -1,4 +1,4 @@
-Notes: add similarly threshold and test cases limit
+Notes: add similarly threshold 
 
 # Defining Validator Settings as Decision Tables
 
