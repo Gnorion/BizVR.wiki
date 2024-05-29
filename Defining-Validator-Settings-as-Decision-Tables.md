@@ -1,3 +1,5 @@
+Notes: add similarly threshold and test cases limit
+
 # Defining Validator Settings as Decision Tables
 
 The rule author can control what the validator analyses and returns to BizVR by setting some parameters in a "setting" table.
