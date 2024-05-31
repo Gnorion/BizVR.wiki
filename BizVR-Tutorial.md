@@ -119,3 +119,4 @@ Next step - Update the decision properties with input and out put definitions
 * [[Tutorial How to test a decision model]]
 * [[Tutorial - Creating Decision Table Functions]]
 * [[Tutorial - Using The Validation Tool]]
+* [Some alternative ways to structure the decision](https://github.com/Gnorion/BizVR/wiki/Decision-Data-Structural-Levels-(RGB))
