@@ -58,5 +58,5 @@ NOTE Test cases are generated only for:
 
 Once you add rules for all the missing cases the number of test cases may increase significantly.
 
-Also by reducing the number of declared input variables you can limit the test data to a single table.
+Also by (temporarily) reducing the number of declared input variables you can limit the test data to a single table or subset of the tables.
 
