@@ -109,7 +109,7 @@ Congratulations!
 Next step - Update the decision properties with input and out put definitions 
 
 * [[Tutorial Defining The Decision Properties]]     You need to set the inputs and outputs before you can use the validator
-* [[Tutorial - Using The Validation Tool]]          Currently its in json format but eventually the messages will appear with the objects they refer to
+* [[Tutorial - Using The Validation Tool]]          
 * [[Tutorial How to test a decision model]]         <<<< NEXT BUT MAREK IS REWORKING THIS SO ITS NOT CURRENTLY AVAILABLE BUT STILL WORTH READING
 * [[Tutorial Testing with a collection of inputs]]
 * [[Tutorial Automating test data generation]]
@@ -118,5 +118,5 @@ Next step - Update the decision properties with input and out put definitions
 * [[Tutorial - Creating Decision Table Functions]]
 * [[Tutorial How to test a decision model]]
 * [[Tutorial - Creating Decision Table Functions]]
-* [[Tutorial - Using The Validation Tool]]
+
 * [Some alternative ways to structure the decision](https://github.com/Gnorion/BizVR/wiki/Decision-Data-Structural-Levels-(RGB))
