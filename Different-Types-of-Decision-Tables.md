@@ -36,6 +36,7 @@ However, the decision table layout can be used for many other things:
 *    [[Defining Fuzzy Models Using Decision Tables]]
 *    [[Defining Access Control Using Decision Tables]]
 
+[List of table keywords](https://github.com/Gnorion/BizVR/wiki/Decision-Table-Keywords)
 
 By starting the DT name with a keyword you can designate the type of the DT (and hence how it will be processed) [[Decision Table Keywords]]
 
