@@ -3,7 +3,7 @@ Currently BizVR has the decision table pretty much covered.
 
 We have also prototyped some ideas on how to represent the ontology (entities, attributes, associations) using tables.
 
-We have implemented a table to define design time constraints on variables
+We have implemented a "constraints" table to define design time constraints on variables
 
 We have also implemented a "settings" table to allow the modeler to control the behavior of the Validator.
 
