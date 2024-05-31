@@ -1,5 +1,5 @@
 # Decision Table Keywords
-[[Different Types of Decision Tables]]
+[[Different Types of Decision Tables]] Details of each kind of table
 
 The various keywords are
 Keyword|Description|Example
