@@ -51,7 +51,10 @@ if age in(50..60) then result not specified
 if age in[-2..0) then result not specified
 if age<=-4 then result not specified
 ```
-The test cases are generated only from the rules and values in the table.
+
+Test cases are generated only for:
+1. variables explicitly declared as inputs to the decision.
+1. values of those variables that are actually tested in the rules 
 
 Once you add rules for all the missing cases the number of test cases may increase significantly
 
