@@ -65,4 +65,3 @@ This section lists all the test cases that you should consider running to prove 
 Once the VV engine has been invoked anything that seems to be a problem will be highlighted in red.
 Hovering over a highlighted object will pop up a more detailed explanations
 
-[[Validation Engine as a standalone Aion app]]
