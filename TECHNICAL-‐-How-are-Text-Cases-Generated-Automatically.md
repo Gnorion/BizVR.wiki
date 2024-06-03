@@ -1,0 +1,1 @@
+TECHNICAL - How are Text Cases Generated Automatically
