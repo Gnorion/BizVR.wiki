@@ -19,4 +19,5 @@ We could split the decision into two tables as follows:
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/092f4f7f-1d3e-403f-a51c-f88a2591762b)
 
-Once the rules are split there are no missing rules.
+Once the rules are split there are no missing rules (assuming the only values for gender are 'male' and 'female' and for skydiver and smoker are 'yes' or 'no')
+If other values are possible then we may need to add rules to handle those cases.
