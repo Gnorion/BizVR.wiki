@@ -18,3 +18,6 @@ The second fundamental concept of category is the concept of a [functor](https:/
 it maps objects of C1 to objects of C2 and morphisms of C1 to morphisms of C2 in such a way that sources are mapped to sources and targets are mapped to targets 
 
 A third fundamental concept is a [natural transformation](https://en.wikipedia.org/wiki/Natural_transformation) that may be viewed as a morphism of functors.
+
+In typical business rules the mappings are from a set of input values to a set of output values. The values are typically strings, integers, reals, dates, times and booleans.
+But these mappings can be generalized.
