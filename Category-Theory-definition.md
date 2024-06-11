@@ -21,3 +21,5 @@ A third fundamental concept is a [natural transformation](https://en.wikipedia.o
 
 In typical business rules the mappings are from a set of input values to a set of output values. The values are typically strings, integers, reals, dates, times and booleans.
 But these mappings can be generalized.
+
+[[Categories]]
