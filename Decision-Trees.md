@@ -10,13 +10,7 @@ This is equivalent to this decision table:
 But drawn that way there are a lot of missing rules such as
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/9586da50-4c01-4a12-aaf6-7914094b144f)
 
-Or this set of rules
-```js
-if gender=other then risk is unknown
-if gender=male and skydiver=yes then risk is high
-if gender=male and skydiver=no and age>=35 then risk is medium
-```
-etc
+
 But since males don't get pregnant we might consider dividing the single table into one for males and one for females to avoid irrelevant conditions in each.
 
 We could split the decision into two tables as follows:
