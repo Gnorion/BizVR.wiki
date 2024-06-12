@@ -11,7 +11,7 @@ J11|dependency				|Graph of the dependencies between the rules in the decision
 J13 |untested attributes		|Identifies any attributes never tested in the condition of any rule nor specified as a decision output
 J14 |catalog    	 		|Catalog of decision components
 J15 |rules in json format      		|The rules as json format
-J16 |rules as text			|Lists all the rules in natural language format
+[J16](https://github.com/Gnorion/BizVR/wiki/J16-Rules-As-Text) |rules as text			|Lists all the rules in natural language format
 J17 |original parts 			|Lists the original unsimplified conditions
 J18 |parts 				|Lists conditions by attribute within each rule. For each attribute tested the conditions are simplified where possible
 J19 |gaps 				|Identifies values of attributes not covered by any rule
