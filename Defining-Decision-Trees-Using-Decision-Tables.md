@@ -12,7 +12,7 @@ You could do it with a single decision table but the tree structure is not obvio
 ### Modeleled as a Set Of Tables Forming a Tree
 Or you could do it with a set of tables like this where the tree structure is much clearer
 
-![image](https://github.com/Gnorion/BizVR/assets/75703354/2a167c9a-2fcc-4533-82a6-f98477e12cef)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/6c500fb2-b1a5-4cc5-b93c-0064d2dc9bd1)
 
 Each table in this tree structure is much simpler and only uses the relevant conditions
 
