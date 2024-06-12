@@ -2,6 +2,7 @@
 Summary of VV Report Sections (clicking the section number in blue will show an example - will add more blue)
 Section|Title|Description
 -|-|-
+ [[Validation Summary]]|
 [J8](https://github.com/Gnorion/BizVR/wiki/Checking-the-rules-for-constraint-violations) |constraint violations		|Identifies any violations of constraints supplied in the form of constraint tables
 [J9](https://github.com/Gnorion/BizVR/wiki/Checking-the-rules-for-redundancies) |compression analysis 		|Identifies redundant rules
 [J10](https://github.com/Gnorion/BizVR/wiki/Checking-the-completeness-of-the-rules) |completeness			|Identifies missing rules.
@@ -19,7 +20,7 @@ J21 |rule action values not tested	|Identifies values set by rule actions that a
 J22 |rule condition values not set	|Identifies any values tested in conditions that are not set by any rule (excludes declared decision inputs)
 J23 |decision input values handled	|Identifies values of declared inputs that are handled by the decision
 J24 |decision input value gaps		|Identifies values of the decision inputs that are not tested by the rules
-J25 |statistics         		|Statistics
+[J25](https://github.com/Gnorion/BizVR/wiki/Validation-Statistics) |statistics         		|Statistics
 J26 |decision inputs not tested         |Identifies any declared decision inputs that are never tested in a rule condition
 J27 |decision outputs not set		|Identifies any declared decision outputs that are never set in a rule action
 J28 |attributes tested but not set	|Identifies attributes tested in rule conditions but not set in rule actions
