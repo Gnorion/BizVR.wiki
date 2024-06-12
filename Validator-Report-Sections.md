@@ -1,5 +1,8 @@
 # Validator Report Sections
 Summary of VV Report Sections (clicking the section number in blue will show an example - will add more blue)
+
+[[Rule Validation]]
+
 Section|Title|Description
 -|-|-
 J0|[[Validation Summary]]|Summarizes the state of the decision model
