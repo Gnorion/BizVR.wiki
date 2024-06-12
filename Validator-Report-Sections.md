@@ -2,7 +2,7 @@
 Summary of VV Report Sections (clicking the section number in blue will show an example - will add more blue)
 
 * [[Rule Validation]]
-* [[Tutorial Using The Validation Tool]]
+* [Tutorial Using The Validation Tool](https://github.com/Gnorion/BizVR/wiki/Tutorial---Using-The-Validation-Tool)
 
 Section|Title|Description
 -|-|-
