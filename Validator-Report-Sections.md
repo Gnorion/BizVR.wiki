@@ -2,7 +2,7 @@
 Summary of VV Report Sections (clicking the section number in blue will show an example - will add more blue)
 Section|Title|Description
 -|-|-
-J0|[[Validation Summary]]|
+J0|[[Validation Summary]]|Summarizes the state of the decision model
 [J8](https://github.com/Gnorion/BizVR/wiki/Checking-the-rules-for-constraint-violations) |constraint violations		|Identifies any violations of constraints supplied in the form of constraint tables
 [J9](https://github.com/Gnorion/BizVR/wiki/Checking-the-rules-for-redundancies) |compression analysis 		|Identifies redundant rules
 [J10](https://github.com/Gnorion/BizVR/wiki/Checking-the-completeness-of-the-rules) |completeness			|Identifies missing rules.
