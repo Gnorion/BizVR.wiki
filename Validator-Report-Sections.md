@@ -4,7 +4,7 @@ Section|Title|Description
 -|-|-
 [J8](https://github.com/Gnorion/BizVR/wiki/Checking-the-rules-for-constraint-violations) |constraint violations		|Identifies any violations of constraints supplied in the form of constraint tables
 [J9](https://github.com/Gnorion/BizVR/wiki/Checking-the-rules-for-redundancies) |compression analysis 		|Identifies redundant rules
-[J10](https://github.com/Gnorion/BizVR/wiki/Checking-the-completeness-of-the-rules) |completeness			|Identifies missing rules
+[J10](https://github.com/Gnorion/BizVR/wiki/Checking-the-completeness-of-the-rules) |completeness			|Identifies missing rules.
 J11|dependency				|Graph of the dependencies between the rules in the decision
 [J12](https://github.com/Gnorion/BizVR/wiki/Checking-the-consistency-of-the-rules) |conflict analysis			|Identifies any conflicts between rules	
 J13 |untested attributes		|Identifies any attributes never tested in the condition of any rule nor specified as a decision output
@@ -25,7 +25,7 @@ J27 |decision outputs not set		|Identifies any declared decision outputs that ar
 J28 |attributes tested but not set	|Identifies attributes tested in rule conditions but not set in rule actions
 J29 |values set but not tested  	|Lists the values of any attribute that is set in an action but not tested in a condition (may duplicate J21)
 J30 |attributes 			|Lists all attributes in the decision including name, type and values. 
-J31 |testcases				|Provides a test case for every combination of the values of the declared inputs based on the values (or ranges) actually tested in the rules 
+[J31](https://github.com/Gnorion/BizVR/wiki/Automatic-Generation-of-Test-Cases-in-JSON-Format-Using-Validator) |testcases				|Provides a test case for every combination of the values of the declared inputs based on the values (or ranges) actually tested in the rules.  
 [J32](https://github.com/Gnorion/BizVR/wiki/Comparing-Decision-Models) |differences                        |Provides a list of the differences between two decisions
 
 NOTE: ambiguities and incompleteness should be resolved in order to get a comprehensive set of test cases
