@@ -8,7 +8,7 @@ After analysis by the validation engine we can see the following:
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/40255eed-0c31-4d09-b712-eb715ddfadda)
 
-The five decision tables shown in orange and red play don't use any of the blue decision inputs (or any values derived from those inputs). Its not necessarily an error; they might be checking system variables such as the date rather than input variables. If that's the case it may be better to show it explicitly as an input. In any case they should be reviewed. 
+The five decision tables shown in orange and red don't use any of the blue decision inputs (or any values derived from those inputs). Its not necessarily an error; they might be checking system variables such as the date rather than input variables. If that's the case it may be better to show it explicitly as an input. In any case they should be reviewed. 
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/d85731c5-db99-4932-910e-393eaffc2a20)
 
