@@ -28,4 +28,4 @@ The summary will look something like this
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/8b42913d-2a7c-4d12-9f9e-9510ba284007)
 
 If you want more detail you can open the results.json file which has the full VV analysis
-[[Validaton JSON file]]
+[[Validation JSON file]]
