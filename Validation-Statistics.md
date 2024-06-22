@@ -1,7 +1,7 @@
 # Validation Statistics
 
 Example
-
+```
 SUMMARY 
 Number of Errors:            		0	problems that may prevent building the decision
 Number of Warnings:          		0	problems with the logic of the rules - may still execute - but results may not be correct
@@ -27,3 +27,4 @@ ONTOLOGY
 Number of Entities           		0
 Number of Entity Attributes  		0
 Number of Associations       		0
+```
