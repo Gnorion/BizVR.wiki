@@ -1,5 +1,7 @@
 # BizVR to DMN Expression Mapping
 
+DMN Specification is here: https://www.omg.org/spec/DMN/1.2/PDF 
+
 BizVR|DMN
 -|-
 `{color in (red,green,blue},number in {1,2,3,)}`| equivalent Feel expression (if there is one)
@@ -32,4 +34,75 @@ BizVR|DMN
 `?`|`coincides(range1, range2)`
 `?`|`for i in [1, 2, 3, 4, 5] return i * i`
 `?`|`some i in [1, 2, 3, 4, 5] satisfies i > 4`
+
+
+Example | Return value
+-- | --
+string length(“Learn DMN in 15 minutes”) | 23
+upper case(“Learn DMN in 15 minutes”) | “LEARN DMN IN 15 MINUTES”
+lower case(“Learn DMN in 15 minutes”) | “learn dmn in 15 minutes”
+substring(“Learn DMN in 15 minutes”, 7, 3) | “DMN”
+replace(“Learn DMN in 15 minutes”, “DMN”, “FEEL”) | “Learn FEEL in 15 minutes”
+contains(“Learn DMN in 15 minutes”, “DMN”) | true
+contains(“Learn DMN in 15 minutes”, “FEEL”) | false
+string(123) | “123”
+
+
+Example | Return value
+-- | --
+abs(-1) | 1
+even(2) | true
+even(3) | false
+odd(4) | false
+odd(5) | true
+sqrt(9) | 3.0
+
+
+Example | Return value
+-- | --
+date(“2020-12-31”) | [2020, 12, 31]
+date(2020, 12, 31) | [2020, 12, 31]
+time(“14:59:59”) | [14, 59, 59]
+time(14, 59, 59) | [14, 59, 59]
+date and time(“2020-12-31T14:59:59”) | [2020, 12, 31, 14, 59, 59]
+date and time(2020, 12, 31, 14, 59, 59) | [2020, 12, 31, 14, 59, 59]
+day of week(date(“2020-12-31”)) | “Thursday”
+month of year(date(“2020-12-31”)) | “December”
+week of year(date(“2020-12-31”)) | 53
+
+
+Example | Return value
+-- | --
+concatenate([1, 2, 3], [4, 5]) | [1, 2, 3, 4, 5]
+count([1, 2, 3, 4, 5]) | 5
+distinct values([1, 1, 2, 2, 3, 3, 4, 5]) | [1, 2, 3, 4, 5]
+flatten([1, [2, 3], [4, 5]]) | [1, 2, 3, 4, 5]
+max([1, 2, 3, 4, 5]) | 5
+mean([1, 2, 3, 4, 5]) | 3
+min([1, 2, 3, 4, 5]) | 1
+reverse([1, 2, 3, 4, 5]) | [5, 4, 3, 2, 1]
+sort([5, 4, 1, 2, 3]) | [1, 2, 3, 4, 5]
+sum([1, 2, 3, 4, 5]) | 15
+index of([“a”, “b”, “c”, “d”, “e”, “f”], “c”) | 3
+append([1, 2, 3, 4, 5], 6) | [1, 2, 3, 4, 5, 6]
+list contains([1, 2, 3, 4, 5], 5) | true
+list contains([1, 2, 3, 4, 5], 6) | false
+remove([“a”, “b”, “c”, “d”, “e”, “f”], 2) | [“a”, “c”, “d”, “e”, “f”]
+sublist([1, 2, 3, 4, 5], 2, 3) | [2, 3, 4]
+
+FEEL Expression | Value
+-- | --
+5 in ( [5..10] ) |true
+5 in ( 4, 5, 6 ) |true
+5 in ( <5, >5 ) |false
+2012-12-31 in ( ( 2012-12-25..2013- 02-14 ) ) |true
+decimal(1, 2) |1.00.25 + .2 0.45.10 * 30.00 |3.0000
+1 + 3/2*2 - 2**3 |-4.0 
+1/3 |0.3333333333333333333333333333333333
+decimal(1/3, 2) |0.33
+1 = 1.000 |true
+1.01/2 |0.505
+decimal(0.505, 2) |0.50
+decimal(0.515, 2) |0.52
+1.0*10**3 |1000.0
 
