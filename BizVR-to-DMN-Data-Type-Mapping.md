@@ -1,5 +1,5 @@
 [[FEEL Numbers]]
-* Strings
+* Strings in FEEL are any sequence of characters delimited by double quotation marks.
 * Boolean values
 * Dates
 * Time
