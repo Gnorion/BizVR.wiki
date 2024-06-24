@@ -10,3 +10,4 @@ DMN Specification is here: https://www.omg.org/spec/DMN/1.2/PDF
 * * [[BizVR to DMN Other Mapping]]
 * * [[BizVR to DMN Comparison Mapping]]
 * * [[BizVR to DMN Disjunction Mapping]]
+* * [[BizVR to DMN Negation Mapping]]
