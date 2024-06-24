@@ -1,3 +1,5 @@
+We should probably distinguish between LISTS (which are ordered) and COLLECTIONS (which are unordered) since some list expressions do not apply to collections
+
 BizVR|DMN|Example
 -|-|-
 `{color in (red,green,blue},number in {1,2,3,)}`| equivalent Feel expression (if there is one)
