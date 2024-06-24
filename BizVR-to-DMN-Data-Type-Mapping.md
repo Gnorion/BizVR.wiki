@@ -1,4 +1,4 @@
-* Numbers
+[[FEEL Numbers]]
 * Strings
 * Boolean values
 * Dates
