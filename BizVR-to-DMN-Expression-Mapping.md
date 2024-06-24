@@ -4,23 +4,12 @@ DMN Specification is here: https://www.omg.org/spec/DMN/1.2/PDF
 * * [[BizVR to DMN Collection Mapping]]
 * * [[BizVR to DMN Ranges Mapping]]
 * * [[BizVR to DMN Iteration Mapping]]
-* * [[BizVR to DMN Strings]]
+* * [[BizVR to DMN Strings Mapping]]
+* * [[BizVR to DMN Numbers Mapping]]
+
 BizVR|DMN
 -|-
 
-
-
-
-
-
-Example | Return value
--- | --
-abs(-1) | 1
-even(2) | true
-even(3) | false
-odd(4) | false
-odd(5) | true
-sqrt(9) | 3.0
 
 
 Example | Return value
