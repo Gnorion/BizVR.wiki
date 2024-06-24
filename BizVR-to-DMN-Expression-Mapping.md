@@ -8,7 +8,8 @@ DMN Specification is here: https://www.omg.org/spec/DMN/1.2/PDF
 * * [[BizVR to DMN Numbers Mapping]]
 * * [[BizVR to DMN Temporal Mapping]]
 
-* * [[BizVR to DMN Lists  Mapping]]
+
+
 Example | Return value
 -- | --
 
@@ -30,62 +31,4 @@ decimal(0.515, 2) |0.52
 
 Name(parameters) Parameter
 Domain
-Description Example
-substring(string, startposition, length?)
-string, number1
-return length (or all)
-characters in string,
-starting at start position.
-1
-st position is 1, last
-position is -1
-substring("foobar",3) = "obar"
-substring("foobar",3,3) = "oba"
-substring("foobar", -2, 1) = "a"
-string length(string) string return length of string string length("foo") = 3
-upper case(string) string return uppercased string upper case("aBc4") = "ABC4"
-lower case(string) string return lowercased string lower case("aBc4") = "abc4"
-substring before
-(string, match)
-string, string return substring of string
-before the match in
-string
-substring before("foobar", "bar") = "foo"
-substring before("foobar", "xyz") = ""
-substring after
-(string, match)
-string, string return substring of string
-after the match in string
-substring after("foobar", "ob") = "ar"
-substring after("", "a") = ""
-replace(input, pattern,
-replacement, flags?)
-string2
-regular expression
-pattern matching and
-replacement
-replace("abcd", "(ab)|(a)", "[1=$1][2=$2]") =
-"[1=ab][2=]cd"
-contains(string, match) string does the string contain
-the match?
-contains("foobar", "of") = false
-starts with(string, match) string does the string start with
-the match?
-starts with("foobar", "fo") = true
-ends with(string, match) string does the string end with
-the match?
-ends with("foobar", "r") = true
-matches(input, pattern,
-flags?)
-string2 does the input match the
-regexp pattern?
-matches("foobar", "^fo*b") = true
-split( string, delimiter ) string is a string,
-delimiter is a
-pattern2
-Splits the string into a list
-of substrings, breaking at
-each occurrence of the
-delimiter pattern.
-split( “John Doe”, “\\s” ) = [“John”, “Doe”]
-split( “a;b;c;;”, “;” ) = [“a”,”b”,”c”,””,””]
+Description |Example
