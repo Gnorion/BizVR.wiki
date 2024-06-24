@@ -1,3 +1,6 @@
+Strings in FEEL are any sequence of characters delimited by double quotation marks.
+Strings in BizVR are any sequence of characters delimited by single quotation marks.
+
 Example | Return value
 -- | --
 string length(“Learn DMN in 15 minutes”) | 23
