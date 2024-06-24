@@ -1,12 +1,12 @@
 # BizVR to DMN Expression Mapping
 
 DMN Specification is here: https://www.omg.org/spec/DMN/1.2/PDF 
-[[BizVR to DMN Collection Mapping]]
-[[BizVR to DMN Ranges Mapping]]
+* * [[BizVR to DMN Collection Mapping]]
+* * [[BizVR to DMN Ranges Mapping]]
+* * [[BizVR to DMN Iteration Mapping]]
 BizVR|DMN
 -|-
-`?`|`for i in [1, 2, 3, 4, 5] return i * i`
-`?`|`some i in [1, 2, 3, 4, 5] satisfies i > 4`
+
 
 [[BizVR to DMN Strings]]
 
