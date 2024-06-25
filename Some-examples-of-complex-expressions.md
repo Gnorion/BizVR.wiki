@@ -1,3 +1,7 @@
+NOTE: all the examples use literal value but in any place you see a literal value it may also be an attribute name or any expression (that returns an appropriate data type)
+
+So expressions can be nested arbitrarily deep (not recommended)
+
 Expression|Result
 -|-
 IF THEN ELSE| 
