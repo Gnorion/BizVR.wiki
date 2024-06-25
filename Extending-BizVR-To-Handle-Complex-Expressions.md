@@ -1,4 +1,4 @@
-EXTENDING BIZVR TO HANDLE EXPRESSIONS
+# EXTENDING BIZVR TO HANDLE EXPRESSIONS
 BizVR will allow you to put ANYTHING in any cell (meaningful or not)
 
 Currently BizVR and VV can easily handle simple tables of this form
@@ -24,6 +24,7 @@ At some point we (BizVR and VV export) will need to know the various variables t
 BizVR needs it for the dependency diagram and VV also needs it.
 
 We should have a discussion about how to do that.
-Here are some ideas
+Here are some ideas on what the export file might look like - just a few added properties to handle the attributes used in expressions
+
 https://github.com/Gnorion/BizVR/wiki/Thoughts-on-extracting-the-variable-names-and-types-from-conditions-and-actions
  
