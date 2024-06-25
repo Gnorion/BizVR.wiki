@@ -4,4 +4,9 @@ We should have a discussion about how to do that.
 
 Here are some ideas
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/b5c47331-e290-4fba-9a8d-498bebdb0a0b)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/411f1c7a-8d00-4fc0-828e-fbadb20d237b)
+
+
+
+
+
