@@ -1,6 +1,9 @@
 # BizVR to DMN Expression Mapping
 
 DMN Specification is here: https://www.omg.org/spec/DMN/1.2/PDF 
+
+https://kiegroup.github.io/dmn-feel-handbook/#dmn-feel-handbook
+
 * * [[BizVR to DMN Data Type Mapping]]
 * * [[BizVR to DMN Collection Mapping]]
 * * [[BizVR to DMN Ranges Mapping]]
