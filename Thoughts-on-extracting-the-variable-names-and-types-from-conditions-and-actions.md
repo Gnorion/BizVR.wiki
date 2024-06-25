@@ -4,7 +4,7 @@ We should have a discussion about how to do that.
 
 Here are some ideas
 ## Alternative 1: Attributes used in expressions defined at the rule level
-![image](https://github.com/Gnorion/BizVR/assets/116698180/411f1c7a-8d00-4fc0-828e-fbadb20d237b)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/0136c107-61c6-4af8-a371-887b96e3c319)
 
 ## Alternative 2: Attributes used in expressions defined the ruleset level
 Maybe a better way is to have an inputs and outputs array for EACH decision Table similar to what we have for the decision as a whole.
