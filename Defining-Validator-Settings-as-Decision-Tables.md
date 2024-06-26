@@ -42,3 +42,17 @@ Validator will generate test cases on a table by table basis if you specify whic
 
 For example
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/07d4bcad-f29b-4ac8-822f-f1fa88d2ca05)
+
+## Similarity Threshold
+When Validator encounters a variable that is declared as an input to the decision but is never used in the condition of any rule it will flag it as a problem.
+The Validator will also scan the variable names looking for close matches to the name - often its just a simple misspelling that causes the problem.
+Validator will report the possible matches that exceed the similarity threshold (default is 50% but you can use settings to change the value) 
+
+## Compression
+
+## Gap Method
+Controls how the validator analyses gaps in variable values.
+**Ruleset **- looks for gaps at the ruleset level
+**Decision **- looks for gaps at the decision level
+
+## Dependency Type
