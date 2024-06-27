@@ -20,4 +20,7 @@ BizVR constraints are global across all rules in all tables in the decision. (we
  
 So whenever DMN specifies predefined values we could create a constraints table which would take this form
 
+![image](https://github.com/Gnorion/BizVR/assets/116698180/76e807d9-ad98-468e-b708-6d1b4a31420e)
+
+
 Its not critical but I'll add it to the spreadsheet.
