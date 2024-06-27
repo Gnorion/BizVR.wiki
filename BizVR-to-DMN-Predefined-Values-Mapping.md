@@ -1,4 +1,6 @@
+# BizVR to DMN Predefined Values Mapping
 PREDEFINED VALUES (IN DMN) / CONSTRAINTS IN BIZVR
+
 Turns out that DMN has the concept of "predefined values" for a variable
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/395bda4c-dc5c-4e9f-b1eb-2646f027a80d)
