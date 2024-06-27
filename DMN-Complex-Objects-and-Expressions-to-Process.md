@@ -38,3 +38,7 @@ end
 ```
 
 https://forum.camunda.io/t/literal-expression-iterate-through-output-entries-of-the-preceding-dmn-table/36934
+Expression|Result
+--|--
+some allergy in allergyOrderDto.allergies satisfies list contains(["PEANUTS","ANOTHER_VAL","AND ANOTHER VAL"], allergy) | true or false
+count(allergyOrderDto.allergies[list contains(["PEANUTS","ANOTHER_VAL","AND ANOTHER VAL"], allergy)]) > 0 | number
