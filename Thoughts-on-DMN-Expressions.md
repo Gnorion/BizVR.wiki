@@ -4,7 +4,7 @@ Decision tables in DMN can set multiple outputs whereas expressions can only set
 
 For example:
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/26f37cf8-26cd-48b3-a195-cfa0f5243213)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/4e7c1a88-bf4f-4aab-846d-0268954f78e0)
 
 The decision table named "Determine Classification" uses rules to process average as an input and produces classification as an output
 
@@ -14,7 +14,17 @@ The expression box named "Calculate Average Score" uses the expression language 
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/9b396180-36d5-4af5-9a0f-3fcf9ba65fdc)
 
-In this example the expression is very simple, but it could be a very complex multi line expression.
+You could also have done this
+
+![image](https://github.com/Gnorion/BizVR/assets/116698180/ff395615-f849-4a3d-bc1a-04f06db2abca)
+
+
+In this example the expression is very simple, but it could be a very complex multi line expression as long as it evaluates to a single value (which can be a single value or a complex structure
+
+Effectively a DMN expression is an assignment for the form _average = mean(list_of_scores)_
+
+![image](https://github.com/Gnorion/BizVR/assets/116698180/7d082a59-f4eb-4f5d-8869-c38ab173e545)
+
 
 ## How Does BizVR Deal With This
 In BizVR there is no distinction. Both forms are modeled as decision tables.
