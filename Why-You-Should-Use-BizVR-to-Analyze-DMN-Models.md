@@ -45,4 +45,8 @@ With the misspelled variable we will see
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/269863ed-465d-4ac6-ad4f-c6002232700a)
 
-But once its spelled correctly you will see that everything connects. This does not happen in a DMN DRD. The arrows do not necessarily reflect what is actually happening.
+But once its spelled correctly you will see that everything connects. 
+
+![image](https://github.com/Gnorion/BizVR/assets/116698180/850128ec-38dc-4632-8b5d-5e09ced992c8)
+
+This does not happen in a DMN DRD. The arrows do not necessarily reflect what is actually happening.
