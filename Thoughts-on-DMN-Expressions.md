@@ -38,14 +38,15 @@ In BizVR you can put an expression into any cell in a decision table. Even a ver
 But if the expression is particularly long (or the result of the expression needs to be referenced in more than one place) then you can create a separate decision table to set the value of an attribute and just use the attribute name in the decision table.
 
 In BizVR this decision might look like this
-* drd with two tables 
+![image](https://github.com/Gnorion/BizVR/assets/116698180/89836781-daec-4fc3-b0f8-14edf5720bed)
 
 The tables would look like this:
-* table 1
-* table 2 
+
+![image](https://github.com/Gnorion/BizVR/assets/116698180/487b39c3-d27f-4974-b1ee-94a84d3bb69e)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/64066435-14f2-4f62-a7c0-55ee8e6b4fa3)
 
 But you could equally well do it with a single table like this (and so can DMN)
-* single table with expression in the condition cell
+![image](https://github.com/Gnorion/BizVR/assets/116698180/79c72bd6-74b2-4a19-b974-e4606d6c7930)
 
 ## General
 I just realized that in BizVR we do not need to have a special type of table that corresponds to the DMN expression box.
@@ -63,3 +64,13 @@ I'm not sure how DMN would deal with the situation where you had two different e
 
 FC using Aion would do the same thing. but BC would stop as soon as one of the decision tables had got the value of the variable.
 But now you may need to give the engine a bit of extra information about which decision table is more important - so it tries that first in BC (and counterintuitively, last in FC)
+
+# Performance
+While putting that expression (mean(filter(list_of_scores))) as a condition in the table works just fine it will have an impact on performance.
+
+![image](https://github.com/Gnorion/BizVR/assets/116698180/e3726afb-6f8f-4604-8831-8603af6e7763)
+
+Its probably going to be reevaluated for each rule (unless the Aion code gen does some clever optimization)
+When modeled as separate table we only compute the intermediate variables (like average) only once
+Both models would execute just fine - but maybe we need to have VV suggest to the user that a decision table that uses expressions in its rule condition may not be the most efficient - the more rules that reevaluate that same condition, the more it will affect performance.
+The recommendation should be to only use single variable names as the condition. And create a separate table to determine the value of that variable so it can be used in multiple places.
