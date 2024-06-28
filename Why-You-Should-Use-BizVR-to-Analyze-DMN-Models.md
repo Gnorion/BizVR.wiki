@@ -25,7 +25,7 @@ In fact VV will suggest this
 
 Both of these make use of the same expression mean(filtered_scores) and filtered_scores is supplied by the lower boxes on the diagram
 
-The main DRD shows how variables from a lower table or expression box fee the next level up.
+The main DRD shows how variables from a lower table or expression box feed the next level up.
 
 However, just because you draw an arrow from one box to another does not mean that's what will actually happen.
 
