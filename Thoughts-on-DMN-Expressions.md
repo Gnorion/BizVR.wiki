@@ -23,9 +23,9 @@ A DMN expression box is essentially a decision table with one unconditional rule
 
 So BizVR does not need to make a distinction between the two forms. Everything in BizVR is a decision table.
 
-In BizVR you can put an expression into any cell in a decision table. Even a very long one. 
+In BizVR you can put an expression into any cell in a decision table. Even a very long expression. 
 
-If the expression is particularly long, or the result needs to be referenced in more than one place then you can create a separate decision table to set the value of an attribute and just use the attribute name in the decision table.
+But if the expression is particularly long (or the result of the expression needs to be referenced in more than one place) then you can create a separate decision table to set the value of an attribute and just use the attribute name in the decision table.
 
 In BizVR this decision might look like this
 * drd with two tables 
