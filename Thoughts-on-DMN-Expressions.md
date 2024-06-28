@@ -28,12 +28,14 @@ In BizVR you can put an expression into any cell in a decision table. Even a ver
 If the expression is particularly long, or the result needs to be referenced in more than one place then you can create a separate decision table to set the value of an attribute and just use the attribute name in the decision table.
 
 In BizVR this decision might look like this
-drd with two tables 
+* drd with two tables 
+
 The tables would look like this:
-table 1
-table 2 
-But you could equally well do it with a single table like this
-single table with expression in the condition cell
+* table 1
+* table 2 
+
+But you could equally well do it with a single table like this (and so can DMN)
+* single table with expression in the condition cell
 
 ## General
 I just realized that in BizVR we do not need to have a special type of table that corresponds to the DMN expression box.
