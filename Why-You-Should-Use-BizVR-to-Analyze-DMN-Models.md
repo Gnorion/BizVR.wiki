@@ -15,7 +15,7 @@ The other way is to use a standard decision table like this
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/4d3e4bc2-4eaa-4a73-9dc9-05b38c57814e)
 
-This allows you to ensure the list is not empty - you could add a rule to cover the case where its missing. 
+This allows you to use a rule to ensure the list is not empty - you could also add another rule to cover the case where its missing. 
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/4438115f-09f5-4c26-9ef0-9a1febd472a1)
 
