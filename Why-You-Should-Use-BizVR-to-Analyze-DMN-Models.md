@@ -29,7 +29,7 @@ The main DRD shows how variables from a lower table or expression box feed the n
 
 However, just because you draw an arrow from one box to another does not mean that's what will actually happen.
 
-If you look closely at the table for Calculate Average Score you can see that the table is testing an input named "filtered_score" yet the expression is operating on a variable named "filtered_scores"). As a result this will never execute properly.
+If you look closely at the table for Calculate Average Score you can see that the table is testing an input named "filtered_score" yet the expression is operating on a variable named "filtered_scores". As a result this will never execute properly.
 
 Fortunately if you analyzes the model with the Validator it will tell you (among other things) that:
 
