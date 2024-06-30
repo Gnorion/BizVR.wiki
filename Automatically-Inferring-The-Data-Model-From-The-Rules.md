@@ -21,6 +21,15 @@ Ultimately an executable implementation of these rules might look something like
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/6ab32a9c-63c3-4379-946b-ef6d5bfda479)
 
+or as a pattern matching rule in Aion
+```
+ifmatch child,toy
+where child.age < 18 and
+      toy in child.toys and
+      toy.color = 'red'and
+      toy.price = 5
+end
+```
 If all the rules were in the same decision then we'd need to merge all the properties.
 
 
