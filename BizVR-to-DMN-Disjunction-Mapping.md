@@ -1,3 +1,4 @@
+Same in BizVR and DMN
 Expression|Meaning
 -|-
 `3,5,7`| Test if the input is either 3, 5 or 7
