@@ -23,7 +23,7 @@ Or maybe the self-connect property is established by the data type rather than a
 Its a bit more complex than just checking the name. The data type  has to be compatible (doesn't need to be identical). But you get the concept.
 
 
-But the idea is that you should be able to grab various components, drop them into bizvr and have them connect where possible regardless of what kind of object they are to assemble more complex components from simpler ones.
+But the idea is that you should be able to grab various components, drop them into bizvr and have them connect where possible regardless of what kind of object they are to assemble more complex components from simpler ones. For example ANY component that outputs DMN 1.3 should be able to connect to ANY component that accepts DMN 1.3 as an input
 
 Example
 ## BizVR Components
