@@ -1,5 +1,3 @@
-# Methodology for Modeling Decisions
-
 ## Identify the decision being made.
 At the most general level every decision looks like this
 
