@@ -8,3 +8,5 @@ sn represents a state, dn represents a transformation (a decision)
 * d2->s5 (exception processing)
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/f5b44085-bf9c-499a-b860-b83351b49382)
+
+An example [[Process Orchestration]]
