@@ -18,6 +18,8 @@ With all this in mind now you have the ability on an empty BizvVR screen to drag
 
 If two objects don't self connect it could be because the output from one is named differently from the input expected by the other.
 
+Or maybe the self-connect property is established by the data type rather than a particular name?
+
 Its a bit more complex than just checking the name. The data type  has to be compatible (doesn't need to be identical). But you get the concept.
 
 
