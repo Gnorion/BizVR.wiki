@@ -56,3 +56,8 @@ Controls how the validator analyses gaps in variable values.
 **Decision **- looks for gaps at the decision level
 
 ## Dependency Type
+This setting controls the kind of dependency diagram created by the validator
+You can choose from
+* attribute
+* rule
+* ruleset
