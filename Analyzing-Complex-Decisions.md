@@ -5,7 +5,7 @@ Suppose you have a decision with many tables and complex interrelationships like
 
 Follow this link to see the details of a few of the tables [[TRV10 Dependency Example Decision Tables]]
 
-The are all artificial rules for the purpose of example but how do we know if this is a good rule model?
+They are all artificial rules for the purpose of example but how do we know if this is a good rule model?
 
 * Are there any conflicting rules (not just within a table but across tables)
 * Are there gaps in the conditions being tested?
