@@ -1,4 +1,4 @@
-# J11 Dependency
+# Dependency Diagrams
 Here are some examples of the various dependency diagrams that VV can generate
 
 ## Project Dependency Diagram
