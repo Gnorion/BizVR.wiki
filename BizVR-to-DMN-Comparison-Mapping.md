@@ -11,4 +11,3 @@ Not Equal|not|not(10)|Test if the input value is not the given value.
 Comparison
 FEEL simple unary tests support the following comparison operators. 
 Please note that the equals operator is optional. Also, a non equal operator such as != does not exist. To express this, [negation](https://docs.camunda.org/manual/7.21/reference/dmn/feel/legacy/language-elements/#negation) has to be used.
-u
