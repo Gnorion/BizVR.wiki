@@ -60,7 +60,7 @@ NOTE: As you go from left to right in the expression you are getting more and mo
 
 Example: [Generating cross products](https://github.com/Gnorion/BizVR/wiki/Tutorial-Automating-test-data-generation)
   
-Business Question                                         | Possible Implementation| Return Value
+Business Question | Possible Implementation| Return Value
 -|-|-
 Is there any person over 65?                              | `notEmpty({p in Person where age>65})`          |  returns T or F
 Are there any persons between 13 and 19?                  | `notEmpty({p in Person where age in [13..19]})` |  returns T or F
