@@ -63,4 +63,9 @@ You can choose from
 * ruleset
 
 ### Attribute Dependency Diagram
-4HFpKCGRM@!4Dve
+![image](https://github.com/Gnorion/BizVR/assets/116698180/ecd5ff89-1539-4fbd-848b-fb250c735c06)
+### Ruleset Dependency
+![Uploading image.png…]()
+
+### Rule Dependency
+
