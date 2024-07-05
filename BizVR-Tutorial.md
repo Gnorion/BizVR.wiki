@@ -113,7 +113,7 @@ Use this button to return to the main diagram
 
 Congratulations!
 
-Next step - Update the decision properties with input and out put definitions 
+Next step - Update the decision properties with formal input and output declarations 
 
 * [[Tutorial Defining The Decision Properties]]     You need to set the inputs and outputs before you can use the validator
 * [[Tutorial - Using The Validation Tool]]        
