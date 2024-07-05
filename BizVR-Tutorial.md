@@ -25,34 +25,38 @@ Once logged in you should see something similar to this. Your partition may be e
 
 
 * The default partition will be DECISION TABLE SAMPLES
-* The folder named “Reference Examples” is a Workspace. 
-* Inside workspaces you can create Projects.
-* Inside projects you can create Decisions. 
-* Inside decisions you can create Decision Tables and Ontology Definitions. 
+* The folder named “Reference Examples” is a Workspace with some examples you can look at. 
+* Inside workspaces you can create projects.
+* Inside projects you can create decisions. 
+* Inside decisions you can create decision tables and ontology definitions. 
+* Inside tables you can create individual rules
+* Rules will consist of conditions and actions
 
 ### 3. Select DECISION TABLE SAMPLES in the left column  and then click on **Space** to create a new Workspace
   
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/b275f0b0-6877-46a5-b37c-29325c404e9d)
 
-### 4. Give your workspace a unique name. 
+### 4. Give your workspace a name. 
+This workspace belongs to your user account. No one else can see the content of your workspace.
  
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/f9a707ac-2188-451a-9fd5-54bd35a6e7d9)
 
 ### 6. It will show up like this
+If you need to change any of the details, select the workspace and then click on the Space option at the top.
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/6ec652bc-8b73-4deb-be12-c0c0c82ef3c3)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/23de41d7-b271-49e4-88fb-606659a04f1e)
 
 ### 7. Select it and click **Project**
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/ae9a3569-1924-47f4-90df-a24ee2cc191a)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/9bf05131-0306-4204-a632-a6c8b3ece857)
 
 ### 8. Name the project and save it
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/456243c8-9b33-4722-b946-5bf198d882f6)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/44428c83-c5c0-476c-a89f-4b886b49f03b)
 
 ### 9 It will show up like this
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/9371be10-6f30-4bdb-a709-973bf199b3bb)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/9419722e-6124-43d4-975d-9ae5d565ce08)
 
 
 ### 10. Select the project and click **Decision**
