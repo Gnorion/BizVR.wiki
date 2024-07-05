@@ -112,9 +112,9 @@ Use this button to return to the main diagram
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/338c06f0-73c7-4eaf-9334-6327692b291f)
 
 Congratulations!
+
 Next step - Update the decision properties with input and out put definitions 
 
-* [[Importing models from external sources]]
 * [[Tutorial Defining The Decision Properties]]     You need to set the inputs and outputs before you can use the validator
 * [[Tutorial - Using The Validation Tool]]        
 * [[Tutorial How to test a decision model]]         <<<< BEING REVISED, NOT CURRENTLY AVAILABLE, BUT STILL WORTH READING
@@ -124,6 +124,8 @@ Next step - Update the decision properties with input and out put definitions
 * [[Tutorial - Creating Decision Table Functions]]
 * [[Tutorial How to test a decision model]]
 * [[Tutorial - Creating Decision Table Functions]]
+
+* [[Importing models from external sources]]
 
 * [[Automatic Generation of Test Cases in JSON Format Using Validator]]  
 * [Some alternative ways to structure the decision](https://github.com/Gnorion/BizVR/wiki/Decision-Data-Structural-Levels-(RGB))
