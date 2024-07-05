@@ -10,4 +10,4 @@ with the following two tables
 
 If we draw the attribute dependency diagram we cab see that the two tables are not connected in any way. They don't share any inputs and they don't share any outputs.
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/98b04531-6130-409a-8b88-da5c1634dd42)
+<<attributw dependency diagram goes here>>
