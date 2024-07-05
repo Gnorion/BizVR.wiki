@@ -62,21 +62,21 @@ If you need to change any of the details, select the workspace and then click on
 ### 10. Select the project and click **Decision**
 Fill out the fields and click **Create**
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/76101024-bb30-41a7-afed-3a9c4572e4ed)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/60f8eef2-861d-43dc-be46-e4874c35695e)
 
-Notice the items for Properties/Inputs/Outputs/Documentation. We’ll come back to that later.
+Notice the items for Properties/Inputs/Outputs/Documentation and also the option to import models from external sources such as Excel and DMN. We’ll come back to that later.
 
 Click Create. Now your screen should look like this:
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/7cc5a032-4449-4486-a040-a7ca9afb4f1f)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/7d64ae3b-74ff-400d-b262-ae951dc5c913)
 
 ### 11 Click on Table to create a decision table
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/6467bfaa-c9df-41ec-92aa-25b280f81ec3)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/2e658c07-dc39-4bd4-a769-4f081fcc4b3f)
 
 The diagram will look lik this
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/c2de8a8f-b7d4-418f-9fae-2ce71b0d39d7)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/5f43350d-dfe3-4e01-b58b-2a488dffc4a0)
 
 ### 12. Now click on this decision table to enter its details (you can also add more empty decision tables and give them names)
 Initially you will see this screen 
@@ -109,7 +109,7 @@ Use this button to return to the main diagram
 
 ### You should now see this
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/853e9c88-6998-4e3b-96b6-27601b3febab)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/338c06f0-73c7-4eaf-9334-6327692b291f)
 
 Congratulations!
 Next step - Update the decision properties with input and out put definitions 
