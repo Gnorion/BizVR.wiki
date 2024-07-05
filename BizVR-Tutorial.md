@@ -108,10 +108,15 @@ Use this button to return to the main diagram
 **DO NOT USE THE BROWSER BACK BUTTON SINCE THAT WILL LOG YOU OFF**
 
 ### You should now see this
+You can see the reference example here
+
+![image](https://github.com/Gnorion/BizVR/assets/116698180/02ce7022-9fbf-4e23-aec0-e6d9459318fe)
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/338c06f0-73c7-4eaf-9334-6327692b291f)
 
 Congratulations!
+
+* [[Tutorial Reference Example]]
 
 Next step - Update the decision properties with formal input and output declarations 
 
