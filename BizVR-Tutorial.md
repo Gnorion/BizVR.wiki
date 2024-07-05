@@ -19,7 +19,7 @@ Let’s also assume that we want to automate these rules so they can be applied 
 ### 2. Enter your user id and password (or choose guest mode if you do not have one)
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/4eb0b4ab-dff8-4649-99ee-c51edbf5cf8c)
 
-Once logged in you should see something similar to this. Your partition may be empty.
+Once logged in you should see something similar to this. 
  
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/cd246072-efab-4de6-86b6-19a59b5a796c)
 
