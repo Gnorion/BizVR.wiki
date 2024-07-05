@@ -14,12 +14,14 @@ Let’s also assume that we want to automate these rules so they can be applied 
 
 ### 1. Click on this URL http://gnorion.com:3202/main and you should see this screen:
  
-![image](https://github.com/Gnorion/BizVR/assets/116698180/88139b43-f91b-4024-b15d-950e18d7aff4)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/f6a76502-5288-4862-b0b7-c4397bf7d0d2)
 
 ### 2. Enter your user id and password (or choose guest mode if you do not have one)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/4eb0b4ab-dff8-4649-99ee-c51edbf5cf8c)
+
 Once logged in you should see something similar to this. Your partition may be empty.
  
-![image](https://github.com/Gnorion/BizVR/assets/116698180/6d8d6f1c-cedd-4851-9611-85ba443a1125)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/cd246072-efab-4de6-86b6-19a59b5a796c)
 
 
 * The default partition will be DECISION TABLE SAMPLES
@@ -30,11 +32,11 @@ Once logged in you should see something similar to this. Your partition may be e
 
 ### 3. Select DECISION TABLE SAMPLES in the left column  and then click on **Space** to create a new Workspace
   
-![image](https://github.com/Gnorion/BizVR/assets/116698180/e815fc7c-0117-4cf1-a704-146004a0ac53)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/b275f0b0-6877-46a5-b37c-29325c404e9d)
 
-### 4. Give your workspace a unique name (other fields don't work yet). 
+### 4. Give your workspace a unique name. 
  
-![image](https://github.com/Gnorion/BizVR/assets/116698180/a7e47839-66d9-49a2-86d7-0c362e5f3efe)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/f9a707ac-2188-451a-9fd5-54bd35a6e7d9)
 
 ### 6. It will show up like this
 
