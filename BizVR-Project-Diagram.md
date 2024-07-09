@@ -14,9 +14,8 @@ The project diagram would display this where each box is a decision.
 
 Clicking on an individual box would now take you into the diagram for that particular decision:
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/fec9f502-50a1-4dc1-a1e2-73a7f0aa8680)
+![image](https://github.com/Gnorion/BizVR/assets/116698180/c1e3dac4-aa25-422c-9444-a0d66813d633)
 
 or
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/66ee6dbe-bd0a-438e-b101-16f6f1e516c9)
-
+![image](https://github.com/Gnorion/BizVR/assets/116698180/da4e97f4-500b-4574-b89f-9ddf1ee851ec)
