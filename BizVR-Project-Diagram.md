@@ -19,3 +19,8 @@ Clicking on an individual box would now take you into the diagram for that parti
 or
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/da4e97f4-500b-4574-b89f-9ddf1ee851ec)
+
+Dependencies derived in gthe Validator
+
+![image](https://github.com/Gnorion/BizVR/assets/116698180/52819731-f702-4e07-b36e-b89429aca8a1)
+
