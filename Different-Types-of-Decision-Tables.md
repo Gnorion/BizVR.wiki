@@ -4,7 +4,7 @@ However, the decision table layout can be used for many other things:
 
 *    [[Defining Validator Settings as Decision Tables]]
 *    [[Defining Functions as Decision Tables]]   _needs update_
-*    [[Defining Quality Rules as Decision Tables (Meta Rules]]
+*    [[Defining Quality Rules as Decision Tables (Meta Rules)]]
 *    [[Defining Declarative Logic Using Decision Tables]] 
 *    [[Defining Decision Trees Using Decision Tables]] 
 *    [[Defining Test Data Using Decision Tables]]
