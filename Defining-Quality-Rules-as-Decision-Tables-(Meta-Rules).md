@@ -9,4 +9,6 @@ if executable='yes' and consistent='yes' and percent missing rules=10 and percen
 then result not specified in ruleset quality
 ```
 
-Here's how it might look eh used in a decision
+Here's how it might look when used in a decision
+
+![image](https://github.com/Gnorion/BizVR/assets/116698180/159d8f62-f80e-4085-97c5-9c4e626b58a0)
