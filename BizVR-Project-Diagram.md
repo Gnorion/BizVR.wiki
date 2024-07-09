@@ -2,7 +2,7 @@ Within a decision we can represent the tables as boxes.
 
 We can automatically connect them based on matching the outputs from one table with the inputs to another table.
 
-We can also do this at the project level where now each box on the diagram represents an entire decision.
+We can also do this at the project level where now each box on the diagram represents **an entire decision**.
 
 Here's an example.
 
