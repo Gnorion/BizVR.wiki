@@ -8,3 +8,5 @@ Note that VV can detect errors in this table just like any other:
 if executable='yes' and consistent='yes' and percent missing rules=10 and percent redundant rules<=10 
 then result not specified in ruleset quality
 ```
+
+Here's how it might look eh used in a decision
