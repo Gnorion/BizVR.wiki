@@ -36,6 +36,8 @@ if age<=50 and gender='male' then result not specified in ruleset DT2
 ````
 #### 2. Model as non-overlapping ranges
 
+This has the advantage of making it clearer that there is an area of overlap in age which is distinguished by means of gender
+
 ![image](https://github.com/user-attachments/assets/32720068-a3d5-4224-bcc5-0decbaf75fe1)
 ```
 if age<=50 and gender='male' then result not specified in ruleset DT1
@@ -48,6 +50,17 @@ Currently VV generates all combinations of age (>50 and <60) and gender (male,fe
 Then it will eliminate the conditions already covered leaving the incorrect conclusion.
 
 VV needs to take some additional action when there is overlap in the conditions.
+
 It first needs to create a set of non-overlapping ranges
+
 So <60, >50 will become <=50, (50..60), >=60 (which is what we have in #2 above which was done manually)
- 
+
+
+
+```
+>50, <60   -> <=50, (50..60), >=60
+>=50, <=60 -> <50, [50..60], >60
+
+>50, [60..70] => <=50, (50..60), [60..70]
+[50..70],[60..80] -> [50..60), [60..70], (70..80]
+```
