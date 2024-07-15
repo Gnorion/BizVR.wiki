@@ -56,11 +56,21 @@ It first needs to create a set of non-overlapping ranges
 So <60, >50 will become <=50, (50..60), >=60 (which is what we have in #2 above which was done manually)
 
 
+CASES
 
-```
->50, <60   -> <=50, (50..60), >=60
->=50, <=60 -> <50, [50..60], >60
+No|Original Conditions|Non Overlapping equivalent
+-|-|-
+1| >50, <60 | <=50, (50..60), >=60
+2|>=50, <=60 | <50, [50..60], >60
+3| >50, [60..70] | <=50, (50..60), [60..70]
+4| [50..70],[60..80] | [50..60), [60..70], (70..80]
 
->50, [60..70] => <=50, (50..60), [60..70]
-[50..70],[60..80] -> [50..60), [60..70], (70..80]
-```
+
+### Extending to more than two conditions
+![image](https://github.com/user-attachments/assets/273f86c0-89b0-4955-b844-33393ac866f9)
+
+No|Original Conditions|Non Overlapping equivalent
+-|-|-
+1|<0, [10..20],<10  | <10, [10..20]
+2|<0, [10..20],<10, [15..25] | <0, [0..10), [10..15), [15..25]
+
