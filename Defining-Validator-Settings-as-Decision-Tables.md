@@ -71,7 +71,7 @@ More complex example
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/185976ec-12af-48bc-be0f-9bf4a5396aa4)
 
 ### Rule Dependency
-![image](https://github.com/user-attachments/assets/e208ef8d-c65d-4e4b-9811-fa55f14557bd)
+![image](https://github.com/user-attachments/assets/1122b81a-9370-4f61-8f00-9f8d4df298f6)
 
 ### Project Dependency
 ![image](https://github.com/user-attachments/assets/f233ae49-aab0-451c-912e-73df5d5410e0)
