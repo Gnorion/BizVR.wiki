@@ -56,25 +56,4 @@ It first needs to create a set of non-overlapping ranges
 So <60, >50 will become <=50, (50..60), >=60 (which is what we have in #2 above which was done manually)
 
 
-CASES
-
-No|Original Conditions|Non Overlapping equivalent
--|-|-
-1| >50, <60 | <=50, (50..60), >=60
-2|>=50, <=60 | <50, [50..60], >60
-3| >50, [60..70] | <=50, (50..60), [60..70]
-4| [50..70],[60..80] | [50..60), [60..70], (70..80]
-
-
-### Extending to more than two conditions
-![image](https://github.com/user-attachments/assets/273f86c0-89b0-4955-b844-33393ac866f9)
-
-No|Original Conditions|Non Overlapping equivalent
--|-|-
-1|<0, [10..20],<10  | <10, [10..20], >20
-2|[10..20],[15..25]|<10,[10..15),[15..25],>25
-3|<0, [10..20],<10, [15..25] | <0, [0..10), [10..15), [15..25],>25
-4|<= 60,> 50,[40..51],(30..80)|<= 30,	[31..39],	[40..50],	[52..60],	[61..79],	>= 80
-5|<= 60,> 50,[40..50],(30..80)|<= 30,	[31..39],	[40..50],	[51..60],	[61..79]	>= 80
-6|<= 60	> 50,[40..49],(30..80)|<= 30,	[40..49],	[51..60],	[61..79],	>= 80,	{[31..39], 50}
-
+[[Overlapping Ranges Test Cases]]
