@@ -2,7 +2,7 @@ Notes: add similarly threshold
 
 # Defining Validator Settings as Decision Tables
 
-The rule author can control what the validator analyses and returns to BizVR by setting some parameters in a "setting" table.
+The rule author can control what the validator analyses and returns to BizVR by setting some parameters in a "settings" table.
 
 The action entries contain the settings and values. The conditions are ignored. 
 
