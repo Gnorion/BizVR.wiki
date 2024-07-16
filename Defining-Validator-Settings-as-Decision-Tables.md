@@ -49,8 +49,8 @@ Validator will report the possible matches that exceed the similarity threshold 
 
 ## Gap Method
 Controls how the validator analyses gaps in variable values.
-“ruleset” looks for gaps at the ruleset level
-“decision” looks for gaps at the decision level
+* ruleset looks for gaps at the ruleset level
+* decision looks for gaps at the decision level
 
 ## Dependency Type
 This setting controls the kind of dependency diagram created by the validator
