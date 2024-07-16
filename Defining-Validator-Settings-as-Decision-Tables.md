@@ -49,8 +49,8 @@ Validator will report the possible matches that exceed the similarity threshold 
 
 ## Gap Method
 Controls how the validator analyses gaps in variable values.
-**Ruleset **- looks for gaps at the ruleset level
-**Decision **- looks for gaps at the decision level
+“ruleset” looks for gaps at the ruleset level
+“decision” looks for gaps at the decision level
 
 ## Dependency Type
 This setting controls the kind of dependency diagram created by the validator
@@ -58,6 +58,8 @@ You can choose from
 * attribute
 * rule
 * ruleset
+* decision
+* project
 
 ### Attribute Dependency Diagram
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/88ba0383-4087-422a-9421-0e4b4086b776)
