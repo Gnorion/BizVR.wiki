@@ -18,8 +18,7 @@ For example VV has four different ways that it can handle gaps in string values:
 1. Use explicit NOT(values) for missing values. eg not('red','green','blue')
 1. Determine gaps as explicit string ranges eg ['blue'..'green']
 
-#2 is the current default
-This would be one of the user configurable settings.
+#2 is the current default.
 
 ## Missing Rules Limit
 If you have a lot of conditions with a lot of gaps in the various ranges you may have a considerable number of missing rules.
