@@ -1,24 +1,24 @@
-Currently, VV will treat an expression such as A+B+C as if it were a single label with that name - 
-In DMN the label and expression are two separate fields
+Suppose you have this table in your decision
+
+![image](https://github.com/Gnorion/BizVR/assets/116698180/7bac8c2d-4317-4739-9fb0-7d0d9ecfbd7f)
+
+Currently, VV will treat an expression such as A+B as if it were a single label with that name
+In DMN the label is just a plain string and expression is defined in a separate field.
 
 That’s why a cell can contain any expression and we can still do (most) validation
 
-Now at the moment if a user puts A+B+C in a condition cell BizVR won’t draw the correct diagram since it is also looking for the label “A+B+C” and not the individual variable name A, B and C
+Now at the moment if a user puts A+B in a condition cell BizVR won’t draw the correct decision diagram since it is also looking for the label “A+B” to match up an output from one table with the input to another table and not the individual variable name A and B.
 That’s why we need to parse out the variable names from expressions. Both for BizVR and VV
 
 Example
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/5cd0a05b-e4fe-4ff5-b8ae-99ca6b65de0c)
 
-with this DT
-
-![image](https://github.com/Gnorion/BizVR/assets/116698180/7bac8c2d-4317-4739-9fb0-7d0d9ecfbd7f)
-
-The expression A+B (not in quotes) is a FEEL expression (and a BizVR expression)
+The expression A+B (not in quotes) is BizVR expression (and also a FEEL expression)
 VV will tell us 
-if A+B<>(C) then result not specified in ruleset DT1
+`if A+B<>(C) then result not specified in ruleset DT1`
 Which is true regardless of whether A,B and C are strings, numbers, dates or elephants
  
-If we put the A+B as an epression in a DMN-Like FEEL box:
+If we put the A+B as an expression in a DMN-Like FEEL box:
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/be6ddae9-e125-4881-a750-a9731fad277d)
 
