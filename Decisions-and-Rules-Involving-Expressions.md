@@ -1,9 +1,9 @@
-in fact, currently, VV will treat an expression such as
-A+B+C as if it were a single variable with that name - with a feel box from DMN you get to choose a name.
-Which is effectively what a feel box does.
-That’s why a cell can contain any expression and we can still do (some) validation
+Currently, VV will treat an expression such as A+B+C as if it were a single label with that name - 
+In DMN the label and expression are two separate fields
 
-Now at the moment if a user puts A+B+C in a condition cell BizVR won’t draw the correct diagram since it is also looking for the name “A+B+C” and not the individual variable name A, B and C
+That’s why a cell can contain any expression and we can still do (most) validation
+
+Now at the moment if a user puts A+B+C in a condition cell BizVR won’t draw the correct diagram since it is also looking for the label “A+B+C” and not the individual variable name A, B and C
 That’s why we need to parse out the variable names from expressions. Both for BizVR and VV
 
 Example
