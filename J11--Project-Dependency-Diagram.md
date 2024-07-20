@@ -14,4 +14,11 @@ Here are some examples of the various dependency diagrams that VV can generate
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/e8f68cbe-be52-4461-8a8a-afb7b686103a)
 
 
+## Decision Table Dependency
+Using abbreviated names can help a bit
+![image](https://github.com/user-attachments/assets/58cfcbe9-fdc5-4c83-a4ed-e1a847ae304f)
+
+![image](https://github.com/user-attachments/assets/5a1afd9b-4137-44e6-a8be-ad1e154d03c9)
+
+
 
