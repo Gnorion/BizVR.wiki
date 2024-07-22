@@ -2,23 +2,27 @@ Optimizing BizVR Collection Processing
 
 ## Single Collection
 ### In the rulesheet
+```
 {x in COLLECTION}
 If x.age>18 then x.eligible=true
-
+```
 ### Implementated in Aion
+```
 var X is &COLLECTION
 for COLLECTION,x
 	if x.age>18 then x.eligible=true end
 end
-
+```
 ## Two Independent Collection
 ### In the rulesheet
+```
 {x in COLLECTION}
-If x.age>18 then x.eligible=true
+if x.age>18 then x.eligible=true
 {item in CART}
-If item.type=’fresh’ then item.tax=0 
-
+if item.type=’fresh’ then item.tax=0 
+```
 ### Implementated in Aion
+```
 var X is &COLLECTION
 for COLLECTION,x
 	if x.age>18 then x.eligible=true end
@@ -27,13 +31,16 @@ var item is &CART
 for CART,item
 	If item.type=’fresh’ then item.tax=0  end
 end
-
+```
  
 ## One Collection two bind variables (Cartesian product)
+
 Where DIGIT={1,2,3,4,5}
+```
 {x,y in DIGIT}
 If x>3 and y<x then message
-
+```
+```
 var x,y is &DIGIT
 for DIGIT,x					// the  independent loop
     if x>3 then					// condition that applies only to x
@@ -42,7 +49,7 @@ for DIGIT,x					// the  independent loop
 	end
     end
 end
-
+```
 
 1. Every bind variable becomes a loop
 1. Multiple bindings in one statement will become nested loops
