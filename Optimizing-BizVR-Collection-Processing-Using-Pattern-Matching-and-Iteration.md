@@ -1,10 +1,16 @@
-Optimizing BizVR Collection Processing
+# Optimizing BizVR Collection Processing
+Iteration may be used when the actions of the rules do **none** of the following
+* modify a variable that is tested in the conditions
+* delete an item from collection currently being processed
+* add an item to the collection currently being processed
+
+Otherwise, pattern matching is probably necessary
 
 ## Single Collection
 ### In the rulesheet
 ```
 {x in COLLECTION}
-If x.age>18 then x.eligible=true
+if x.age>18 then x.eligible=true
 ```
 ### Implementated in Aion
 ```
@@ -13,7 +19,7 @@ for COLLECTION,x
 	if x.age>18 then x.eligible=true end
 end
 ```
-## Two Independent Collection
+## Two Independent Collections
 ### In the rulesheet
 ```
 {x in COLLECTION}
@@ -61,3 +67,5 @@ end
 1. Breakif stop condition needs to be added unless the user wants to process all bindings
 
 Something along these lines anyway.
+
+# Examples where pattern matching is necessary
