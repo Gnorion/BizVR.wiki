@@ -16,9 +16,9 @@ However it also includes combinations which are not possible e.g.
 
 ![image](https://github.com/user-attachments/assets/153fe76c-5846-49f3-a1fc-70534e27fcea)
 
-You cannot have conditions and actions without a rule for them to belong to.
+You cannot have conditions and actions without a rule for them to belong to (knowledge we have from outside the system)
 
-But of course there is no way for the test data generator to know that.(see note 1)
+But of course there is no way for the test data generator to know that._(see note 1)_
 
 Unless we provide a way (in a bizVR decision table) for the user to define how they would like the test data generated - that would be cool.
 
