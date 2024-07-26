@@ -21,7 +21,7 @@ C->E
 ![image](https://github.com/user-attachments/assets/f104619b-5421-4f5d-8903-0c4d4fb99e29)
 
 Not all of the attributes in the model are connected. There are 2 subgraphs.
-Subgraph 1
+### Subgraph 1
 I10->X10
 X10->X101
 I10->X10
@@ -118,7 +118,7 @@ X4->X5
 X5->X6
 X5->X6
 X6->XU
-Subgraph 2
+### Subgraph 2
 XT1->XT2
 XT2->XT3
 I999->XT1
