@@ -7,10 +7,10 @@ Visually you can see there are two unconnected parts to this diagram.
 Validator now has logic to detect this situation and report on it.
 
 Not all of the attributes in the model are connected. There are 2 subgraphs.
-Subgraph 1
+### Subgraph 1
 X->Y
 Y->Z
-Subgraph 2
+### Subgraph 2
 B->C
 C->D
 A->B
@@ -123,3 +123,37 @@ XT1->XT2
 XT2->XT3
 I999->XT1
 XT1->XT2
+
+
+## A Deceptive Example
+This example looks like everything is connected. But its not.
+You cannot tell from the diagram, but some of the rules don't actually test the variables list as inputs
+![image](https://github.com/user-attachments/assets/14921604-060b-49f1-8fc8-daff8a6e7c3f)
+
+Here it appears that the table DT4 is dependent on both C and W. 
+
+![image](https://github.com/user-attachments/assets/fba34e59-19a0-4a20-aaed-8e54fe52cb8c)
+But if you looks at table  DT4 you will see this:
+
+![image](https://github.com/user-attachments/assets/8b361c3d-d45d-4e3e-89f6-311a890ff1ec)
+
+The table does **refer** to both C and W but it does not actually **test** W and so the tables are not really connected.
+
+Validator will detect this situation:
+
+Not all of the attributes in the model are connected. There are still 3 subgraphs.
+### Subgraph 1
+A->B
+B->C1
+B->C
+C->E
+C->D1
+C->D
+### Subgraph 2
+Q->T
+T->W
+P->T
+R->T
+### Subgraph 3
+X->Y
+Y->Z
