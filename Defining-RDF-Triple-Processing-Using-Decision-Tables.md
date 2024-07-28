@@ -18,7 +18,7 @@ Which will deduce some new parent relationships (shown in red):
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/ddfa35cf-5971-4002-b041-7ab301684508)
 
 
-We could write a decision table like this:
+We could write a decision table like this (BizVR Examples\Ontologies)
 
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/2dc6689d-08d9-4d01-acce-8bf246e41688)
 
