@@ -16,11 +16,13 @@ Lets look at it in BVR (which can be done simply by importing the DMN model)
 
 ![image](https://github.com/user-attachments/assets/bf81dabd-16f4-46c7-9677-6429cc2254a7)
 
+* Immediately you can see some of the tables are not actually connected
 * The original DMN diagram showed the tables are related as DT2->DT1->DT3.
 * However the BVR diagram shows this is **not** the case.
-* The DMN diagram is completely wrong! 
+* The DMN diagram is completely wrong! (in every way - there is not one thing that is correct)
 * DT3 is not connected at all to the other tables.
 * DT2 depends on DT1 (and not the other way around as the DMN diagram shows)
+* Inputs A and B do not go into DT2; they go into DT1.
 
 But even that is not the whole story.
 
@@ -37,11 +39,13 @@ X->Z
 Y->Z 
 ```
 So although DT1 contains these two rules
-* DT1: R1: if A = 'x' then C is 'x'    
-* DT1: R2: if B = 'x' then D is 'x'  
+```
+DT1: R1: if A = 'x' then C is 'x'    
+DT1: R2: if B = 'x' then D is 'x'  
+```
 they are really not related and perhaps should be in different tables.
 
-This is because although there is a dependency between DT1 and DT2, it is only because of the attribute dependency B->D
+There is a dependency between DT1 and DT2, but it is only because of the attribute dependency B->D
 
 The dependency A->C plays no part in the DT1->DT2 dependency
 
