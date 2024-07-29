@@ -1,3 +1,7 @@
+EXTENDING THE MODEL WITH A PRD (Project Requirements Diagram)
+
+Both BVR and DMN support the notion of the DRD (a diagram that shows the dependencies between tables in a single decision
+
 Because everything in BVR is based on the input-process-output model we can draw the same kinds of dependency diagrams at any level.
 
 Currently we draw the diagram at the decision level showing the dependencies between the tables that comprise the decision.
