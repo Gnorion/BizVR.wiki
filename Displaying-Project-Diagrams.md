@@ -15,8 +15,8 @@ We can also use the same diagramming mechanism to show the composition of the en
 
 In this diagram we are showing the dependencies between the DECISIONS instead of the TABLES but the process is the same.
 
-In principle we could do the same thing by going down a level to the rules that make uop each table and show a diagram of the dependencies between the rules. Although with a lot of rules this might become rather large.
+In principle we could do the same thing by going down a level to the rules that make up each table and show a diagram of the dependencies between the attributes. Although with a lot of rules and attributes this might become rather large.
 
-Here's the detailed rule diagram for  Decision 1
+Here's the detailed attribute diagram for Decision 1
 
 ![image](https://github.com/user-attachments/assets/69355b77-e53a-4b67-a62c-2e0f006be3ef)
