@@ -33,7 +33,7 @@ In the single table (with unrelated rules) you will find there are 81 missing ru
 
 However in the separate tables there are only 30 missing rules
 
-## Gaps in Condition Values
+## Missing Condition Values
 ```
 "A: in (100..200), < 0, > 300",
 "B: <= 0",
