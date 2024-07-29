@@ -32,3 +32,12 @@ This means that the logic might be better represented as two separate tables lik
 In the single table (with unrelated rules) you will find there are 81 missing rules
 
 However in the separate tables there are only 30 missing rules
+
+## Gaps in Condition Values
+```
+"A: in (100..200), < 0, > 300",
+"B: <= 0",
+"D: = 500",
+"C: = other",
+"E: = F"
+```
