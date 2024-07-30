@@ -8,21 +8,8 @@ The list provides a comprehensive view of **BizVR** and related decision managem
 
 For those interested in **error handling and validation**, the list covers strategies for checking rule completeness, consistency, and quality. Lastly, **advanced topics** offer insights into more sophisticated concepts, such as semantic indexing and complex decision models. This structured overview is a valuable resource for anyone working with decision management, offering insights from foundational concepts to intricate implementation details.
 
-### 2.Categories and Key Pages
 
-[BizVR Summary and Categories](https://github.com/Gnorion/BizVR/wiki/BizVR-Summary-and-Categories)
-Overview of BizVR and its main categories.
-
-[Decision Model Structure](https://github.com/Gnorion/BizVR/wiki/Decision-Model-Structure)
-Details on the structure used for modeling decisions.
-
-[Methodology for Modeling Decisions](https://github.com/Gnorion/BizVR/wiki/Methodology-for-Modeling-Decisions)
-The methodology and approaches for creating decision models.
-
-[Decision Tables](https://github.com/Gnorion/BizVR/wiki/Decision-Tables)
-An explanation of decision tables, a crucial component in decision modeling.
-
-### 3. Grouping and Headings
+### 2. Grouping and Headings
 
 #### A. **Introduction and Overview**
 - Home
