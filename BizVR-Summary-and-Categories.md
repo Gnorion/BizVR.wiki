@@ -11,305 +11,322 @@ For those interested in **error handling and validation**, the list covers strat
 
 ### 2. Grouping and Headings
 
-#### A. **Introduction and Overview**
-- Home
-- What is BizVR
-- Why Is BizVR Different
-- Why You Should Use BizVR to Analyze DMN
-- All Pages
-- Full Index
-- INDEX
-- Index 2023 08 10
-- Index 2023 09 17
-- Index Of Functions
-- Index Summary
-- Useful References
-- Documents for Download
-- Miscellaneous Documents for Download
+## Introduction and Overview
 
-#### B. **BizVR Features and Functionalities**
-- BizVR Auto Fixit Button
-- BizVR Consulting
-- BizVR Discussion
-- BizVR Entity Relationship Diagram
-- BizVR Entity Relationship Diagram Extended for Expressions
-- BizVR Export File Example
-- BizVR JSON Export File Format
-- BizVR Project Diagram
-- BizVR to DMN Collection Mapping
-- BizVR to DMN Comparison Mapping
-- BizVR to DMN Data Type Mapping
-- BizVR to DMN Disjunction Mapping
-- BizVR to DMN FEEL Expression Mapping
-- BizVR to DMN Iteration Mapping
-- BizVR to DMN Negation Mapping
-- BizVR to DMN Numbers Mapping
-- BizVR to DMN Other Mapping
-- BizVR to DMN Predefined Values Mapping
-- BizVR to DMN Qualified Names Mapping
-- BizVR to DMN Ranges Mapping
-- BizVR to DMN Strings Mapping
-- BizVR to DMN Temporal Mapping
-- Importing Excel Spreadsheets into BizVR
-- Importing models from external sources
-- Extending BizVR To Handle Complex Expressions
-- Optimizing BizVR Collection Processing Using Pattern Matching and Iteration
+- [Home](https://github.com/Gnorion/BizVR/wiki)
+- [What is BizVR](https://github.com/Gnorion/BizVR/wiki/What-is-BizVR)
+- [Why Is BizVR Different](https://github.com/Gnorion/BizVR/wiki/Why-Is-BizVR-Different)
+- [Why You Should Use BizVR to Analyze DMN](https://github.com/Gnorion/BizVR/wiki/Why-You-Should-Use-BizVR-to-Analyze-DMN)
+- [All Pages](https://github.com/Gnorion/BizVR/wiki/All-Pages)
+- [Full Index](https://github.com/Gnorion/BizVR/wiki/Full-Index)
+- [INDEX](https://github.com/Gnorion/BizVR/wiki/INDEX)
+- [Index 2023 08 10](https://github.com/Gnorion/BizVR/wiki/Index-2023-08-10)
+- [Index 2023 09 17](https://github.com/Gnorion/BizVR/wiki/Index-2023-09-17)
+- [Index Of Functions](https://github.com/Gnorion/BizVR/wiki/Index-Of-Functions)
+- [Index Summary](https://github.com/Gnorion/BizVR/wiki/Index-Summary)
+- [Useful References](https://github.com/Gnorion/BizVR/wiki/Useful-References)
+- [Documents for Download](https://github.com/Gnorion/BizVR/wiki/Documents-for-Download)
+- [Miscellaneous Documents for Download](https://github.com/Gnorion/BizVR/wiki/Miscellaneous-Documents-for-Download)
 
-#### C. **Decision Tables and Rules**
-- A DMN BVR Validation Case Study
-- Abstract Decision Tables
-- ABSTRACTING TABLES TO COVER MUCH MORE THAN RULES
-- Access Control For Decision and Tables
-- Aggregating Dependencies across Decisions within a Project
-- Automated Test Data Generation
-- Automatic Creation of Client Interfaces
-- Automatic Generation of Test Cases in JSON Format Using Validator
-- Automatic Rule Discovery
-- Automatically Inferring The Data Model From The Rules
-- Automating the Generation Of Test Data
-- Decision Table Compression (Eliminate Redundancies)
-- Decision Table Dependency Rules
-- Decision Table DRD Views
-- Decision Table Factor Out Complex Expressions
-- Decision Table Keywords
-- Decision Table Merging
-- Decision Table Semantics
-- Decision Table Splitting
-- Decision Table Syntax and Semantics
-- Decision Table Views
-- Decision Tables and Collections
-- Decision Tables as Class Methods
-- Decision Tables as Composed Methods
-- Decision Tables as Functions
-- Decision Tables as Instance methods
-- Decision Tables as the Universal Modeling Paradigm
-- Decision Tables Rules about different Types (*)
-- Decision Testing Strategies
-- Decision Trees
-- Decision Variable Cross Reference Report
-- Decisions about Decisions (Reflective Decisions)
-- Decisions and Rules Involving Expressions
-- Decisions as Pure Functions (no side effects)
-- Decisions With Unconnected Tables
-- Defining Abstract Decision Tables
-- Defining Access Control Using Decision Tables
-- Defining API Calls Using Decision Tables
-- Defining Arbitrary Components as Decision Tables
-- Defining Business Logic Using Decision Tables
-- Defining Complex Data Using Decision Tables
-- Defining Constraints in Decision Tables
-- Defining Database Access Using Decision Tables
-- Defining Decision tables to Explain Predictive Models
-- Defining Decision Trees Using Decision Tables
-- Defining Declarative Logic Using Decision Tables
-- Defining Event Processing Using Decision Tables
-- Defining Frameworks Using Decision Tables
-- Defining Functions as Decision Tables
-- Defining Fuzzy Models Using Decision Tables
-- Defining Grammars Using Decision Tables
-- Defining Graphs and Graph Processing Logic Using Decision Tables
-- Defining Interactive Dialogs Using Decision Tables
-- Defining Introspective Decision Tables
-- Defining Logic Programming Using Decision Tables
-- Defining Lookup Tables as Decision Tables
-- Defining Map Reduce Using Decision Tables
-- Defining Monitoring Logic Using Decision Tables
-- Defining Multi Dimensional Spreadsheets as Decision Tables
-- Defining Ontologies Using Decision Tables
-- Defining Optimization Logic Using Decision Tables
-- Defining Parallel Execution Using Decision Tables
-- Defining Pattern Matching Logic as Decision Tables
-- Defining Performance Monitoring Logic Using Decision Tables
-- Defining Probabilistic Models Using Decision Tables
-- Defining Process Orchestrations Using Decision Tables
-- Defining Quality Rules as Decision Tables (Meta Rules)
-- Defining Quantum computations using decision tables
-- Defining RDF Triple Processing Using Decision Tables
-- Defining Test Data For The Transportation Scheduling Example
-- Defining Test Data Using Decision Tables
-- Defining Test Values as Decision Tables
-- Defining Validator Behavior Using Decision Tables
-- Defining Validator Settings as Decision Tables
-- Dependencies Between Multiple Decisions
-- Deployment of Decisions
-- Design Time Checking vs Execution Time Checking
-- Different Types of Decision Tables
-- DMN Complex Objects and Expressions to Process
-- DMN Projections
-- Dynamic Questionnaires in Decision Tables
-- Eliminating Redundant Rules
-- Example of a Decision Using Functions and Methods
-- Examples of Decisions
-- Executing BizVR Decision Models in Test Mode (RGB)
-- Expressions
-- FEEL Contexts
-- FEEL Functions
-- FEEL Lists
-- FEEL Numbers
-- FEEL Ranges
-- Functional Programming vs. Object oriented Programming
-- General Thoughts About Table Types
-- Handling NOT
-- Handling other
-- Handling Overlapping Ranges
-- How do I...
-- How Do you Invoke a Framework
-- How is a Framework Used?
-- How to Create a Complete List of all your Projects and Decisions
-- How to Create New Instances of a Class
-- How to edit inputs and outputs
-- Identifying Unconnected Subgraphs in Decision Models
-- Identifying Unconnected Subgraphs in Decision Models (single table with unrelated rules)
-- IMPLEMENTING Q&A ASSESSMENTS IN BIZVR
-- Inheritance and Secialization of Decision Tables
-- Inheritance and Specialization of Methods and Functions
-- Inferencing with Decision Tables
-- Methodology for Modeling Decisions
-- Methods
-- Modes of Execution
-- Negation in Rules
-- Object = function of object(s)
-- Object = function of values(s)
-- Open World vs Closed World for Completeness
-- Overlapping Ranges Test Cases
-- Passing Arguments to Methods and Functions
-- Permutations and Combinations
-- Process Orchestration
-- Processing Collections With Decision Tables
-- Recursive Decision Table Functions
-- Refactoring Decision Tables
-- Rule Ambiguity When Variables are Involved
-- Rule Development Methodology
-- Rule Validation
-- SELF ASSEMBLY OF COMPONENTS
-- Semantic Indexing of Documents
-- setting default price with exceptions covered by explicit rules
-- Simplification of Ranges
-- Some examples of complex expressions
-- Stateful and Stateless Models
-- Using OTHER in rules
-- Validation Error Codes
-- Validation Error Messages (new json Format)
-- Validation JSON file (current format)
-- Validation of Decisions Within A Project
-- Validation Statistics
-- Validation Summary
-- Validator Report Sections
-- Versioning and Effective Dating
-- Vertical vs Horizontal Decision Tables
-- Visualizing the Execution of Decision Models
-- What are Functions
-- What Does a Framework Look Like?
+## BizVR Features and Functionalities
 
-#### D. **Case Studies and Examples**
-- Case Study Transportation Scheduling
-- Case Study Transportation Scheduling Approach 1 Standard Decision Tables with Inferencing
-- Case Study Transportation Scheduling Approach 2 Functions
-- Case Study Transportation Scheduling Approach 3 Methods and Polymorphism
-- Case Study Transportation Scheduling Approach 4 Pure Functions
-- Mini Case Study
-- Resource Allocation Case Study
-- Resource Allocation Example Using BizVR Decision Tables
-- Resource Allocation Flat Data Model Standard Decision Tables
-- Resource Allocation Flat Data Model Using Functions and Methods
-- Resource Allocation Functional Model
-- Resource Allocation Inheritance and Polymorphism Model
-- RGB Case Study
-- Sep 2015 Collections of Cars
-- Temporary example
-- Testing Example
-- Toy Example
-- Transportation Scheduling Execution Example
-- TLP Insurance Case Studies
-- TLP Insurance Combined Decision and Ontology
-- TLP Insurance Credit Scoring Sub Decision
-- TLP Insurance Developed Using BizVR
-- TLP Insurance Inheritance
-- TLP Insurance Ontology Only
-- TLP Insurance Using Credit Scoring Sub Decision
-- TLP Insurance Using Functions Case Study
-- TLP Insurance Using Inferencing Case Study
+- [BizVR Auto Fixit Button](https://github.com/Gnorion/BizVR/wiki/BizVR-Auto-Fixit-Button)
+- [BizVR Consulting](https://github.com/Gnorion/BizVR/wiki/BizVR-Consulting)
+- [BizVR Discussion](https://github.com/Gnorion/BizVR/wiki/BizVR-Discussion)
+- [BizVR Entity Relationship Diagram](https://github.com/Gnorion/BizVR/wiki/BizVR-Entity-Relationship-Diagram)
+- [BizVR Entity Relationship Diagram Extended for Expressions](https://github.com/Gnorion/BizVR/wiki/BizVR-Entity-Relationship-Diagram-Extended-for-Expressions)
+- [BizVR Export File Example](https://github.com/Gnorion/BizVR/wiki/BizVR-Export-File-Example)
+- [BizVR JSON Export File Format](https://github.com/Gnorion/BizVR/wiki/BizVR-JSON-Export-File-Format)
+- [BizVR Project Diagram](https://github.com/Gnorion/BizVR/wiki/BizVR-Project-Diagram)
+- [BizVR to DMN Collection Mapping](https://github.com/Gnorion/BizVR/wiki/BizVR-to-DMN-Collection-Mapping)
+- [BizVR to DMN Comparison Mapping](https://github.com/Gnorion/BizVR/wiki/BizVR-to-DMN-Comparison-Mapping)
+- [BizVR to DMN Data Type Mapping](https://github.com/Gnorion/BizVR/wiki/BizVR-to-DMN-Data-Type-Mapping)
+- [BizVR to DMN Disjunction Mapping](https://github.com/Gnorion/BizVR/wiki/BizVR-to-DMN-Disjunction-Mapping)
+- [BizVR to DMN FEEL Expression Mapping](https://github.com/Gnorion/BizVR/wiki/BizVR-to-DMN-FEEL-Expression-Mapping)
+- [BizVR to DMN Iteration Mapping](https://github.com/Gnorion/BizVR/wiki/BizVR-to-DMN-Iteration-Mapping)
+- [BizVR to DMN Negation Mapping](https://github.com/Gnorion/BizVR/wiki/BizVR-to-DMN-Negation-Mapping)
+- [BizVR to DMN Numbers Mapping](https://github.com/Gnorion/BizVR/wiki/BizVR-to-DMN-Numbers-Mapping)
+- [BizVR to DMN Other Mapping](https://github.com/Gnorion/BizVR/wiki/BizVR-to-DMN-Other-Mapping)
+- [BizVR to DMN Predefined Values Mapping](https://github.com/Gnorion/BizVR/wiki/BizVR-to-DMN-Predefined-Values-Mapping)
+- [BizVR to DMN Qualified Names Mapping](https://github.com/Gnorion/BizVR/wiki/BizVR-to-DMN-Qualified-Names-Mapping)
+- [BizVR to DMN Ranges Mapping](https://github.com/Gnorion/BizVR/wiki/BizVR-to-DMN-Ranges-Mapping)
+- [BizVR to DMN Strings Mapping](https://github.com/Gnorion/BizVR/wiki/BizVR-to-DMN-Strings-Mapping)
+- [BizVR to DMN Temporal Mapping](https://github.com/Gnorion/BizVR/wiki/BizVR-to-DMN-Temporal-Mapping)
+- [Importing Excel Spreadsheets into BizVR](https://github.com/Gnorion/BizVR/wiki/Importing-Excel-Spreadsheets-into-BizVR)
+- [Importing models from external sources](https://github.com/Gnorion/BizVR/wiki/Importing-models-from-external-sources)
+- [Extending BizVR To Handle Complex Expressions](https://github.com/Gnorion/BizVR/wiki/Extending-BizVR-To-Handle-Complex-Expressions)
+- [Optimizing BizVR Collection Processing](https://github.com/Gnorion/BizVR/wiki/Optimizing-BizVR-Collection-Processing)
+- [Using Pattern Matching and Iteration](https://github.com/Gnorion/BizVR/wiki/Using-Pattern-Matching-and-Iteration)
 
-#### E. **Technical and Implementation Details**
-- Automatically Inferring The Data Model From The Rules
-- BizVR Training Classes
-- BizVR Tutorial
-- Checking the completeness of the rules
-- Checking the consistency of the rules
-- Checking the Quality of Business Rules
-- Checking the rules for constraint violations
-- Checking the rules for redundancies
-- Checking the rules for values set and tested
-- CIRCULAR REFERENCE WITHIN AND ACROSS RULESETS
-- Classes Of Decision
-- Collection = function of collection(s)
-- Collections Functions
-- Collections Methods
-- Comparing Decision Models
-- Complete Examples with Execution
-- Complex Decision Example
-- Composition of Methods
-- Constraints on Values Sets for an Attribute
-- Context Bindings
-- Creating Named and Dynamic Collections
-- Date Functions
-- Date Methods
-- Decimal Functions
-- Decimal Methods
-- Decision Data Structural Levels (RGB)
-- Decision Data Structural Levels (TLP)
-- Decision Management Community Rule Modeling Challenge Problems
-- Decision Model Structure
-- Decision Ontology
-- Generating an Aion app from the Model
-- Generating Test Cases
-- Including externally defined function libraries
-- Integer Functions
-- Integer Methods
-- J11 Project Dependency Diagram
-- J16 Rules As Text
-- Jan 2018 Order Promotions
-- Methods
-- Prolog Examples
-- RDF
-- RDF and Dependency Graphs
-- Recursive Decision Table Functions
-- Refactoring Decision Tables
--
+## Decision Tables and Rules
 
- TECHNICAL ‐ How are Test Cases Generated Automatically
-- Thoughts on DMN Expressions
-- Thoughts on extracting the variable names and types from conditions and actions
-- TRV10 Dependency Audit Report
-- TRV10 Dependency Example Decision Tables
-- Tutorial Creating Decision Table Functions
-- Tutorial Using The Validation Tool
-- Tutorial Automating test data generation
-- Tutorial Automating the checking of results
-- Tutorial Defining The Decision Properties
-- Tutorial How to test a decision model
-- Tutorial Reference Example
-- Tutorial Some Examples of JSON
-- Tutorial Testing with a collection of inputs
-- Tutorial Topics Summary
-- Unification (i.e. Prolog)
-- UTUBE Demo Script
+- [A DMN BVR Validation Case Study](https://github.com/Gnorion/BizVR/wiki/A-DMN-BVR-Validation-Case-Study)
+- [Abstract Decision Tables](https://github.com/Gnorion/BizVR/wiki/Abstract-Decision-Tables)
+- [ABSTRACTING TABLES TO COVER MUCH MORE THAN RULES](https://github.com/Gnorion/BizVR/wiki/ABSTRACTING-TABLES-TO-COVER-MUCH-MORE-THAN-RULES)
+- [Access Control For Decision and Tables](https://github.com/Gnorion/BizVR/wiki/Access-Control-For-Decision-and-Tables)
+- [Aggregating Dependencies across Decisions within a Project](https://github.com/Gnorion/BizVR/wiki/Aggregating-Dependencies-across-Decisions-within-a-Project)
+- [Automated Test Data Generation](https://github.com/Gnorion/BizVR/wiki/Automated-Test-Data-Generation)
+- [Automatic Creation of Client Interfaces](https://github.com/Gnorion/BizVR/wiki/Automatic-Creation-of-Client-Interfaces)
+- [Automatic Generation of Test Cases in JSON Format Using Validator](https://github.com/Gnorion/BizVR/wiki/Automatic-Generation-of-Test-Cases-in-JSON-Format-Using-Validator)
+- [Automatic Rule Discovery](https://github.com/Gnorion/BizVR/wiki/Automatic-Rule-Discovery)
+- [Automatically Inferring The Data Model From The Rules](https://github.com/Gnorion/BizVR/wiki/Automatically-Inferring-The-Data-Model-From-The-Rules)
+- [Automating the Generation Of Test Data](https://github.com/Gnorion/BizVR/wiki/Automating-the-Generation-Of-Test-Data)
+- [Decision Table Compression (Eliminate Redundancies)](https://github.com/Gnorion/BizVR/wiki/Decision-Table-Compression-Eliminate-Redundancies)
+- [Decision Table Dependency Rules](https://github.com/Gnorion/BizVR/wiki/Decision-Table-Dependency-Rules)
+- [Decision Table DRD Views](https://github.com/Gnorion/BizVR/wiki/Decision-Table-DRD-Views)
+- [Decision Table Factor Out Complex Expressions](https://github.com/Gnorion/BizVR/wiki/Decision-Table-Factor-Out-Complex-Expressions)
+- [Decision Table Keywords](https://github.com/Gnorion/BizVR/wiki/Decision-Table-Keywords)
+- [Decision Table Merging](https://github.com/Gnorion/BizVR/wiki/Decision-Table-Merging)
+- [Decision Table Semantics](https://github.com/Gnorion/BizVR/wiki/Decision-Table-Semantics)
+- [Decision Table Splitting](https://github.com/Gnorion/BizVR/wiki/Decision-Table-Splitting)
+- [Decision Table Syntax and Semantics](https://github.com/Gnorion/BizVR/wiki/Decision-Table-Syntax-and-Semantics)
+- [Decision Table Views](https://github.com/Gnorion/BizVR/wiki/Decision-Table-Views)
+- [Decision Tables and Collections](https://github.com/Gnorion/BizVR/wiki/Decision-Tables-and-Collections)
+- [Decision Tables as Class Methods](https://github.com/Gnorion/BizVR/wiki/Decision-Tables-as-Class-Methods)
+- [Decision Tables as Composed Methods](https://github.com/Gnorion/BizVR/wiki/Decision-Tables-as-Composed-Methods)
+- [Decision Tables as Functions](https://github.com/Gnorion/BizVR/wiki/Decision-Tables-as-Functions)
+- [Decision Tables as Instance methods](https://github.com/Gnorion/BizVR/wiki/Decision-Tables-as-Instance-methods)
+- [Decision Tables as the Universal Modeling Paradigm](https://github.com/Gnorion/BizVR/wiki/Decision-Tables-as-the-Universal-Modeling-Paradigm)
+- [Decision Tables Rules about different Types](https://github.com/Gnorion/BizVR/wiki/Decision-Tables-Rules-about-different-Types)
+- [Decision Testing Strategies](https://github.com/Gnorion/BizVR/wiki/Decision-Testing-Strategies)
+- [Decision Trees](https://github.com/Gnorion/BizVR/wiki/Decision-Trees)
+- [Decision Variable Cross Reference Report](https://github.com/Gnorion/BizVR/wiki/Decision-Variable-Cross-Reference-Report)
+- [Decisions about Decisions (Reflective Decisions)](https://github.com/Gnorion/BizVR/wiki/Decisions-about-Decisions-Reflective-Decisions)
+- [Decisions and Rules Involving Expressions](https://github.com/Gnorion/BizVR/wiki/Decisions-and-Rules-Involving-Expressions)
+- [Decisions as Pure Functions (no side effects)](https://github.com/Gnorion/BizVR/wiki/Decisions-as-Pure-Functions-no-side-effects)
+- [Decisions With Unconnected Tables](https://github.com/Gnorion/BizVR/wiki/Decisions-With-Unconnected-Tables)
 
-#### F. **Error Handling and Validation**
-- Validation Error Codes
-- Validation Error Messages (new json Format)
-- Validation JSON file (current format)
-- Validation of Decisions Within A Project
-- Validation Statistics
-- Validation Summary
-- Validator Report Sections
+## Decision Tables and Rules (continued)
 
-#### G. **Advanced Topics and Miscellaneous**
-- Advanced Topics
-- Advanced Decision Management Concepts
-- Rule Development Methodology
-- SELF ASSEMBLY OF COMPONENTS
-- Semantic Indexing of Documents
-- Using OTHER in rules
-- Weather Rules
+- [Defining Abstract Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Abstract-Decision-Tables)
+- [Defining Access Control Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Access-Control-Using-Decision-Tables)
+- [Defining API Calls Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-API-Calls-Using-Decision-Tables)
+- [Defining Arbitrary Components as Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Arbitrary-Components-as-Decision-Tables)
+- [Defining Business Logic Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Business-Logic-Using-Decision-Tables)
+- [Defining Complex Data Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Complex-Data-Using-Decision-Tables)
+- [Defining Constraints in Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Constraints-in-Decision-Tables)
+- [Defining Database Access Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Database-Access-Using-Decision-Tables)
+- [Defining Decision tables to Explain Predictive Models](https://github.com/Gnorion/BizVR/wiki/Defining-Decision-tables-to-Explain-Predictive-Models)
+- [Defining Decision Trees Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Decision-Trees-Using-Decision-Tables)
+- [Defining Declarative Logic Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Declarative-Logic-Using-Decision-Tables)
+- [Defining Event Processing Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Event-Processing-Using-Decision-Tables)
+- [Defining Frameworks Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Frameworks-Using-Decision-Tables)
+- [Defining Functions as Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Functions-as-Decision-Tables)
+- [Defining Fuzzy Models Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Fuzzy-Models-Using-Decision-Tables)
+- [Defining Grammars Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Grammars-Using-Decision-Tables)
+- [Defining Graphs and Graph Processing Logic Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Graphs-and-Graph-Processing-Logic-Using-Decision-Tables)
+- [Defining Interactive Dialogs Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Interactive-Dialogs-Using-Decision-Tables)
+- [Defining Introspective Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Introspective-Decision-Tables)
+- [Defining Logic Programming Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Logic-Programming-Using-Decision-Tables)
+- [Defining Lookup Tables as Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Lookup-Tables-as-Decision-Tables)
+- [Defining Map Reduce Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Map-Reduce-Using-Decision-Tables)
+- [Defining Monitoring Logic Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Monitoring-Logic-Using-Decision-Tables)
+- [Defining Multi Dimensional Spreadsheets as Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Multi-Dimensional-Spreadsheets-as-Decision-Tables)
+- [Defining Ontologies Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Ontologies-Using-Decision-Tables)
+- [Defining Optimization Logic Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Optimization-Logic-Using-Decision-Tables)
+- [Defining Parallel Execution Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Parallel-Execution-Using-Decision-Tables)
+- [Defining Pattern Matching Logic as Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Pattern-Matching-Logic-as-Decision-Tables)
+- [Defining Performance Monitoring Logic Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Performance-Monitoring-Logic-Using-Decision-Tables)
+- [Defining Probabilistic Models Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Probabilistic-Models-Using-Decision-Tables)
+- [Defining Process Orchestrations Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Process-Orchestrations-Using-Decision-Tables)
+- [Defining Quality Rules as Decision Tables (Meta Rules)](https://github.com/Gnorion/BizVR/wiki/Defining-Quality-Rules-as-Decision-Tables-Meta-Rules)
+- [Defining Quantum computations using decision tables](https://github.com/Gnorion/BizVR/wiki/Defining-Quantum-computations-using-decision-tables)
+- [Defining RDF Triple Processing Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-RDF-Triple-Processing-Using-Decision-Tables)
+- [Defining Test Data For The Transportation Scheduling Example](https://github.com/Gnorion/BizVR/wiki/Defining-Test-Data-For-The-Transportation-Scheduling-Example)
+- [Defining Test Data Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Test-Data-Using-Decision-Tables)
+- [Defining Test Values as Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Test-Values-as-Decision-Tables)
+- [Defining Validator Behavior Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Validator-Behavior-Using-Decision-Tables)
+- [Defining Validator Settings as Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Validator-Settings-as-Decision-Tables)
+- [Dependencies Between Multiple Decisions](https://github.com/Gnorion/BizVR/wiki/Dependencies-Between-Multiple-Decisions)
+- [Deployment of Decisions](https://github.com/Gnorion/BizVR/wiki/Deployment-of-Decisions)
+- [Design Time Checking vs Execution Time Checking](https://github.com/Gnorion/BizVR/wiki/Design-Time-Checking-vs-Execution-Time-Checking)
+- [Different Types of Decision Tables](https://github.com/Gnorion/BizVR/wiki/Different-Types-of-Decision-Tables)
+- [DMN Complex Objects and Expressions to Process](https://github.com/Gnorion/BizVR/wiki/DMN-Complex-Objects-and-Expressions-to-Process)
+- [DMN Projections](https://github.com/Gnorion/BizVR/wiki/DMN-Projections)
+- [Dynamic Questionnaires in Decision Tables](https://github.com/Gnorion/BizVR/wiki/Dynamic-Questionnaires-in-Decision-Tables)
+- [Eliminating Redundant Rules](https://github.com/Gnorion/BizVR/wiki/Eliminating-Redundant-Rules)
+- [Example of a Decision Using Functions and Methods](https://github.com/Gnorion/BizVR/wiki/Example-of-a-Decision-Using-Functions-and-Methods)
+- [Examples of Decisions](https://github.com/Gnorion/BizVR/wiki/Examples-of-Decisions)
+- [Executing BizVR Decision Models in Test Mode (RGB)](https://github.com/Gnorion/BizVR/wiki/Executing-BizVR-Decision-Models-in-Test-Mode-RGB)
+- [Expressions](https://github.com/Gnorion/BizVR/wiki/Expressions)
+- [FEEL Contexts](https://github.com/Gnorion/BizVR/wiki/FEEL-Contexts)
+- [FEEL Functions](https://github.com/Gnorion/BizVR/wiki/FEEL-Functions)
+- [FEEL Lists](https://github.com/Gnorion/BizVR/wiki/FEEL-Lists)
+- [FEEL Numbers](https://github.com/Gnorion/BizVR/wiki/FEEL-Numbers)
+- [FEEL Ranges](https://github.com/Gnorion/BizVR/wiki/FEEL-Ranges)
+- [Functional Programming vs. Object Oriented Programming](https://github.com/Gnorion/BizVR/wiki/Functional-Programming-vs-Object-oriented-Programming)
+- [General Thoughts About Table Types](https://github.com/Gnorion/BizVR/wiki/General-Thoughts-About-Table-Types)
+- [Handling NOT](https://github.com/Gnorion/BizVR/wiki/Handling-NOT)
+- [Handling other](https://github.com/Gnorion/BizVR/wiki/Handling-other)
+- [Handling Overlapping Ranges](https://github.com/Gnorion/BizVR/wiki/Handling-Overlapping-Ranges)
+- [How do I...](https://github.com/Gnorion/BizVR/wiki/How-do-I...)
+- [How Do you Invoke a Framework](https://github.com/Gnorion/BizVR/wiki/How-Do-you-Invoke-a-Framework)
+- [How is a Framework Used?](https://github.com/Gnorion/BizVR/wiki/How-is-a-Framework-Used)
+- [How to Create a Complete List of all your Projects and Decisions](https://github.com/Gnorion/BizVR/wiki/How-to-Create-a-Complete-List-of-all-your-Projects-and-Decisions)
+- [How to Create New Instances of a Class](https://github.com/Gnorion/BizVR/wiki/How-to-Create-New-Instances-of-a-Class)
+- [How to edit inputs and outputs](https://github.com/Gnorion/BizVR/wiki/How-to-edit-inputs-and-outputs)
+- [Identifying Unconnected Subgraphs in Decision Models](https://github.com/Gnorion/BizVR/wiki/Identifying-Unconnected-Subgraphs-in-Decision-Models)
+- [Identifying Unconnected Subgraphs in Decision Models (single table with unrelated rules)](https://github.com/Gnorion/BizVR/wiki/Identifying-Unconnected-Subgraphs-in-Decision-Models-single-table-with-unrelated-rules)
+- [IMPLEMENTING Q&A ASSESSMENTS IN BIZVR](https://github.com/Gnorion/BizVR/wiki/IMPLEMENTING-Q&A-ASSESSMENTS-IN-BIZVR)
+- [Inheritance and Specialization of Decision Tables](https://github.com/Gnorion/BizVR/wiki/Inheritance-and-Specialization-of-Decision-Tables)
+- [Inheritance and Specialization of Methods and Functions](https://github.com/Gnorion/BizVR/wiki/Inheritance-and-Specialization-of-Methods-and-Functions)
+- [Inferencing with Decision Tables](https://github.com/Gnorion/BizVR/wiki/Inferencing-with-Decision-Tables)
+- [Methodology for Modeling Decisions](https://github.com/Gnorion/BizVR/wiki/Methodology-for-Modeling-Decisions)
+- [Methods](https://github.com/Gnorion/BizVR/wiki/Methods)
+- [Modes of Execution](https://github.com/Gnorion/BizVR/wiki/Modes-of-Execution)
+- [Negation in Rules](https://github.com/Gnorion/BizVR/wiki/Negation-in-Rules)
+- [Object = function of object(s)](https://github.com/Gnorion/BizVR/wiki/Object-function-of-object(s))
+- [Object = function of values(s)](https://github.com/Gnorion/BizVR/wiki/Object-function-of-values(s))
+- [Open World vs Closed World for Completeness](https://github.com/Gnorion/BizVR/wiki/Open-World-vs-Closed-World-for-Completeness)
+- [Overlapping Ranges](https://github.com/Gnorion/BizVR/wiki/Overlapping-Ranges)
+- [Test Cases](https://github.com/Gnorion/BizVR/wiki/Test-Cases)
+- [Passing Arguments to Methods and Functions](https://github.com/Gnorion/BizVR/wiki/Passing-Arguments-to-Methods-and-Functions)
+- [Permutations and Combinations](https://github.com/Gnorion/BizVR/wiki/Permutations-and-Combinations)
+- [Process Orchestration](https://github.com/Gnorion/BizVR/wiki/Process-Orchestration)
+- [Processing Collections With Decision Tables](https://github.com/Gnorion/BizVR/wiki/Processing-Collections-With-Decision-Tables)
+- [Recursive Decision Table Functions](https://github.com/Gnorion/BizVR/wiki/Recursive-Decision-Table-Functions)
+- [Refactoring Decision Tables](https://github.com/Gnorion/BizVR/wiki/Refactoring-Decision-Tables)
+- [Rule Ambiguity When Variables are Involved](https://github.com/Gnorion/BizVR/wiki/Rule-Ambiguity-When-Variables-are-Involved)
+- [Rule Development Methodology](https://github.com/Gnorion/BizVR/wiki/Rule-Development-Methodology)
+- [Rule Validation](https://github.com/Gnorion/BizVR/wiki/Rule-Validation)
+- [SELF ASSEMBLY OF COMPONENTS](https://github.com/Gnorion/BizVR/wiki/SELF-ASSEMBLY-OF-COMPONENTS)
+- [Semantic Indexing of Documents](https://github.com/Gnorion/BizVR/wiki/Semantic-Indexing-of-Documents)
+- [Setting default price with exceptions covered by explicit rules](https://github.com/Gnorion/BizVR/wiki/Setting-default-price-with-exceptions-covered-by-explicit-rules)
+- [Simplification of Ranges](https://github.com/Gnorion/BizVR/wiki/Simplification-of-Ranges)
+- [Some examples of complex expressions](https://github.com/Gnorion/BizVR/wiki/Some-examples-of-complex-expressions)
+- [Stateful and Stateless Models](https://github.com/Gnorion/BizVR/wiki/Stateful-and-Stateless-Models)
+- [Using OTHER in rules](https://github.com/Gnorion/BizVR/wiki/Using-OTHER-in-rules)
+- [Validation Error Codes](https://github.com/Gnorion/BizVR/wiki/Validation-Error-Codes)
+- [Validation Error Messages (new json Format)](https://github.com/Gnorion/BizVR/wiki/Validation-Error-Messages-new-json-Format)
+- [Validation JSON file (current format)](https://github.com/Gnorion/BizVR/wiki/Validation-JSON-file-current-format)
+- [Validation of Decisions Within A Project](https://github.com/Gnorion/BizVR/wiki/Validation-of-Decisions-Within-A-Project)
+- [Validation Statistics](https://github.com/Gnorion/BizVR/wiki/Validation-Statistics)
+- [Validation Summary](https://github.com/Gnorion/BizVR/wiki/Validation-Summary)
+- [Validator Report Sections](https://github.com/Gnorion/BizVR/wiki/Validator-Report-Sections)
+- [Versioning and Effective Dating](https://github.com/Gnorion/BizVR/wiki/Versioning-and-Effective-Dating)
+- [Vertical vs Horizontal Decision Tables](https://github.com/Gnorion/BizVR/wiki/Vertical-vs-Horizontal-Decision-Tables)
+- [Visualizing the Execution of Decision Models](https://github.com/Gnorion/BizVR/wiki/Visualizing-the-Execution-of-Decision-Models)
+- [What are Functions](https://github.com/Gnorion/BizVR/wiki/What-are-Functions)
+- [What Does a Framework Look Like?](https://github.com/Gnorion/BizVR/wiki/What-Does-a-Framework-Look-Like)
+
+## Case Studies and Examples
+
+- [Case Study Transportation Scheduling](https://github.com/Gnorion/BizVR/wiki/Case-Study-Transportation-Scheduling)
+- [Case Study Transportation Scheduling Approach 1 Standard Decision Tables with Inferencing](https://github.com/Gnorion/BizVR/wiki/Case-Study-Transportation-Scheduling-Approach-1-Standard-Decision-Tables-with-Inferencing)
+- [Case Study Transportation Scheduling Approach 2 Functions](https://github.com/Gnorion/BizVR/wiki/Case-Study-Transportation-Scheduling-Approach-2-Functions)
+- [Case Study Transportation Scheduling Approach 3 Methods and Polymorphism](https://github.com/Gnorion/BizVR/wiki/Case-Study-Transportation-Scheduling-Approach-3-Methods-and-Polymorphism)
+- [Case Study Transportation Scheduling Approach 4 Pure Functions](https://github.com/Gnorion/BizVR/wiki/Case-Study-Transportation-Scheduling-Approach-4-Pure-Functions)
+- [Mini Case Study Resource Allocation](https://github.com/Gnorion/BizVR/wiki/Mini-Case-Study-Resource-Allocation)
+- [Case Study Resource Allocation Example Using BizVR Decision Tables](https://github.com/Gnorion/BizVR/wiki/Case-Study-Resource-Allocation-Example-Using-BizVR-Decision-Tables)
+- [Resource Allocation Flat Data Model Standard Decision Tables](https://github.com/Gnorion/BizVR/wiki/Resource-Allocation-Flat-Data-Model-Standard-Decision-Tables)
+- [Resource Allocation Flat Data Model Using Functions and Methods](https://github.com/Gnorion/BizVR/wiki/Resource-Allocation-Flat-Data-Model-Using-Functions-and-Methods)
+- [Resource Allocation Functional Model](https://github.com/Gnorion/BizVR/wiki/Resource-Allocation-Functional-Model)
+- [Resource Allocation Inheritance and Polymorphism Model](https://github.com/Gnorion/BizVR/wiki/Resource-Allocation-Inheritance-and-Polymorphism-Model)
+- [RGB Case Study Sep 2015](https://github.com/Gnorion/BizVR/wiki/RGB-Case-Study-Sep-2015)
+- [Collections of Cars](https://github.com/Gnorion/BizVR/wiki/Collections-of-Cars)
+- [Temporary example](https://github.com/Gnorion/BizVR/wiki/Temporary-example)
+- [Testing Example](https://github.com/Gnorion/BizVR/wiki/Testing-Example)
+- [Toy Example](https://github.com/Gnorion/BizVR/wiki/Toy-
+
+## Case Studies and Examples (continued)
+
+- [Transportation Scheduling Execution Example](https://github.com/Gnorion/BizVR/wiki/Transportation-Scheduling-Execution-Example)
+- [TLP Insurance Case Studies](https://github.com/Gnorion/BizVR/wiki/TLP-Insurance-Case-Studies)
+- [TLP Insurance Combined Decision and Ontology](https://github.com/Gnorion/BizVR/wiki/TLP-Insurance-Combined-Decision-and-Ontology)
+- [TLP Insurance Credit Scoring Sub Decision](https://github.com/Gnorion/BizVR/wiki/TLP-Insurance-Credit-Scoring-Sub-Decision)
+- [TLP Insurance Developed Using BizVR](https://github.com/Gnorion/BizVR/wiki/TLP-Insurance-Developed-Using-BizVR)
+- [TLP Insurance Inheritance](https://github.com/Gnorion/BizVR/wiki/TLP-Insurance-Inheritance)
+- [TLP Insurance Ontology Only](https://github.com/Gnorion/BizVR/wiki/TLP-Insurance-Ontology-Only)
+- [TLP Insurance Using Credit Scoring Sub Decision](https://github.com/Gnorion/BizVR/wiki/TLP-Insurance-Using-Credit-Scoring-Sub-Decision)
+- [TLP Insurance Using Functions](https://github.com/Gnorion/BizVR/wiki/TLP-Insurance-Using-Functions)
+- [Case Study TLP Insurance Using Inferencing](https://github.com/Gnorion/BizVR/wiki/Case-Study-TLP-Insurance-Using-Inferencing)
+
+## Technical and Implementation Details
+
+- [Automatically Inferring The Data Model From The Rules](https://github.com/Gnorion/BizVR/wiki/Automatically-Inferring-The-Data-Model-From-The-Rules)
+- [BizVR Training Classes](https://github.com/Gnorion/BizVR/wiki/BizVR-Training-Classes)
+- [BizVR Tutorial](https://github.com/Gnorion/BizVR/wiki/BizVR-Tutorial)
+- [Checking the completeness of the rules](https://github.com/Gnorion/BizVR/wiki/Checking-the-completeness-of-the-rules)
+- [Checking the consistency of the rules](https://github.com/Gnorion/BizVR/wiki/Checking-the-consistency-of-the-rules)
+- [Checking the Quality of Business Rules](https://github.com/Gnorion/BizVR/wiki/Checking-the-Quality-of-Business-Rules)
+- [Checking the rules for constraint violations](https://github.com/Gnorion/BizVR/wiki/Checking-the-rules-for-constraint-violations)
+- [Checking the rules for redundancies](https://github.com/Gnorion/BizVR/wiki/Checking-the-rules-for-redundancies)
+- [Checking the rules for values set and tested](https://github.com/Gnorion/BizVR/wiki/Checking-the-rules-for-values-set-and-tested)
+- [CIRCULAR REFERENCE WITHIN AND ACROSS RULESETS](https://github.com/Gnorion/BizVR/wiki/CIRCULAR-REFERENCE-WITHIN-AND-ACROSS-RULESETS)
+- [Classes Of Decision](https://github.com/Gnorion/BizVR/wiki/Classes-Of-Decision)
+- [Collection = function of collection(s)](https://github.com/Gnorion/BizVR/wiki/Collection-function-of-collection(s))
+- [Collections Functions](https://github.com/Gnorion/BizVR/wiki/Collections-Functions)
+- [Collections Methods](https://github.com/Gnorion/BizVR/wiki/Collections-Methods)
+- [Comparing Decision Models](https://github.com/Gnorion/BizVR/wiki/Comparing-Decision-Models)
+- [Complete Examples with Execution](https://github.com/Gnorion/BizVR/wiki/Complete-Examples-with-Execution)
+- [Complex Decision Example](https://github.com/Gnorion/BizVR/wiki/Complex-Decision-Example)
+- [Composition of Methods](https://github.com/Gnorion/BizVR/wiki/Composition-of-Methods)
+- [Constraints on Values Sets for an Attribute](https://github.com/Gnorion/BizVR/wiki/Constraints-on-Values-Sets-for-an-Attribute)
+- [Context Bindings](https://github.com/Gnorion/BizVR/wiki/Context-Bindings)
+- [Creating Named and Dynamic Collections](https://github.com/Gnorion/BizVR/wiki/Creating-Named-and-Dynamic-Collections)
+- [Date Functions](https://github.com/Gnorion/BizVR/wiki/Date-Functions)
+- [Date Methods](https://github.com/Gnorion/BizVR/wiki/Date-Methods)
+- [Decimal Functions](https://github.com/Gnorion/BizVR/wiki/Decimal-Functions)
+- [Decimal Methods](https://github.com/Gnorion/BizVR/wiki/Decimal-Methods)
+- [Decision Data Structural Levels (RGB)](https://github.com/Gnorion/BizVR/wiki/Decision-Data-Structural-Levels-RGB)
+- [Decision Data Structural Levels (TLP)](https://github.com/Gnorion/BizVR/wiki/Decision-Data-Structural-Levels-TLP)
+- [Decision Management Community Rule Modeling Challenge Problems](https://github.com/Gnorion/BizVR/wiki/Decision-Management-Community-Rule-Modeling-Challenge-Problems)
+- [Decision Model Structure](https://github.com/Gnorion/BizVR/wiki/Decision-Model-Structure)
+- [Decision Ontology](https://github.com/Gnorion/BizVR/wiki/Decision-Ontology)
+- [Generating an Aion app from the Model](https://github.com/Gnorion/BizVR/wiki/Generating-an-Aion-app-from-the-Model)
+- [Generating Test Cases Including externally defined function libraries](https://github.com/Gnorion/BizVR/wiki/Generating-Test-Cases-Including-externally-defined-function-libraries)
+- [Integer Functions](https://github.com/Gnorion/BizVR/wiki/Integer-Functions)
+- [Integer Methods](https://github.com/Gnorion/BizVR/wiki/Integer-Methods)
+- [J11 Project Dependency Diagram](https://github.com/Gnorion/BizVR/wiki/J11-Project-Dependency-Diagram)
+- [J16 Rules As Text](https://github.com/Gnorion/BizVR/wiki/J16-Rules-As-Text)
+- [Jan 2018 Order Promotions Methods](https://github.com/Gnorion/BizVR/wiki/Jan-2018-Order-Promotions-Methods)
+- [Prolog Examples](https://github.com/Gnorion/BizVR/wiki/Prolog-Examples)
+- [RDF](https://github.com/Gnorion/BizVR/wiki/RDF)
+- [RDF and Dependency Graphs](https://github.com/Gnorion/BizVR/wiki/RDF-and-Dependency-Graphs)
+- [Recursive Decision Table Functions](https://github.com/Gnorion/BizVR/wiki/Recursive-Decision-Table-Functions)
+- [Refactoring Decision Tables](https://github.com/Gnorion/BizVR/wiki/Refactoring-Decision-Tables)
+- [TECHNICAL - How are Test Cases Generated Automatically](https://github.com/Gnorion/BizVR/wiki/TECHNICAL-How-are-Test-Cases-Generated-Automatically)
+- [Thoughts on DMN Expressions](https://github.com/Gnorion/BizVR/wiki/Thoughts-on-DMN-Expressions)
+- [Thoughts on extracting the variable names and types from conditions and actions](https://github.com/Gnorion/BizVR/wiki/Thoughts-on-extracting-the-variable-names-and-types-from-conditions-and-actions)
+- [TRV10 Dependency Audit Report](https://github.com/Gnorion/BizVR/wiki/TRV10-Dependency-Audit-Report)
+- [TRV10 Dependency Example](https://github.com/Gnorion/BizVR/wiki/TRV10-Dependency-Example)
+- [Decision Tables Tutorial](https://github.com/Gnorion/BizVR/wiki/Decision-Tables-Tutorial)
+- [Creating Decision Table Functions](https://github.com/Gnorion/BizVR/wiki/Creating-Decision-Table-Functions)
+- [Tutorial Using The Validation Tool](https://github.com/Gnorion/BizVR/wiki/Tutorial-Using-The-Validation-Tool)
+- [Tutorial Automating test data generation](https://github.com/Gnorion/BizVR/wiki/Tutorial-Automating-test-data-generation)
+- [Tutorial Automating the checking of results](https://github.com/Gnorion/BizVR/wiki/Tutorial-Automating-the-checking-of-results)
+- [Tutorial Defining The Decision Properties](https://github.com/Gnorion/BizVR/wiki/Tutorial-Defining-The-Decision-Properties)
+- [Tutorial How to test a decision model](https://github.com/Gnorion/BizVR/wiki/Tutorial-How-to-test-a-decision-model)
+- [Tutorial Reference Example](https://github.com/Gnorion/BizVR/wiki/Tutorial-Reference-Example)
+- [Tutorial Some Examples of JSON](https://github.com/Gnorion/BizVR/wiki/Tutorial-Some-Examples-of-JSON)
+- [Tutorial Testing with a collection of inputs](https://github.com/Gnorion/BizVR/wiki/Tutorial-Testing-with-a-collection-of-inputs)
+- [Tutorial Topics Summary](https://github.com/Gnorion/BizVR/wiki/Tutorial-Topics-Summary)
+- [Unification (i.e. Prolog)](https://github.com/Gnorion/BizVR/wiki/Unification-i.e.-Prolog)
+- [UTUBE Demo Script](https://github.com/Gnorion/BizVR/wiki/UTUBE-Demo-Script)
+
+## Error Handling and Validation
+
+- [Validation Error Codes](https://github.com/Gnorion/BizVR/wiki/Validation-Error-Codes)
+- [Validation Error Messages (new json Format)](https://github.com/Gnorion/BizVR/wiki/Validation-Error-Messages-new-json-Format)
+- [Validation JSON file (current format)](https://github.com/Gnorion/BizVR/wiki/Validation-JSON-file-current-format)
+- [Validation of Decisions Within A Project](https://github.com/Gnorion/BizVR/wiki/Validation-of-Decisions-Within-A-Project)
+- [Validation Statistics](https://github.com/Gnorion/BizVR/wiki/Validation-Statistics)
+- [Validation Summary](https://github.com/Gnorion/BizVR/wiki/Validation-Summary)
+- [Validator Report Sections](https://github.com/Gnorion/BizVR/wiki/Validator-Report-Sections)
+
+## Advanced Topics and Miscellaneous
+
+- [Advanced Topics](https://github.com/Gnorion/BizVR/wiki/Advanced-Topics)
+- [Advanced Decision Management Concepts](https://github.com/Gnorion/BizVR/wiki/Advanced-Decision-Management-Concepts)
+- [Rule Development Methodology](https://github.com/Gnorion/BizVR/wiki/Rule-Development-Methodology)
+- [SELF ASSEMBLY OF COMPONENTS](https://github.com/Gnorion/BizVR/wiki/SELF-ASSEMBLY-OF-COMPONENTS)
+- [Semantic Indexing of Documents](https://github.com/Gnorion/BizVR/wiki/Semantic-Indexing-of-Documents)
+- [Using OTHER in rules](https://github.com/Gnorion/BizVR/wiki/Using-OTHER-in-rules)
+- [Weather Rules 2023](https://github.com/Gnorion/BizVR/wiki/Weather-Rules-2023)
+
+## Gnorion Corporation
+
+- [Gnorion Corporation](https://github.com/Gnorion/BizVR/wiki/Gnorion-Corporation)
+
+
 
