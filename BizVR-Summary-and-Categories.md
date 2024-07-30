@@ -224,9 +224,6 @@ For those interested in **error handling and validation**, the list covers strat
 - [Temporary example](https://github.com/Gnorion/BizVR/wiki/Temporary-example)
 - [Testing Example](https://github.com/Gnorion/BizVR/wiki/Testing-Example)
 - [Toy Example](https://github.com/Gnorion/BizVR/wiki/Toy-
-
-## Case Studies and Examples (continued)
-
 - [Transportation Scheduling Execution Example](https://github.com/Gnorion/BizVR/wiki/Transportation-Scheduling-Execution-Example)
 - [TLP Insurance Case Studies](https://github.com/Gnorion/BizVR/wiki/TLP-Insurance-Case-Studies)
 - [TLP Insurance Combined Decision and Ontology](https://github.com/Gnorion/BizVR/wiki/TLP-Insurance-Combined-Decision-and-Ontology)
