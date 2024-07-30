@@ -95,9 +95,6 @@ For those interested in **error handling and validation**, the list covers strat
 - [Decisions and Rules Involving Expressions](https://github.com/Gnorion/BizVR/wiki/Decisions-and-Rules-Involving-Expressions)
 - [Decisions as Pure Functions (no side effects)](https://github.com/Gnorion/BizVR/wiki/Decisions-as-Pure-Functions-no-side-effects)
 - [Decisions With Unconnected Tables](https://github.com/Gnorion/BizVR/wiki/Decisions-With-Unconnected-Tables)
-
-## Decision Tables and Rules (continued)
-
 - [Defining Abstract Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Abstract-Decision-Tables)
 - [Defining Access Control Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-Access-Control-Using-Decision-Tables)
 - [Defining API Calls Using Decision Tables](https://github.com/Gnorion/BizVR/wiki/Defining-API-Calls-Using-Decision-Tables)
