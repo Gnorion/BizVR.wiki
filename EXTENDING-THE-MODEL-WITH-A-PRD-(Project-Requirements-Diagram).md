@@ -24,3 +24,8 @@ In principle we could do the same thing by going down a level to the rules that 
 Here's the detailed attribute diagram for Decision 1
 
 ![image](https://github.com/user-attachments/assets/69355b77-e53a-4b67-a62c-2e0f006be3ef)
+
+If it turned out that some of the decisions in the project were unrelated (i.e. they don't share any attributes) then we'd see a diagram like this where Decision 4 is not connected to the the other decisions.
+
+![image](https://github.com/user-attachments/assets/0ef21280-cb76-4770-9b0d-a3bb98a5a769)
+
