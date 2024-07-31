@@ -47,6 +47,7 @@ More to follow on
 * [[Checking the rules for values tested but not set]]
 * [[Checking the rules for constraint violations]]
 * [[Checking the rules for refactoring opportunities]]
+* [[Checking the rules for circular logic]]
 * [[Checking the rules for paths from the inputs to the outputs]]
 * [[Defining an Ontology (Entities, Attributes, Associations)]]
 * [[Including javascript libraries to extend functionality]]
