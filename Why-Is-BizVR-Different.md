@@ -3,12 +3,12 @@ BizVR does all the things you'd expect of a decision modeling tool but it goes m
 
 It does this in two dimensions
 
-1. Depth of Modeling Concepts
+## Depth of Modeling Concepts
 * simple rules applied to basic data type
 * ....more examples here....
 * ability to define functions as table
 * complex pattern matching rules applied to multiple collections of objects
-2. Breadth of Applicability
+## Breadth of Applicability
 *    [[Defining Declarative Logic Using Decision Tables]] 
 *    [[Defining Functions as Decision Tables]] 
 *    [[Defining Decision Trees Using Decision Tables]] 
