@@ -98,9 +98,9 @@ There are usually many different ways to implement a particular business intent.
 Ideally try to find an implementation that mirrors the structure of the English rule statement.
 Users can toggle between their preferred natural language version and the technical implementation.
 
-## Check the rules for ambiguity 
+## Check the rules for consistency  
 Fix any ambiguities by making the rules more specific. Avoid the temptation to use the override or priority mechanism – 
-it’s just too hard to see what’s happening if you do that. [[Ambiguity Checker]]
+it’s just too hard to see what’s happening if you do that. [[Checking the consistency of the rules]]
 
 ## Check the rules for completeness 
 Add any required missing rules. [[Checking the completeness of the rules]]
