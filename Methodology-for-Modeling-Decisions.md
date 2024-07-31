@@ -94,7 +94,7 @@ If the source of the rules is actual code then you can also copy that into the r
 Initially you don’t need any special syntax here – the important thing is to capture the intent of the rule regardless of what data or attributes might later be used to implement it. Natural language expressions in multiple language can be entered.
 
 ## Enter an expression that implements each of the natural language statements 
-There are usually many different ways to implement a particular business intent. [[Decision Table Expressions]]
+There are usually many different ways to implement a particular business intent. [[Decisions and Rules Involving Expressions]]
 Ideally try to find an implementation that mirrors the structure of the English rule statement.
 Users can toggle between their preferred natural language version and the technical implementation.
 
