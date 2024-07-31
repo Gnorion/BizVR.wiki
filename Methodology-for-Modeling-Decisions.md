@@ -123,7 +123,7 @@ BizVR will do this automatically based on the dependencies. If your rulesets are
 
 You could just put all the rulesets into one very big decision diagram.
 
-But in general it’s better to group related rulesets into subdecisions. This allows those subdecisions to be used as independent decisions components of many different business decisions. An example of this might be a decision that gets a credit score from each of the major bureaus and creates a suitable aggregate. [[Subdecisions]]
+But in general it’s better to group related rulesets into subdecisions. This allows those subdecisions to be used as independent decisions components of many different business decisions. An example of this might be a decision that gets a credit score from each of the major bureaus and creates a suitable aggregate. [[TLP Insurance Using Credit Scoring Sub Decision]]
 
 ![image](https://user-images.githubusercontent.com/75703354/190718311-d16a671d-80bc-4787-87b0-828962543914.png)
 
