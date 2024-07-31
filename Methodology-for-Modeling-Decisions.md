@@ -112,7 +112,7 @@ If it’s not then there may be no point in trying to execute the rest of the ru
 If null is a valid value the rules need to deal with it in the rule group where it arises.
 
 ## Create a test case for each rule group on its own. 
- If you make sure that each rule group is giving the proper results on its own you will have less headaches when you start putting them together in a decision. [[Ruleset Test Cases]]
+ If you make sure that each rule group is giving the proper results on its own you will have less headaches when you start putting them together in a decision. [[Tutorial How to test a decision model]]
 
 ## Create a test case for every rule in your rule group. 
 That’s the only way you can be sure it’s fully tested. You can usually do this by entering multiple test data entities in a single test. 
