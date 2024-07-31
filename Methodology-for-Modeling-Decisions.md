@@ -103,7 +103,7 @@ Fix any ambiguities by making the rules more specific. Avoid the temptation to u
 it’s just too hard to see what’s happening if you do that. [[Ambiguity Checker]]
 
 ## Check the rules for completeness 
-Add any required missing rules. [[Completeness Checker]]
+Add any required missing rules. [[Checking the completeness of the rules]]
 Even if you don’t care about those missing cases sometimes it’s helpful for the rules to explicitly say so just to avoid any misunderstanding. 
 You may find that the completeness checker adds a lot of extra rules to deal with null values. 
 You can write rules for them in the rule group if there aren’t too many and its important to identify missing values. 
