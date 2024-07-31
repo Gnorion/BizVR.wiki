@@ -10,4 +10,7 @@ When effective date ranges overlap then the highest effective version number win
 
 ![image](https://github.com/user-attachments/assets/a3732944-61fa-4216-8643-e68a1127938d)
 
+Versions of a decision might appear like this
+
+![image](https://github.com/user-attachments/assets/07d6f33e-296f-4d56-98dc-053d8e2646c3)
 
