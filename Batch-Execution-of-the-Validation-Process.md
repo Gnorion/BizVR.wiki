@@ -7,5 +7,7 @@ Just change the file name so you can distinguish the various reports
 
 Results will show up like this
 
+![image](https://github.com/user-attachments/assets/87f1dee6-7caa-4ff2-9fa5-7249154810bc)
+
 
 [Batch Validation](https://github.com/Gnorion/REQUIREMENTS/wiki/REQ-Batch-Execution-of-Validation-Process)
