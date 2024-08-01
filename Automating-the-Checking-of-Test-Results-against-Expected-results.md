@@ -13,9 +13,9 @@ The structure of the changes object is this
 ```
 [{"change":{
      "type": "E",                             // can be E, D or N
-     "path": "results -> overall_risk",       // path to the property of interest - in the case of TLP its overall_risk
+     "path": "results -> overall_risk",       // json property affected - in the case of TLP its overall_risk
      "lhs": "medium",                         // expected value of overall_risk (medium)
-     "rhs": "high"                            // actual value at overall_risk (high)
+     "rhs": "high"                            // actual value of overall_risk (high)
          }
 }]
 ```  
