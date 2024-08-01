@@ -12,10 +12,10 @@ It consists of a collection of changes (or differences).
 The structure of the changes object is this
 ```
 [{"change":{
-     "type": "E",                                               // can be E, D or N
-     "path": "results -> J9 compression analysis -> summary",   // path to the property of interest
-     "lhs": "expected result",                                  // expected value of path
-     "rhs": "actual result"                                     // actual value at path
+     "type": "E",                             // can be E, D or N
+     "path": "results -> overall_risk",       // path to the property of interest - in the case of TLP its overall_risk
+     "lhs": "medium",                         // expected value of overall_risk (medium)
+     "rhs": "high"                            // actual value at overall_risk (high)
          }
 }]
 ```  
