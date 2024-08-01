@@ -48,9 +48,9 @@ You can write any rules that you want to check the actual against the expected
 So in your TLP project space you might have this:
 
 ![image](https://github.com/user-attachments/assets/5c9480ba-65a6-4236-aa4e-25e850c9f34d)
-One decision is you business rules like this
+One decision is your business rules like this
 
 ![image](https://github.com/user-attachments/assets/aa0db326-0b04-45dd-90e4-07e2623712b4)
 
-And the other is the rules that you will use to compare actual and expected results during testing
+And the other is the rules that you will use to compare actual and expected results during testing (illustrated above)
 
