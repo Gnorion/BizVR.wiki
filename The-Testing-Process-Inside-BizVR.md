@@ -9,3 +9,5 @@ Some of these steps might be manual, some might be automated. But in principle t
 1. Test Model - run the business rules against the test case to produce actual results
 1. Compare - this would be done automatically by BizVR to produce a differences file 
 1. Review Differences - here's where you would write your own rules to determine if the test passed or failed.
+
+For an example of a review decision go here [[Automating the Checking of Test Results against Expected results]]
