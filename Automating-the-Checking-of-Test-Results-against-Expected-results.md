@@ -5,7 +5,13 @@ This example uses the TLP example but the method is the same for all decisions:
 ![image](https://github.com/user-attachments/assets/1bc0fd90-b1a4-4c24-ac37-2d2019c07a57)
 
 The changes collection that is input is created by the deep-diff js function which can compare ANY two json files. 
-When you execute a test of the TLP decision BizVR will automatically find the differences between the actual results and expected results (assuming you have set up some expected results). These "raw" differences are then fed to your test result comparison decision to determine if the differences are significant. You decide what is a significant difference.
+When you execute a test of the TLP decision BizVR will automatically find the differences between the actual results and expected results (assuming you have set up some expected results). 
+
+As part of setting up a test case you will specify the decision that is to be used to check the results. Its a good idea to define this decision in the same project as the decision its checking.
+
+If you do not specify a decision of your own then BVR will just use the generic deep-diff utility
+
+These "raw" differences are then fed to your test result comparison decision to determine if the differences are significant. You decide what is a significant difference.
 
 It consists of a collection of changes (or differences).
 
