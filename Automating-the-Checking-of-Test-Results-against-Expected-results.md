@@ -30,6 +30,8 @@ So instead of trying to write rules that compare all of the fields that might be
 The only thing we need to do in our decision table is set the path to the specific json property that we we want to compare between the actual and expected.
 Here's what a decision might look like that reviews the actual and expected results from the TLP example.
 
+## Defining Custom Rules to Compare Actual and Expected Results
+
 In this table rule R1 just counts the number of times the property "overall_risk" is different between the actual and expected
 If there are no differences at all then R2 sets total changes to zero.
 R3 counts the number if changes that resulted in a new property in the actual that was not in the expected.
