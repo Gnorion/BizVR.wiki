@@ -32,7 +32,7 @@ J29 |values set but not tested  	|Lists the values of any attribute that is set 
 J30 |attributes 			|Lists all attributes in the decision including name, type and values. 
 [J31](https://github.com/Gnorion/BizVR/wiki/Automatic-Generation-of-Test-Cases-in-JSON-Format-Using-Validator) |testcases				|Provides a test case for every combination of the values of the declared inputs based on the values (or ranges) actually tested in the rules.  
 [J32](https://github.com/Gnorion/BizVR/wiki/Comparing-Decision-Models) |differences                        |Provides a list of the differences between two decisions
-
+[J33]
 NOTE: ambiguities and incompleteness should be resolved in order to get a comprehensive set of test cases
 
 ## JSON Format
