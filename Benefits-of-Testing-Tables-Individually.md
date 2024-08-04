@@ -1,4 +1,5 @@
 Consider this decision which has three tables
+
 ![image](https://github.com/user-attachments/assets/a5c64ff2-de8d-4601-af88-da82e3af9022)
 
 If we examine the tested conditions for the four inputs A,B,C,G we will find that the rules handle the following values
@@ -31,7 +32,8 @@ Tested in isolation, this table appears to need 3 x 5 = 15 test cases
 However, if we run the validator it will tell us there are redundancies in this table and it can be simplified to this table
 
 ![image](https://github.com/user-attachments/assets/eaa4fdc8-4c86-4487-95de-3dcd88a51a63)
-Which, tested in isolation, would require 1 x 3 = 3 test cases
+
+Which, if tested in isolation, would require 1 x 3 = 3 test cases
 
 NOTE: to keep things simple for now we are ignoring any missing rules or contradictory rules
 
