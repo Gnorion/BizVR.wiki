@@ -53,3 +53,5 @@ You can always add more if you don't trust the execution engine to do the compar
 {"testid": "T5","A": 101,"B": "red"},
 {"testid": "T6","A": 101,"B": "green"}
 ```
+
+If you just want to generate test cases for a single table all you need to do is ensure that the specified inputs for the decision are only the ones tested in that table.
