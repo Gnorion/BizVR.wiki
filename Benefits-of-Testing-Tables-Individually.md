@@ -1,0 +1,40 @@
+Consider this decision which has three tables
+![image](https://github.com/user-attachments/assets/a5c64ff2-de8d-4601-af88-da82e3af9022)
+
+If we examine the tested conditions for the four inputs A,B,C,G we will find that the rules handle the following values
+
+	A: < 0, in [0..100], > 100,
+	B: = 'red', = 'green',
+	C: < 0, > 0, = 0,
+	G: < 50, in [50..100], > 100
+
+This means there there are in total 3 x 2 x 3 x 3 = 54 possible combinations we need to test for.
+
+However if we do our testing on a table by table basis we can reduce this number considerably.
+
+Here are the three decision tables
+## Table DT1
+![image](https://github.com/user-attachments/assets/ee2af258-c9ee-4443-af45-1f7d2dea6744)
+
+Tested in isolation this table only needs 3 x 2 = 6 test cases
+
+## Table DT2
+![image](https://github.com/user-attachments/assets/bcd81784-1159-4d5f-b7f2-c64a289b6809)
+
+Tested in isolation, this table needs 3 x 3 = 9 test cases
+
+## Table DT3
+![image](https://github.com/user-attachments/assets/7c8a2335-b5d4-4633-8d24-d826db251823)
+
+Tested in isolation, this table appears to need 3 x 5 = 15 test cases
+
+However, if we run the validator it will tell us there are redundancies in this table and it can be simplified to this table
+
+![image](https://github.com/user-attachments/assets/eaa4fdc8-4c86-4487-95de-3dcd88a51a63)
+Which, tested in isolation, would require 1 x 3 = 3 test cases
+
+NOTE: to keep things simple for now we are ignoring any missing rules or contradictory rules
+
+So by testing in isolation we can reduce the number of test cases to the sum of the tests required for each table i.e. 6 + 9 + 3 = 18 test cases
+
+This works because once we have proved that each of the tables DT1,DT2 and DT3 produce the correct results for all their individual possible inputs we do not need to consider every conceivable combination of all of the inputs.
