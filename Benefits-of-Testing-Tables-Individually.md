@@ -35,8 +35,10 @@ However, if we run the validator it will tell us there are redundancies in this 
 
 Which, if tested in isolation, would require 1 x 3 = 3 test cases
 
-NOTE: to keep things simple for now we are ignoring any missing rules or contradictory rules
-
 So by testing in isolation we can reduce the number of test cases to the sum of the tests required for each table i.e. 6 + 9 + 3 = 18 test cases
 
 This works because once we have proved that each of the tables DT1,DT2 and DT3 produce the correct results for all their individual possible inputs we do not need to consider every conceivable combination of all of the inputs.
+
+## NOTE: 
+To keep things simple for now we are ignoring any missing rules or contradictory rules
+We are also choosing a representative value for each condition tested (you can always add more if you don't trust the execution engine to do the compares correctly)
