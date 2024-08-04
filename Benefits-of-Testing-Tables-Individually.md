@@ -42,3 +42,12 @@ This works because once we have proved that each of the tables DT1,DT2 and DT3 p
 ## NOTE: 
 To keep things simple for now we are ignoring any missing rules or contradictory rules
 We are also choosing a representative value for each condition tested (you can always add more if you don't trust the execution engine to do the compares correctly)
+
+## Test Cases for Table DT1
+
+{"testid": "T1","A": -1,"B": "red"},
+{"testid": "T2","A": -1,"B": "green"},
+{"testid": "T3","A": 1,"B": "red"},
+{"testid": "T4","A": 1,"B": "green"},
+{"testid": "T5","A": 101,"B": "red"},
+{"testid": "T6","A": 101,"B": "green"}
