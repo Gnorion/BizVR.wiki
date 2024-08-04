@@ -55,3 +55,5 @@ You can always add more if you don't trust the execution engine to do the compar
 ```
 
 If you just want to generate test cases for a single table all you need to do is ensure that the specified inputs for the decision are only the ones tested in that table.
+
+![image](https://github.com/user-attachments/assets/51dbe625-2adb-4293-85e3-1150ab675597)
