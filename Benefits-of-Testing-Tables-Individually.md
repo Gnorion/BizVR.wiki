@@ -9,7 +9,7 @@ If we examine the tested conditions for the four inputs A,B,C,G we will find tha
 	C: < 0, > 0, = 0,
 	G: < 50, in [50..100], > 100
 
-This means there there are in total 3 x 2 x 3 x 3 = 54 possible combinations we need to test for.
+This means there there are in total 3 x 2 x 3 x 3 = 54 possible combinations we might need to test for in order to be sure the decision can handle every situation.
 
 However if we do our testing on a table by table basis we can reduce this number considerably.
 
