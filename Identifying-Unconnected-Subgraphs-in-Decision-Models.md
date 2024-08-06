@@ -133,7 +133,8 @@ You cannot tell from the diagram, but some of the rules don't actually test the 
 Here it appears that the table DT4 is dependent on both C and W. 
 
 ![image](https://github.com/user-attachments/assets/fba34e59-19a0-4a20-aaed-8e54fe52cb8c)
-But if you looks at table DT4 you will see this:
+
+But if you look at table DT4 you will see this:
 
 ![image](https://github.com/user-attachments/assets/8b361c3d-d45d-4e3e-89f6-311a890ff1ec)
 
