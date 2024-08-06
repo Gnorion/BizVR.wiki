@@ -13,8 +13,8 @@ BVR Centric
 2. BVR can be edited in the BVR editor (no change)
 3. The entire BVR decision can be validated (no change)
 4. A single table can be validated (new)
-5. Test cases will be generated as appropriate for the decision or table
-6. BVR can be exported (download) as BVR
+5. Test cases will be generated as appropriate for the decision (existing) or table (new)
+6. BVR can be exported (download) as BVR (was "export")
 
 
 XLSX
