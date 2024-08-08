@@ -41,7 +41,7 @@ D: in [0..100], < 0, > 100
 ```
 Note that B is tested in two different tables (T6 and T3) with slightly different conditions. But as long as the data types are consistent this is ok.
 
-Now the questions is "What combinations of these values is it reasonable to test?"
+Now the question is: "What combinations of these values is it reasonable to test?"
 ## Option 1 Test The Entire Decision with all 12 Tables
 Validator will do the math and determine that there are 18 combinations that should be tested.
 It will also generate them all as json as follows, basically choosing values at or around the boundaries of the conditions.
