@@ -48,5 +48,14 @@ It will also generate them all as json as follows, basically choosing values at 
 
 ![image](https://github.com/user-attachments/assets/1e7eaff5-dc0e-479c-be66-f7fa639e9d27)
 
+But what if there were a lot more values being tested in the rules? You could end up with thousands of possible test cases. 
+
+Is that really necessary?
+
+A better approach is to start by testing tables individually - there will usually be a lot less combinations to deal with.
+
+The once you've "proved" each table separately you can test the entire collection
+
+This is described here [Benefits of Testing Tables Individually](https://github.com/Gnorion/BizVR/wiki/Benefits-of-Testing-Tables-Individually)
 
 
