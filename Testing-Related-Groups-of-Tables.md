@@ -28,9 +28,8 @@ But wait... there's more. T2 is testing T11 as a condition but where does it com
 
 So there is something seriously wrong with the model.
 
-In fact you can see (in the full BVR diagram that gives a true picture of the dependencies) that variable T11 is also tested in to other tables (T10 and T11)
+In fact you can see in the BVR view that variable T11 is also tested in two other tables: T10 and T11
 
 ![image](https://github.com/user-attachments/assets/bb16dce2-b3e5-4e30-a244-38dd9b54322b)
-
 
 Most likely the rule author wrote the wrong variable names in his tables - so that has to be fixed before you can even begin testing.
