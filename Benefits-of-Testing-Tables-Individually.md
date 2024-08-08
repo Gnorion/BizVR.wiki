@@ -66,4 +66,4 @@ An even easier way to do this is simply to bring up the table you want to work w
 And then click the "Validate This Table" button 
 ![image](https://github.com/user-attachments/assets/209e706a-e2fd-44b2-9303-a0f0c68790a1)
 
-This will run the validator logic on only this table and you will only get bac the combinations of test cases for this specific table
+This will run the validator logic on only this table and you will only get back the combinations of test cases for this specific table only.
