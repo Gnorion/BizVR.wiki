@@ -42,7 +42,7 @@ D: in [0..100], < 0, > 100
 Note that B is tested in two different tables (T6 and T3) with slightly different conditions. But as long as the data types are consistent this is ok.
 
 Now the questions is "What combinations of these values is it reasonable to test?"
-
+## Option 1 Test The Entire Decision with all 12 Tables
 Validator will do the math and determine that there are 18 combinations that should be tested.
 It will also generate them all as json as follows, basically choosing values at or around the boundaries of the conditions.
 
@@ -52,10 +52,11 @@ But what if there were a lot more values being tested in the rules? You could en
 
 Is that really necessary?
 
+## Option 2 Test Each Table Separately
 A better approach is to start by testing tables individually - there will usually be a lot less combinations to deal with.
 
 The once you've "proved" each table separately you can test the entire collection
 
 This is described here [Benefits of Testing Tables Individually](https://github.com/Gnorion/BizVR/wiki/Benefits-of-Testing-Tables-Individually)
 
-
+## Option 3 Choose a group of tables to test
