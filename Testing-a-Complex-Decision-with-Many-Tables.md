@@ -60,3 +60,4 @@ The once you've "proved" each table separately you can test the entire collectio
 This is described here [Benefits of Testing Tables Individually](https://github.com/Gnorion/BizVR/wiki/Benefits-of-Testing-Tables-Individually)
 
 ## Option 3 Choose a group of tables to test
+This is described here [[Testing Related Groups of Tables]]
