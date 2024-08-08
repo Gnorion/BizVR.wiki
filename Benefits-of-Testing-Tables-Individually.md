@@ -1,4 +1,4 @@
-Consider this decision which has three tables
+Consider this simplervdecision which has three tables
 
 ![image](https://github.com/user-attachments/assets/a5c64ff2-de8d-4601-af88-da82e3af9022)
 
