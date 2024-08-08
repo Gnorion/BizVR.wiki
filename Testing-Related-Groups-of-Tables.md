@@ -36,6 +36,6 @@ Most likely the rule author wrote the wrong variable names in his tables - so th
 
 Oh and one more thing... Table T12 doesn't seem to contribute anything to the overall decision despite what the DRG says:
 
+![image](https://github.com/user-attachments/assets/37d3a95b-0bb4-433f-b603-1331e17aac52)
 
 Follow this link to see a version that resolves these issues (TODO)
-![image](https://github.com/user-attachments/assets/37d3a95b-0bb4-433f-b603-1331e17aac52)
