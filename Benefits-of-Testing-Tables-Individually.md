@@ -58,3 +58,12 @@ You can always add more if you don't trust the execution engine to do the compar
 If you just want to generate test cases for a single table all you need to do is ensure that the specified inputs for the decision are only the ones tested in that table. Eventually BizVR will enable you to select one or more tables without the need to modify the decision input declarations.
 
 ![image](https://github.com/user-attachments/assets/51dbe625-2adb-4293-85e3-1150ab675597)
+
+An even easier way to do this is simply to bring up the table you want to work with in the editor:
+
+![image](https://github.com/user-attachments/assets/b0a79418-866b-4d79-8227-6927a9d84f35)
+
+And then click the "Validate This Table" button 
+![image](https://github.com/user-attachments/assets/209e706a-e2fd-44b2-9303-a0f0c68790a1)
+
+Tis will run the validator logic on only this table and you will only get bac the combinations of test cases for this specific table
