@@ -34,7 +34,7 @@ In fact you can see in the BVR view that variable T11 is also tested in two othe
 
 Most likely the rule author wrote the wrong variable names in his tables - so that has to be fixed before you can even begin testing.
 
-Oh and one more thing... Table T12 doesn't seem to contribute anything to the overall decision despite what the DRG says:
+Oh and one more thing... Table T12 doesn't seem to contribute anything to the overall decision despite what the DRG says. In the BVR diagram its not connected to anything.
 
 ![image](https://github.com/user-attachments/assets/37d3a95b-0bb4-433f-b603-1331e17aac52)
 
