@@ -9,6 +9,8 @@ Now the test cases are
 
 ![image](https://github.com/user-attachments/assets/819c4c68-44ce-483f-b662-2fe3368c41dd)
 
+Based on the rules in table T1 ——-need image—-
+
 However there is a much deeper issue with this "mini-decision".
 The DRG seems to say that T2 depends only on T3 since the only arrow going into T2 is from T3.
 
