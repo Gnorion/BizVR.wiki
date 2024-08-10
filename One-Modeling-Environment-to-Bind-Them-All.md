@@ -1,0 +1,24 @@
+##One Model to bind them All.
+Suppose you have a large multinational company like IBM that has subsidiaries in every country. Each of the subsidiaries might use a different modeling environment.
+
+If you if you wanted to define a corporate policy in the form of decision tables, you wouldn’t want to have to create a different model for each different deployment environment. 
+
+It would be better if you could create a single generic set of rules that can be used by all of them.
+
+Each subsidiary could then take that single central generic model and customize it according to the implementation tool that they were using : DMN excel spreadsheets, open rules, ODM, BVR, Java, COBOL, Aion or whatever.
+
+In some cases, the implementation might have to be created manually from the original generic model, but in many cases, it could probably be created automatically. Or simply executed directly from the model!
+
+Such a generic approach would allow an organization to adopt a high level modeling approach without the need to give up any existing investment in models.
+
+So it’s not a question of whether I should use modeling tool A or modeling tool B, It’s more a question of do I want an knowledge engineering tool into which all possible modeling tools can fit. 
+
+Decision tables is just one small corner of the field.
+
+So BVR no longer becomes competitive with all the other modeling tools. 
+
+Instead, it becomes synergistic by enabling models from different environments to be seen in a single common environment. 
+
+We can then apply validation across models that are very different.
+
+For example, we could crosscheck rules that have been written in Excel against rules that have been modeled in DMN to see if they have conflicts
