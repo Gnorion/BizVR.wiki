@@ -27,7 +27,7 @@ At the moment, tables live inside decisions which live inside projects which liv
 In the future BVR will support the concept of **Domains** which allow arbitrary groupings of decisions or tables.
 So while a decision can only part of a single project it can be a member of any number of domains.
 
-Generally a Domain would imply some meaningful relationship between its member but you can make that relationship anything you like.
+Generally a Domain would imply some meaningful relationship between its members but you can make that relationship anything you like.
 
 For example you could have a domain for healthcare related decisions:
 
