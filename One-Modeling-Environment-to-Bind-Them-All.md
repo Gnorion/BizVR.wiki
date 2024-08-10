@@ -9,7 +9,7 @@ Each subsidiary could then take that single central generic model and customize 
 
 In some cases, the implementation might have to be created manually from the original generic model, but in many cases it could probably be created automatically. Or simply executed directly from the model (in the case of DMN)!
 
-Such a generic approach would allow an organization to adopt a high level modeling approach without the need to give up any existing investment in models.
+Such a generic approach would allow an organization to adopt a high level approach to modeling and the management of those models without the need to give up any existing investment in models.
 
 So it’s not a question of whether I should use modeling tool A or modeling tool B, It’s more a question of do I want an knowledge engineering tool into which all possible modeling tools can fit. 
 
@@ -19,6 +19,6 @@ So BVR no longer becomes competitive with all the other modeling tools.
 
 Instead, it becomes synergistic by enabling models from different environments to be seen in a single common environment. 
 
-We can then apply validation across models that are very different.
+We can then apply validation (and other kinds of analysis) across models that are very different.
 
-For example, we could crosscheck rules that have been written in Excel against rules that have been modeled in DMN to see if they have conflicts
+For example, we could crosscheck rules that have been modeled in Excel against rules that have been modeled in DMN to see if they have conflicts or duplicates.
