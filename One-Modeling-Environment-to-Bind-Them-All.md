@@ -5,7 +5,7 @@ If you wanted to define a corporate policy in the form of decision tables, you w
 
 It would be better if you could create a single generic set of rules that can be used by all of them.
 
-Each subsidiary could then take that single central generic model and customize it according to the implementation tool that they were using : DMN excel spreadsheets, open rules, ODM, BVR, Java, COBOL, Aion or whatever.
+Each subsidiary could then take that single central generic model and customize it according to the implementation tool that they were using : DMN, excel spreadsheets, open rules, ODM, BVR, Java, COBOL, Aion or whatever.
 
 In some cases, the implementation might have to be created manually from the original generic model, but in many cases, it could probably be created automatically. Or simply executed directly from the model!
 
