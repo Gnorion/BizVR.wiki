@@ -1,7 +1,7 @@
 ## One Model to bind them All.
 Suppose you have a large multinational company like IBM that has subsidiaries in every country. Each of the subsidiaries might use a different modeling environment.
 
-If you if you wanted to define a corporate policy in the form of decision tables, you wouldn’t want to have to create a different model for each different deployment environment. 
+If you wanted to define a corporate policy in the form of decision tables, you wouldn’t want to have to create a different model for each different deployment environment. 
 
 It would be better if you could create a single generic set of rules that can be used by all of them.
 
