@@ -22,7 +22,7 @@ There is a validate button at the decision level
 
 
 The option we don’t yet have is to send in an arbitrary set of tables. They could be part of the same decision or they could be from different decisions.
-Also currently tables live inside decisions which live inside projects which live inside workspaces in a hierarchical fashion.
+Currently, tables live inside decisions which live inside projects which live inside workspaces in a hierarchical fashion.
 In the future BVR will support the concept of **Domains** which allow arbitrary groupings of decisions or tables.
 So while a decision can only part of a single project it can be a member of any number of domains.
 
