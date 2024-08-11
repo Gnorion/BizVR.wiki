@@ -36,3 +36,8 @@ For example you could have a domain for healthcare related decisions:
 Or one for decisions that use resource allocation in different fields
 
 ![image](https://github.com/user-attachments/assets/cf1912f8-09a5-4d77-b34e-bd3c9bd26cb4)
+
+![image](https://github.com/user-attachments/assets/80a44a83-962a-40c5-8cc4-d7f19c4808ee)
+
+![image](https://github.com/user-attachments/assets/c2f7fb0b-7d33-4938-8b19-198fd8eddbc9)
+
