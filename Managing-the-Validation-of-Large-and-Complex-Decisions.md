@@ -19,6 +19,7 @@ A more effective way to proceed is to test each table separately.
 A simple table such as this only requires 2 tests
 
 ![image](https://github.com/user-attachments/assets/aa6215df-28df-40dc-90da-b8abdda09e69)
+
 But a more complex table like this one requires 75 test cases
 
 ![image](https://github.com/user-attachments/assets/9fd6ac48-eee4-4ffe-ab9a-66a2c192b1de)
