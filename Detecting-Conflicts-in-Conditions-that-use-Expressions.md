@@ -48,7 +48,7 @@ But VV will determine there is a potential conflict that could result in the rul
 
 VV observes:
 ```
-Attribute exemption is set to 'yes' by rule R1 and 'no' by rule R2. 
+Attribute exemption can be set to 'yes' by rule R1 and 'no' by rule R2. 
 This can occur when age<threshold and age in [min..max].
 
 There is no conflict when threshold<min or age>=max
