@@ -69,3 +69,19 @@ VV will detect:
 Currently Attribute discount is set to 5 by rule R1 and 10 by rule R2. 
 This occurs when total =sum(every amt in collection satisfies age in [0..100]). 
 ```
+
+## Potential Conflicts between two ranges specified with expressions
+These two rules use ranges. Do we have a potential conflict here? Yes, of course. If either range overlaps the other during execution then we have the potential for a conflict.
+``
+R1: IF age in [min..max] THEN group='A'
+R2: IF age in [lower..upper] THEN group='B'
+``
+VV can detect this and warn you:
+```
+Currently Attribute group is set to 'A' by rule R1 and 'B' by rule R2. 
+This occurs when age is in the region where the two ranges overlap. 
+This may or may not occur during execution - if necessary add a rule to check. 
+Review these conditions and either 
+1. eliminate the overlap or 
+2. ensure the actions have the same value
+```
