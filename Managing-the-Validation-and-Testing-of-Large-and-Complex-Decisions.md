@@ -34,3 +34,7 @@ For this table this means the table is Complete and Consistent and has 75 possib
 
 At some point we should provide this annotation automatically.
 And maybe its even possible to use an annotation like **T=38/75** to mean that 38 out of 75 tests have been run successfully (matched the expected results)
+
+
+
+For the decision as a whole, the number of test cases will now be the SUM of the test cases for each table
