@@ -71,11 +71,12 @@ This occurs when total =sum(every amt in collection satisfies age in [0..100]).
 ```
 
 ## Potential Conflicts between two ranges specified with expressions
+
 These two rules use ranges. Do we have a potential conflict here? Yes, of course. If either range overlaps the other during execution then we have the potential for a conflict.
-``
+```
 R1: IF age in [min..max] THEN group='A'
 R2: IF age in [lower..upper] THEN group='B'
-``
+```
 VV can detect this and warn you:
 ```
 Currently Attribute group is set to 'A' by rule R1 and 'B' by rule R2. 
