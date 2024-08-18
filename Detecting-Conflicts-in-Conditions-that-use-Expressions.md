@@ -55,3 +55,17 @@ There is no conflict when threshold<min or age>=max
 
 Check to make sure any values you set do not cause a conflict.
 ```
+
+
+This conflict detection should work no matter how complex the expressions.
+
+For example in these rules
+```
+R1: IF total <= sum(every amt in collection satisfies age in [0..100]) THEN discount=5
+R2: IF total >= sum(every amt in collection satisfies age in [0..100]) THEN discount=10
+```
+VV will detect:
+```
+Currently Attribute discount is set to 5 by rule R1 and 10 by rule R2. 
+This occurs when total =sum(every amt in collection satisfies age in [0..100]). 
+```
