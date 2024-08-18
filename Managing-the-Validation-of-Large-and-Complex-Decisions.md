@@ -31,3 +31,6 @@ In order to keep track of where I am during testing (since we don't yet have a b
 For this table this means the table is Complete and Consistent and has 75 possible test cases
 
 ![image](https://github.com/user-attachments/assets/03b7a414-7453-4716-a114-2ba743fb85db)
+
+At some point we should provide this annotation automatically.
+And maybe its even possible to use an annotation like **T=38/75** to mean that 38 out of 75 tests have been run successfully (matched the expected results)
