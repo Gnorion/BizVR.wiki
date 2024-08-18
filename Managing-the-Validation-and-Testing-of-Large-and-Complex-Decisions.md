@@ -12,7 +12,7 @@ I2: = 'i2', = 'i2a', = '12b'
 I3: = 'i3', = 'i3a', = 'i3b
 I12: = 'i12', = 'i12a', = 'i12b
 ```
-So in order to test every combination you would need 6x6x3x3x3x3 = 2916 tests.
+So in order to test every combination you would need 6x6x3x3x3x3 = 2916 tests (and the model is nowhere near finished)
 
 A more effective way to proceed is to test each table separately.
 
