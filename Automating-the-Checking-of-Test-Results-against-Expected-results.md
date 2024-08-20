@@ -13,8 +13,6 @@ If you do not specify a decision of your own then BVR will just use the generic 
 
 These "raw" differences are then fed to your test result comparison decision to determine if the differences are significant. You decide what is a significant difference.
 
-
-[[How to Compare json Results using js and deep-diff]]
 It consists of a collection of changes (or differences).
 
 The structure of the changes object is this
@@ -59,3 +57,4 @@ One decision is your business rules like this
 
 And the other is the rules that you will use to compare actual and expected results during testing (illustrated above)
 
+[[How to Compare json Results using js and deep-diff]]
