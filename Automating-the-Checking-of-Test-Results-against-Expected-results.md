@@ -50,6 +50,7 @@ You can write any rules that you want to check the actual against the expected
 So in your TLP project space you might have this:
 
 ![image](https://github.com/user-attachments/assets/5c9480ba-65a6-4236-aa4e-25e850c9f34d)
+
 One decision is your business rules like this
 
 ![image](https://github.com/user-attachments/assets/aa0db326-0b04-45dd-90e4-07e2623712b4)
