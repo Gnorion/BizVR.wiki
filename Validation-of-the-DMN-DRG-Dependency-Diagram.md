@@ -15,3 +15,7 @@ Validator can now check for this situation and alert the user.
 Its still up to the user to confirm that there are real dependencies before drawing an arrow. 
 
 more to follow... including examples
+
+In this diagram you can see (side by side) the original DMN DRG with arrow drawn by the user abd the true dependencies as determined by examining the variables set and tested by the underlying decision tables
+
+![image](https://github.com/user-attachments/assets/f598f777-5ae9-427c-ae86-6d440e5238a2)
