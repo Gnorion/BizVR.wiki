@@ -1,4 +1,5 @@
 # BizVR Entity Relationship Diagram
+[[BizVR Entity Relationship Diagram Extended for Expressions]]
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/9ebfd42d-4d4c-4f8b-9a58-8b28d29ab673)
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/04afb80d-a1db-4fdb-a1e0-a44eeef9b0db)
