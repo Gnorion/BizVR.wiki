@@ -25,3 +25,12 @@ erDiagram
           Action ||--o{ActionValue : "has one"
 ```
 
+Catalogs and Assets
+```
+erDiagram
+    USERID ||--o{ WORKSPACE  : "has one or more CATALOG entry"
+    WORKSPACE ||--o{ PROJECT : "has zero or more assets where fldType = BIZ-VR-PROJECT  "
+    PROJECT ||..o{ DECISION : "has zero or more ASSET-DECISION-TABLE assets"
+    DECISION ||..o{ TABLE : "has zero or more ASSET-TABLE assets"        
+    TABLE ||..o{ RULE : "has zero or more rules in the fldContent property of the ASSET-TABLE" 
+```
