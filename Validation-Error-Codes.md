@@ -45,8 +45,8 @@ W026 | Rule action values conflict |  
 W027 | Rule action data type conflict |  
 W028 | Conditions form a tautology for attribute |  
 W030 | Rule contains a tautology |  
-W031 | DRG table-table dependency does not exist  |  
-W032 | DRG input-table dependency does not exist   |  
-W033 | DRG does not show a table-table dependency  |
+W031 | DRG table-table arrow is not a real dependency  |  
+W032 | DRG input-table arrow is not a real dependency   |  
+W033 | Table-table dependency does not have an arrow in the DRG |
 
 
