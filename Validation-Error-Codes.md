@@ -7,8 +7,8 @@ E002 | Conflicting data types found for conditions |  
 E003 | Conflicting conditions and actions |  
 E004 | Decision has no inputs |  
 E004 | Invalid DRG dependency |  Contact Tech Support
-I001 | Entity contains an attribute with the same name |  
-I004 | Entity has duplicate attributes |  
+I001 | Entity contains an attribute with the same name |  Remove or rename
+I004 | Entity has duplicate attributes |  Remove or rename
 I005 | Entity has no attributes |  
 I006 | Association source entity is not defined |  
 I007 | Association destination entity is not defined |  
