@@ -121,3 +121,11 @@ Each decision in the decisions[] array now contains only one table (though you c
 
 ![image](https://github.com/user-attachments/assets/5ac7e521-3a7b-430e-a3ba-ca6dd4a9a223)
 
+## Generating Test Cases for multiple Decisions
+Also when you send in separate decisions in the decisions[] array you will get back test cases separated by decision.
+For example for MUL06 Two Decisions BVR T2  and T3.json which has two separate decisions in the array you get separate test cases for each.
+
+![image](https://github.com/user-attachments/assets/f8360c5b-4d91-48a3-bbbf-17500c71ff6b)
+
+
+You can see the inputs are different for each decision - but since the tables only have a single rule there's not much test data generated.
