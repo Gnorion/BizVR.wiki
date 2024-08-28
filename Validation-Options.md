@@ -97,3 +97,15 @@ T1 and T3 can be sent to the validator as two separate decisions or as one. Eith
 
 
 Also note that the tables you send to the validator do not need to be part of the same model - you can send any set of tables that come from any models anywhere. VV will still analyze them. If there are conflicts, VV will tell you. If the tables have nothing in common VV will tell you that too.
+
+
+### Validate Table 1, Table2 and Table 3 as three separate Decisions
+
+![image](https://github.com/user-attachments/assets/e0128dd7-382f-4003-9315-c6c754df760f)
+
+Each table can be sent to the validator (in a single json file)  as three separate decisions by making three entries in the decisions array (one for each table). Validation will proceed as normal.
+However the connection graph will look like this (because as separate decisions, some extra inputs are required)
+
+![image](https://github.com/user-attachments/assets/ab7dd83b-8ba4-4a85-a7f6-37b85ad758ef)
+
+And because now we have include all the table, everything in the diagram connects
