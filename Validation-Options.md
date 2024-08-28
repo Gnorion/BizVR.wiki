@@ -86,3 +86,11 @@ The first would be for T1+T2 and the second would just be for T3
 ![image](https://github.com/user-attachments/assets/3c4af2ed-1f6c-427e-bdd1-ef428220e15f)
 
 While this is technically possible its better to do two separate validations for the decision of interest rather than a single combined validation.
+
+### Validate T1 and T3 (omitting T2)
+
+![image](https://github.com/user-attachments/assets/c05dbda2-4235-48f4-a501-586fede54680)
+
+T1 and T3 can be sent to the validator as two separate decisions or as one. Either way the validator will detect that T1 and T3 and are not connected (because T2 is missing)
+
+![image](https://github.com/user-attachments/assets/7bb43430-6758-4fc9-be19-d4d33370fdb3)
