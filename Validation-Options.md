@@ -94,3 +94,6 @@ While this is technically possible its better to do two separate validations for
 T1 and T3 can be sent to the validator as two separate decisions or as one. Either way the validator will detect that T1 and T3 and are not connected (because T2 is missing)
 
 ![image](https://github.com/user-attachments/assets/7bb43430-6758-4fc9-be19-d4d33370fdb3)
+
+
+Also note that the tables you send to the validator do not need to be part of the same model - you can send any set of tables that come from any models anywhere. VV will still analyze them
