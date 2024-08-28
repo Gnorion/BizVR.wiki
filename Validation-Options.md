@@ -72,7 +72,7 @@ Alternatively you might choose to validate this portion of the decision:
 
 ![image](https://github.com/user-attachments/assets/8e289404-20c0-4434-a604-de4420ea1442)
 
-In this case the json decisions array will contain one decision that has the two tables T3 and T3 and the inputs array will contain B and C.
+In this case the json decisions array will contain one decision that has the two tables T2 and T3 and the inputs array will contain B and C.
 
 Test cases will be generated for variables B and C
 
