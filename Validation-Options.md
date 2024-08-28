@@ -42,6 +42,7 @@ Example
 Suppose you have this decision model
 
 ![image](https://github.com/user-attachments/assets/e0172028-4038-4770-b302-286c09c77d92)
+
 when you view the entire decision diagram you can validate the entire model - all the tables are sent the the validator as a single decision
 
 When you view an individual table such as this 
