@@ -109,3 +109,8 @@ However the connection graph will look like this (because as separate decisions,
 ![image](https://github.com/user-attachments/assets/ab7dd83b-8ba4-4a85-a7f6-37b85ad758ef)
 
 And because now we have include all the table, everything in the diagram connects
+
+The high level structure of the json would be
+Each decision in the decisions array now contains only one table (though you can have as many as you want)
+
+![image](https://github.com/user-attachments/assets/e9654f9f-d2f8-4282-9c59-9ff47fb76cbf)
