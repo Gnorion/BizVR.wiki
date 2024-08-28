@@ -43,6 +43,9 @@ Suppose you have this decision model
 
 ![image](https://github.com/user-attachments/assets/e0172028-4038-4770-b302-286c09c77d92)
 
+![image](https://github.com/user-attachments/assets/4fe41ce7-cb65-45e2-b81b-69780e1c9d12)
+
+
 when you view the entire decision diagram you can validate the entire model - all the tables are sent the the validator as a single decision
 
 When you view an individual table such as this 
