@@ -123,9 +123,67 @@ Each decision in the decisions[] array now contains only one table (though you c
 
 ## Generating Test Cases for multiple Decisions
 Also when you send in separate decisions in the decisions[] array you will get back test cases separated by decision.
-For example for MUL06 Two Decisions BVR T2  and T3.json which has two separate decisions in the array you get separate test cases for each.
+For example for the model with T2  and T3 which has two separate decisions in the array you get separate test cases for each.
 
 ![image](https://github.com/user-attachments/assets/f8360c5b-4d91-48a3-bbbf-17500c71ff6b)
 
-
 You can see the inputs are different for each decision - but since the tables only have a single rule there's not much test data generated.
+
+Similarly when you pass in three separate decisions (T1 and T2 and T3)you get back separate test cases for each decision:
+
+![image](https://github.com/user-attachments/assets/0b8043e9-4b5c-4b6f-bfa8-e424c13c967d)
+
+and if you add an extra rule to table 1 (T1 and T2 and T3 with more rules) then you will get more test cases
+```
+Table 1: R1: if T2 = 'yes' and A > 0 then output is 'yes'    
+Table 1: R2: if T2 = 'no' and A < 0 then output is 'no'    
+Table 2: R1: if T1 = 'yes' and B > 0 then T2 is 'yes'    
+Table 3: R1: if C > 0 then T1 is 'yes'  
+```
+
+```
+{
+    "J31 testcases": {
+        "tab": "TEST CASES",
+        "title": "J31 Test Cases",
+        "summary": "6 test cases generated",
+        "test cases": [
+            {
+                "testid": "T1",
+                "decision": "Table 3 decision",
+                "C": 1
+            },
+            {
+                "testid": "T2",
+                "decision": "table 1 decision",
+                "T2": "yes",
+                "A": 1
+            },
+            {
+                "testid": "T3",
+                "decision": "table 1 decision",
+                "T2": "yes",
+                "A": -1
+            },
+            {
+                "testid": "T4",
+                "decision": "table 1 decision",
+                "T2": "no",
+                "A": 1
+            },
+            {
+                "testid": "T5",
+                "decision": "table 1 decision",
+                "T2": "no",
+                "A": -1
+            },
+            {
+                "testid": "T6",
+                "decision": "Table 2 decision",
+                "T1": "yes",
+                "B": 1
+            }
+        ]
+    }
+}
+```
