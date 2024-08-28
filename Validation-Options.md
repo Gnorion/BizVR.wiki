@@ -87,6 +87,9 @@ The first would be for Table 1+Table 2 and the second would just be for Table 3
 
 While this is technically possible its better to do two separate validations for the decision of interest rather than a single combined validation.
 
+VV will show the dependencies as 
+
+
 ### Validate Table 1 and Table 3 (omitting Table 2)
 
 ![image](https://github.com/user-attachments/assets/c05dbda2-4235-48f4-a501-586fede54680)
