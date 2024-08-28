@@ -56,18 +56,18 @@ You can validate just that table.
 
 But its also possible to validate parts of the model.
 
-### Validate T1 and T2
+### Validate Table 1 and Table 2
 For example you might decide to validate just the tables in the red box
 
 ![image](https://github.com/user-attachments/assets/ff348958-c97a-4fa7-8a8f-16e43b85e490)
 
 In this case you would send a single decision (in the decisions array) and only those two tables would be included in the ruleset array.
 
-The decision inputs in this case would be A, B and T3 (the result that would come from table 3 if it were present).
+The decision inputs in this case would be A, B and T1 (the result that would come from table 3 if it were present).
 
-Test cases will be generated far the variables A, B and T3
+Test cases will be generated far the variables A, B and T1
 
-### Validate T2 and T3
+### Validate Table 2 and Table 3
 Alternatively you might choose to validate this portion of the decision:
 
 ![image](https://github.com/user-attachments/assets/8e289404-20c0-4434-a604-de4420ea1442)
@@ -76,18 +76,18 @@ In this case the json decisions array will contain one decision that has the two
 
 Test cases will be generated for variables B and C
 
-### Validate T1+T2 and T3 as two separate decisions
+### Validate Table 1+Table 2 and Table 3 as two separate decisions
 Finally you might decide to validate two decisions at the same time.
 
 In this case the json file would contain TWO decisions in the decisions array.
 
-The first would be for T1+T2 and the second would just be for T3
+The first would be for Table 1+Table 2 and the second would just be for Table 3
 
 ![image](https://github.com/user-attachments/assets/3c4af2ed-1f6c-427e-bdd1-ef428220e15f)
 
 While this is technically possible its better to do two separate validations for the decision of interest rather than a single combined validation.
 
-### Validate T1 and T3 (omitting T2)
+### Validate Table 1 and Table 3 (omitting Table 2)
 
 ![image](https://github.com/user-attachments/assets/c05dbda2-4235-48f4-a501-586fede54680)
 
