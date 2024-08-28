@@ -96,4 +96,4 @@ T1 and T3 can be sent to the validator as two separate decisions or as one. Eith
 ![image](https://github.com/user-attachments/assets/7bb43430-6758-4fc9-be19-d4d33370fdb3)
 
 
-Also note that the tables you send to the validator do not need to be part of the same model - you can send any set of tables that come from any models anywhere. VV will still analyze them
+Also note that the tables you send to the validator do not need to be part of the same model - you can send any set of tables that come from any models anywhere. VV will still analyze them. If there are conflicts, VV will tell you. If the tables have nothing in common VV will tell you that too.
