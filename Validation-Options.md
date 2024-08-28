@@ -7,26 +7,78 @@ The json file structure reflects this:
 * A table is one or more rule
 
 You have some options when sending rules to the validator:
-## 1. Send an Entire decision
-The json file will contain a single decision in the decisions array.
-All its tables (rulesets) will be in the rulesets array 
-Any declared inputs will be listed in the decision inputs array. For DMN these will be the ovals on the diagram.
-Any declared outputs will be listed in the outputs array. DMN does not specify outputs.
+## 1. Send One Entire decision
+* The json file will contain a single decision in the decisions array.
+* All its tables (rulesets) will be in the rulesets array 
+* Any declared inputs will be listed in the decision inputs array. For DMN these will be the ovals on the diagram.
+* Any declared outputs will be listed in the outputs array. DMN does not specify outputs.
+* Test cases will be generated for the entire decision using the inputs specified
 
-## 2. Send a Single table 
-The json file will contain a single decision in the decisions array.
-But now the ruleset array will contain only one table
-The decision inputs array will contain all of the conditions listed in the table
-The decision outputs array will contain all the actions listed in the table
+## 2. Send One table 
+* The json file will contain a single decision in the decisions array.
+* But now the ruleset array will contain only one table
+* The decision inputs array will contain all of the conditions listed in the table
+* The decision outputs array will contain all the actions listed in the table
+* Test cases will be generated for the single table only using the inputs specified
 
 Normally you would perform validation on individual tables (as you create them) and once all the tables are created you would perform validation on the entire decision and all its tables
 
 However there are some additional options that you can use
 
-## Multiple decisions 
+## 3. Send Multiple Decisions 
 Because the json file has an array for decisions you can send it more than one decision at the same time.
-Each of these decisions can be a single table or a complete set of tables for a decision or any arbitrary collection of tables
-Each decision in the decisions array needs to follows the requirements listed above in #1 or #2
+* Each of these decisions can be a single table or a complete set of tables for a decision or any arbitrary set of tables
+* Each decision in the decisions array needs to follows the requirements listed above in #1 or #2
+* Each of these separate decisions would need its own separate inputs array listing the relevant inputs to that particular decision.
+* Test cases will be generated based on the inputs specified
+
+For a DMN model you could divide up the tables into separate decisions and send them to validator as separate entries in the decisions array. 
 
 When you send multiple decisions to the validator it will apply all of its analysis rules to the entire set of rules.
+
 This means that if there are conflicts across decisions these will be detected.
+
+Example
+Suppose you have this decision model
+
+![image](https://github.com/user-attachments/assets/e0172028-4038-4770-b302-286c09c77d92)
+when you view the entire decision diagram you can validate the entire model - all the tables are sent the the validator as a single decision
+
+When you view an individual table such as this 
+
+![image](https://github.com/user-attachments/assets/206ef7b0-6167-470b-8ef3-0f6719efcf03)
+
+You can validate just that table.
+
+But its also possible to validate parts of the model.
+
+### Validate T1 and T2
+For example you might decide to validate just the tables in the red box
+
+![image](https://github.com/user-attachments/assets/ff348958-c97a-4fa7-8a8f-16e43b85e490)
+
+In this case you would send a single decision (in the decisions array) and only those two tables would be included in the ruleset array.
+
+The decision inputs in this case would be A, B and T3 (the result that would come from table 3 if it were present).
+
+Test cases will be generated far the variables A, B and T3
+
+### Validate T2 and T3
+Alternatively you might choose to validate this portion of the decision:
+
+![image](https://github.com/user-attachments/assets/8e289404-20c0-4434-a604-de4420ea1442)
+
+In this case the json decisions array will contain one decision that has the two tables T3 and T3 and the inputs array will contain B and C.
+
+Test cases will be generated for variables B and C
+
+### Validate T1+T2 and T3 as two separate decisions
+Finally you might decide to validate two decisions at the same time.
+
+In this case the json file would contain TWO decisions in the decisions array.
+
+The first would be for T1+T2 and the second would just be for T3
+
+![image](https://github.com/user-attachments/assets/3c4af2ed-1f6c-427e-bdd1-ef428220e15f)
+
+While this is technically possible its better to do two separate validations for the decision of interest rather than a single combined validation.
