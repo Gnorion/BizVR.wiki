@@ -135,55 +135,11 @@ Similarly when you pass in three separate decisions (T1 and T2 and T3)you get ba
 
 and if you add an extra rule to table 1 (T1 and T2 and T3 with more rules) then you will get more test cases
 ```
-Table 1: R1: if T2 = 'yes' and A > 0 then output is 'yes'    
-Table 1: R2: if T2 = 'no' and A < 0 then output is 'no'    
-Table 2: R1: if T1 = 'yes' and B > 0 then T2 is 'yes'    
-Table 3: R1: if C > 0 then T1 is 'yes'  
+DT1: R1: if T2 = 'yes' and A > 0 then output is 'yes'    
+DT1: R2: if T2 = 'no' and A < 0 then output is 'no'    
+DT2: R1: if T1 = 'yes' and B > 100 then T2 is 'yes'    
+DT2: R2: if T1 = 'no' and B < 100 then T2 is 'yes'    
+DT3: R1: if C in [0..100] then T1 is 'yes'   
 ```
+![image](https://github.com/user-attachments/assets/85175741-d9e5-4a25-94ed-b4ebcd5f186c)
 
-```
-{
-    "J31 testcases": {
-        "tab": "TEST CASES",
-        "title": "J31 Test Cases",
-        "summary": "6 test cases generated",
-        "test cases": [
-            {
-                "testid": "T1",
-                "decision": "Table 3 decision",
-                "C": 1
-            },
-            {
-                "testid": "T2",
-                "decision": "table 1 decision",
-                "T2": "yes",
-                "A": 1
-            },
-            {
-                "testid": "T3",
-                "decision": "table 1 decision",
-                "T2": "yes",
-                "A": -1
-            },
-            {
-                "testid": "T4",
-                "decision": "table 1 decision",
-                "T2": "no",
-                "A": 1
-            },
-            {
-                "testid": "T5",
-                "decision": "table 1 decision",
-                "T2": "no",
-                "A": -1
-            },
-            {
-                "testid": "T6",
-                "decision": "Table 2 decision",
-                "T1": "yes",
-                "B": 1
-            }
-        ]
-    }
-}
-```
