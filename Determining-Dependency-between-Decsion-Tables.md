@@ -33,11 +33,11 @@ It would seem that we need to parse the expressions used in a decision table to 
 We already do this at the entire decision level by means of the inputs and outputs arrays.
 
 Maybe we need to have inputs and outputs arrays for each table (containing only the variable names).
-Then instead of showing a table like this
+Then for a table like this
 
 ![image](https://github.com/user-attachments/assets/886e9026-baeb-4739-af8b-394cfdb1c2ef)
 
-like this in the diagram 
+which currently is displayed like this in the diagram 
 
 ![image](https://github.com/user-attachments/assets/089ccf16-b124-4362-9e92-753770c1fb89)
 
