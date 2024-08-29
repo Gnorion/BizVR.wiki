@@ -8,7 +8,7 @@ In BVR the dependency arrows are drawn automatically.
 However this currently only works when an explicit variable name in the condition of one table matches an explicit variable name in an action of another table.
 "explicit" = only the variable name is used by itself
 
-So in two simple tables like this with no epxressions
+So in two simple tables like this with no expressions
 
 ![image](https://github.com/user-attachments/assets/13e2df19-7b9c-452c-a342-11293abcc6a6)
 
