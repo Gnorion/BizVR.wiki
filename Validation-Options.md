@@ -141,5 +141,5 @@ DT2: R1: if T1 = 'yes' and B > 100 then T2 is 'yes'
 DT2: R2: if T1 = 'no' and B < 100 then T2 is 'yes'    
 DT3: R1: if C in [0..100] then T1 is 'yes'   
 ```
-![image](https://github.com/user-attachments/assets/85175741-d9e5-4a25-94ed-b4ebcd5f186c)
+![image](https://github.com/user-attachments/assets/65a41c46-d291-4dfa-ac54-1376b218a478)
 
