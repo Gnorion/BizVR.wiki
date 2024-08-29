@@ -1,3 +1,4 @@
+## The Problem
 Determining the dependency between two tables is an issue in both DMN and in BVR
 
 In DMN the user must manually draw dependency arrows. 
@@ -24,4 +25,24 @@ However, if the conditions or actions are expressions that have the variable nam
 ![image](https://github.com/user-attachments/assets/f7c9598b-aafb-4f94-b850-bb13376372db)
 ![image](https://github.com/user-attachments/assets/e5746584-35c5-4762-8b86-627157877deb)
 
-then the dependency is not discovered automatically
+then the dependency is not discovered automatically.
+
+## A Solution
+It would seem that we need to parse the expressions used in a decision table to extract a list of the input output variable names so they can be used for dependency analysis.
+
+We already do this at the entire decision level by means of the inputs and outputs arrays.
+
+Maybe we need to have inputs and outputs arrays for each table (containing only the variable names).
+Then instead of showing a table like this
+
+![image](https://github.com/user-attachments/assets/886e9026-baeb-4739-af8b-394cfdb1c2ef)
+
+like this in the diagram 
+
+![image](https://github.com/user-attachments/assets/089ccf16-b124-4362-9e92-753770c1fb89)
+
+we could show it more compactly like this (displaying only the variable names and not the detailed expressions)
+
+![image](https://github.com/user-attachments/assets/7d9aaca0-7d0b-43fd-a662-a57e565fc553)
+
+Where only the variable names are shown. To see the actual implementation expression you would click to open the table.
