@@ -47,6 +47,6 @@ we could show it more compactly like this (displaying only the variable names an
 
 Where only the variable names are shown. To see the actual implementation expression you would click to open the table.
 
-So maybe in the export json that gets sent to VV we might need to add something like this for each table (ruleset)
+So maybe in the export json that gets sent to VV we might need to add something like this for each table (ruleset) so it can see the actual variable names that are embedded in the expressions.
 
 ![image](https://github.com/user-attachments/assets/9d88a28f-becd-48c9-b12b-e91e05daf968)
