@@ -45,7 +45,7 @@ we could show it more compactly like this (displaying only the variable names an
 
 ![image](https://github.com/user-attachments/assets/7d9aaca0-7d0b-43fd-a662-a57e565fc553)
 
-Where only the variable names are shown. To see the actual implementation expression you would click to open the table.
+Where only the variable names are shown. To see the actual implementation expression you would click to open the table. This does mean that you would ONLY see inputs and outputs listed in the diagram. But I think that would make the diagram simpler - and you show the variables explicitly.
 
 So maybe in the export json that gets sent to VV we might need to add something like this for each table (ruleset) so it can see the actual variable names that are embedded in the expressions.
 
