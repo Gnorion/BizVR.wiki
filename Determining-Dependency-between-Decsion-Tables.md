@@ -5,7 +5,7 @@ In DMN the user must manually draw dependency arrows.
 This means they may either omit arrows when there is a dependency or they may add arrows when there is no real dependency
 
 In BVR the dependency arrows are drawn automatically. 
-However this currently only works when an explicit variable name in the condition of one table matches an explicit variable name in an action of a table.
+However this currently only works when an explicit variable name in the condition of one table matches an explicit variable name in an action of another table.
 "explicit" = only the variable name is used by itself
 
 So two tables like this
