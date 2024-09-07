@@ -50,5 +50,6 @@ W031 | DRG table-table arrow is not a real dependency  |  
 W032 | DRG input-table arrow is not a real dependency   |  
 W033 | Table-table dependency does not have an arrow in the DRG |
 W034 | Declared input (oval) has no arrow on the DRG |
+W035 | Multiple expressions set the same output variable|
 
 
