@@ -27,5 +27,5 @@ Since these functions are only defined for certain values of n and r we can make
 We could also add meaningful text messages to describe the errors more precisely
 
 ### FUNCTION: factorial(n)
-The factorial function might be defined like this (recurively)
+The factorial function might be defined like this (recursively)
 ![image](https://user-images.githubusercontent.com/116698180/199817137-a1d35bfb-c255-4448-b9c1-2a1ba686bd01.png)
