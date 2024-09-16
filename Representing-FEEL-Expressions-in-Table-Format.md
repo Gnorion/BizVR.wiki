@@ -1,5 +1,3 @@
-REPRESENTING DMN FEEL EXPRESSIONS IN TABLE FORMAT
- 
 I think we can improve the way we map expressions into BVR.
 ### Currently:
 1. the variables are identified and added as condition names
