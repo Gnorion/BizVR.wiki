@@ -6,7 +6,8 @@ E001 | Conflicting data types found in actions |  
 E002 | Conflicting data types found for conditions |  
 E003 | Conflicting conditions and actions |  
 E004 | Decision has no inputs |  
-E004 | Invalid DRG dependency |  Contact Tech Support
+E005 | Invalid DRG dependency |  Contact Tech Support
+E006 | Invalid range |Lower must be less than upper
 I001 | Entity contains an attribute with the same name |  Remove or rename
 I004 | Entity has duplicate attributes |  Remove or rename
 I005 | Entity has no attributes |  
