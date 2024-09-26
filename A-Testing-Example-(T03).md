@@ -72,7 +72,7 @@ e.g.
 
 ## Step 2 Add Table to Compare Actual and Expected
 Add a table like this to compare the actual results with the expected results.
-In this example we are only checking one result but you can check as many as necessary 
+In this example we are only checking the value of "eligible" but you can check as many as necessary 
 
 ![image](https://github.com/user-attachments/assets/9ee58fb7-a37b-4874-8bcd-e15d97a85024)
 
