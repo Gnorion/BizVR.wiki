@@ -31,15 +31,25 @@ So is there a way we can automate this?
 
 Yes, of course
 
-## Step 1 Create an expression that builds the test cases 
+## Step 1 (option 1) Create an expression that builds the test cases 
 You can copy the test cases from VV directly into the expression like this
 
 Just remember that inside an expression you do not put the double quotes around the property names:
 
 ![image](https://github.com/user-attachments/assets/f9a0b79d-fbad-4dbc-83d0-c7e36e97e834)
 
-## Step 2 Create a table (or expression) to extract one test case
-### Table
+then create an expression to extract a single test case from the list of test cases based on the id:
+
+![image](https://github.com/user-attachments/assets/242ac8ef-7a59-4da1-9074-c0e74930941e)
+
+Then (because the return values is a list):
+
+![image](https://github.com/user-attachments/assets/29eab642-b1b5-4b1b-bc14-5838c41dcb7d)
+
+
+## Step 1 (option 2) Create a table to set the test values
+This only requires a single table (compare with two expressions and a table for the other method) but you will have to enter the value into the table.
+With the other method you can just copy the json test cases directly into the expression
 The test id is the condition and the actions set the various values of the variables used in the business rules
 
 ![image](https://github.com/user-attachments/assets/29f00a66-3f85-49c9-9134-34b46d34f08c)
