@@ -54,7 +54,7 @@ The test id is the condition and the actions set the various values of the varia
 
 ![image](https://github.com/user-attachments/assets/29f00a66-3f85-49c9-9134-34b46d34f08c)
 
-Now, using ither of these methods you can feed a selected test case to the business rules:
+Now, using either of these methods you can feed a selected test case to the business rules:
 
 ![image](https://github.com/user-attachments/assets/191a1409-6ff5-4167-912f-d628d708e690)
 
@@ -75,3 +75,27 @@ Add a table like this to compare the actual results with the expected results.
 In this example we are only checking one result but you can check as many as necessary 
 
 ![image](https://github.com/user-attachments/assets/9ee58fb7-a37b-4874-8bcd-e15d97a85024)
+
+## Step 3 Run the Test Cases
+You can either manually run the test cases one at a time in the execution environment or use an external program to invoke the decision passing in the test case number.
+
+If you run test cases manually then you will see results like this
+
+![image](https://github.com/user-attachments/assets/8d0ea840-2c57-431a-bed9-ee619dca18d9)
+
+In this example we provide the input that will drive the expression that selects a test case
+
+![image](https://github.com/user-attachments/assets/4d387c45-ce18-44a4-a7c2-6e2bba33c33d)
+
+
+To select test cases from the decision table you just specify the value of N
+
+![image](https://github.com/user-attachments/assets/362b5178-bab4-47eb-88d1-f14e31022856)
+
+And then you can ignore the built in test cases entirely and specify your own test case:
+
+![image](https://github.com/user-attachments/assets/570d10b8-f031-4387-a21a-dec68ab2e354)
+
+NOTE: this input must be in json format - so the property names are in double quotes.
+Also you don't need to supply the testid and decision since they are not used
+ 
