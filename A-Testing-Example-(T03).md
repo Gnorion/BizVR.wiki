@@ -11,12 +11,12 @@ How should we go about testing it?
 If you run the validator it will suggest these test cases:
 ```
 "test cases": [
-{"testid": "Test1","decision": "T03","age": 19,"income": 74999},
-{"testid": "Test2","decision": "T03","age": 19,"income": 75000},
-{"testid": "Test3","decision": "T03","age": 17,"income": 74999},
-{"testid": "Test4","decision": "T03","age": 17,"income": 75000},
-{"testid": "Test5","decision": "T03","age": 66,"income": 74999},
-{"testid": "Test6","decision": "T03","age": 66,"income": 75000}
+{"testid": 1,"decision": "T03","age": 19,"income": 74999},
+{"testid": 2,"decision": "T03","age": 19,"income": 75000},
+{"testid": 3,"decision": "T03","age": 17,"income": 74999},
+{"testid": 4,"decision": "T03","age": 17,"income": 75000},
+{"testid": 5,"decision": "T03","age": 66,"income": 74999},
+{"testid": 6,"decision": "T03","age": 66,"income": 75000}
 ]
 ```
 You can then run these though the decision and check the result.
@@ -36,7 +36,7 @@ You can copy the test cases from VV directly into the expression like this
 
 Just remember that inside an expression you do not put the double quotes around the property names:
 
-![image](https://github.com/user-attachments/assets/f9a0b79d-fbad-4dbc-83d0-c7e36e97e834)
+![image](https://github.com/user-attachments/assets/2d01da42-339d-49d1-9b33-73424623e12b)
 
 then create an expression to extract a single test case from the list of test cases based on the id:
 
