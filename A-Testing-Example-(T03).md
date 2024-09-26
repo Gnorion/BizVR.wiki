@@ -8,7 +8,7 @@ with the following business rules
 
 How should we go about testing it?
 
-If you run the validator it will suggest these test cases:
+If you run the validator it will suggest these test cases (you can add more if you want)
 ```
 "test cases": [
 {"testid": 1,"decision": "T03","age": 19,"income": 74999},
