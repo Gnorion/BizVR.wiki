@@ -103,4 +103,4 @@ When you do this you should disconnect the expression and table that supply inte
 
 If you run test cases manually then you will see results like this
  
-![image](https://github.com/user-attachments/assets/971a7179-a261-4f36-9137-665b8cb62fef)
+![image](https://github.com/user-attachments/assets/74d3a5ee-d567-4a58-985c-5a3a927fddda)
