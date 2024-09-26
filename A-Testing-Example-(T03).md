@@ -79,8 +79,6 @@ In this example we are only checking one result but you can check as many as nec
 ## Step 3 Run the Test Cases
 You can either manually run the test cases one at a time in the execution environment or use an external program to invoke the decision passing in the test case number.
 
-If you run test cases manually then you will see results like this
-
 ![image](https://github.com/user-attachments/assets/8d0ea840-2c57-431a-bed9-ee619dca18d9)
 
 In this example we provide the input that will drive the expression that selects a test case
@@ -98,4 +96,13 @@ And then you can ignore the built in test cases entirely and specify your own te
 
 NOTE: this input must be in json format - so the property names are in double quotes.
 Also you don't need to supply the testid and decision since they are not used
+
+When you do this you should disconnect the expression and table that supply internal test cases so only the values you supply as input are used
+
+![image](https://github.com/user-attachments/assets/7554428a-5a54-49ad-a18a-410e57b679d1)
+
+
+## Step 4 Review Results
+
+If you run test cases manually then you will see results like this
  
