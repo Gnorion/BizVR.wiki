@@ -87,9 +87,9 @@ To select test cases from the decision table you just specify the value of N
 
 ![image](https://github.com/user-attachments/assets/362b5178-bab4-47eb-88d1-f14e31022856)
 
-And then you can ignore the built in test cases entirely and specify your own test case:
+And then another option is to ignore the built in test cases entirely and specify your own test case:
 
-![image](https://github.com/user-attachments/assets/570d10b8-f031-4387-a21a-dec68ab2e354)
+![image](https://github.com/user-attachments/assets/7d1e0402-272a-4a3a-ad11-802ea6b97e79)
 
 NOTE: this input must be in json format - so the property names are in double quotes.
 Also you don't need to supply the testid and decision since they are not used
