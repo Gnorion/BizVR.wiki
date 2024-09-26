@@ -74,7 +74,7 @@ e.g.
 Add a table like this to compare the actual results with the expected results.
 In this example we are only checking the value of "eligible" but you can check as many as necessary 
 
-![image](https://github.com/user-attachments/assets/e0d84476-cd74-42c9-8fe4-ac1c428f5adb)
+![image](https://github.com/user-attachments/assets/63c36ff3-8517-4cea-a86d-2609f289698a)
 
 ## Step 3 Run the Test Cases
 You can either manually run the test cases one at a time in the execution environment or use an external program to invoke the decision passing in the test case number.
@@ -103,4 +103,4 @@ When you do this you should disconnect the expression and table that supply inte
 
 If you run test cases manually then you will see results like this
  
-![image](https://github.com/user-attachments/assets/1d4af397-de08-41ce-8837-9e1cac1910ac)
+![image](https://github.com/user-attachments/assets/971a7179-a261-4f36-9137-665b8cb62fef)
