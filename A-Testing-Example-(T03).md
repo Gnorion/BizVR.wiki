@@ -28,3 +28,20 @@ This is not a problem with just six test cases, but suppose you had hundreds.
 And don't forget you will need to rerun all of these tests every time you make a change to the rules.
 
 So is there a way we can automate this?
+
+Yes, of course
+
+## Step 1 Create an expression that builds the test cases 
+You can copy the test cases from VV directly into the expression like this
+
+Just remember that inside an expression you do not put the double quotes around the property names:
+
+![image](https://github.com/user-attachments/assets/f9a0b79d-fbad-4dbc-83d0-c7e36e97e834)
+
+## Step 2 Create a table (or expression) to extract one test case
+### Table
+The test id is the condition and the actions set the various values of the variables used in the business rules
+
+![image](https://github.com/user-attachments/assets/29f00a66-3f85-49c9-9134-34b46d34f08c)
+
+
