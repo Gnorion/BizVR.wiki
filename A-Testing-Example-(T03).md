@@ -74,7 +74,7 @@ e.g.
 Add a table like this to compare the actual results with the expected results.
 In this example we are only checking the value of "eligible" but you can check as many as necessary 
 
-![image](https://github.com/user-attachments/assets/9ee58fb7-a37b-4874-8bcd-e15d97a85024)
+![image](https://github.com/user-attachments/assets/e0d84476-cd74-42c9-8fe4-ac1c428f5adb)
 
 ## Step 3 Run the Test Cases
 You can either manually run the test cases one at a time in the execution environment or use an external program to invoke the decision passing in the test case number.
