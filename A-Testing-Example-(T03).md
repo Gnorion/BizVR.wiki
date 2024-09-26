@@ -32,7 +32,7 @@ So is there a way we can automate this?
 Yes, of course
 
 ## Step 1 (option 1) Create an expression that builds the test cases 
-You can copy the test cases from VV directly into the expression like this
+You can copy the test cases from VV directly into the expression like this. Just add the expected results if you want to automate the checking.
 
 Just remember that inside an expression you do not put the double quotes around the property names:
 
