@@ -54,4 +54,19 @@ The test id is the condition and the actions set the various values of the varia
 
 ![image](https://github.com/user-attachments/assets/29f00a66-3f85-49c9-9134-34b46d34f08c)
 
+Now, using ither of these methods you can feed a selected test case to the business rules:
+
+![image](https://github.com/user-attachments/assets/191a1409-6ff5-4167-912f-d628d708e690)
+
+In order to execute every test case you just need something that can invoke the decision in a loop passing it the various test ids one at a time.
+The calling program doesn't need to know what the test cases are - it just needs to know how many.
+
+And it can find that out by initially invoking the decision and executing the expression named "get number of test cases"
+
+![image](https://github.com/user-attachments/assets/d7d8647f-af38-4e17-bff8-bbf48c1cb564)
+
+which will return the number of test cases that are available to be run:
+e.g.
+
+![image](https://github.com/user-attachments/assets/b65cdbb5-56e2-4d94-b86e-b7d813fa70c2)
 
