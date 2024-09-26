@@ -79,12 +79,9 @@ In this example we are only checking the value of "eligible" but you can check a
 ## Step 3 Run the Test Cases
 You can either manually run the test cases one at a time in the execution environment or use an external program to invoke the decision passing in the test case number.
 
-![image](https://github.com/user-attachments/assets/8d0ea840-2c57-431a-bed9-ee619dca18d9)
-
-In this example we provide the input that will drive the expression that selects a test case
+In this example we provide the test case number ("atest") that will drive the expression that selects a test case
 
 ![image](https://github.com/user-attachments/assets/4d387c45-ce18-44a4-a7c2-6e2bba33c33d)
-
 
 To select test cases from the decision table you just specify the value of N
 
