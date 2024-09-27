@@ -104,3 +104,5 @@ When you do this you should disconnect the expression and table that supply inte
 If you run test cases manually then you will see results like this
  
 ![image](https://github.com/user-attachments/assets/74d3a5ee-d567-4a58-985c-5a3a927fddda)
+
+If you use the generic test case handler then these results will be passed back to the handler where you can create some summary statistics.
