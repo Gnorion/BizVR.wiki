@@ -15,3 +15,5 @@ Its possible to create a DMN model that can handle the testing of many decisions
 In order to use this framework you just need to add a few things to the model that is to be tested:
 
 ![image](https://github.com/user-attachments/assets/8b660766-81f0-4cc1-b35e-9aabc18bfc04)
+
+[[Example]](https://github.com/Gnorion/BizVR/wiki/A-Testing-Example-(T03))
