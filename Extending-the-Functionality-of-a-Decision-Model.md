@@ -48,6 +48,7 @@ puts Net::HTTP.get(URI('https://jsonplaceholder.typicode.com/posts/1'))
 
 ## Use the (non-standard) invoke function in FEEL
 This is only for invoking other DMN models
+
 ![image](https://github.com/user-attachments/assets/8ec78a7a-d7d3-4808-aff3-0af22639c6c8)
 
 
