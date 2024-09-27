@@ -39,7 +39,7 @@ else:
     print(f"Failed to retrieve data: {response.status_code}")
 
 ```
-Or if you select Ruby as the langauge:
+Or if you select Ruby as the language:
 ```
 require 'net/http'
 puts Net::HTTP.get(URI('https://jsonplaceholder.typicode.com/posts/1'))
