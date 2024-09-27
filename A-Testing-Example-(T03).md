@@ -77,7 +77,7 @@ In this example we are only checking the value of "eligible" but you can check a
 ![image](https://github.com/user-attachments/assets/63c36ff3-8517-4cea-a86d-2609f289698a)
 
 ## Step 3 Run the Test Cases
-You can either manually run the test cases one at a time in the execution environment or use an external program to invoke the decision passing in the test case number or use the generic DMN Test Case Handler (
+You can either manually run the test cases one at a time in the execution environment or use an external program to invoke the decision passing in the test case number or use the generic DMN Test Case Handler ([[Generic Test Case Handler Modeled in DMN]])
 
 In this example we provide the test case number ("atest") that will drive the expression that selects a test case
 
