@@ -53,3 +53,4 @@ puts Net::HTTP.get(URI('https://jsonplaceholder.typicode.com/posts/1'))
 ## Summary
 ![image](https://github.com/user-attachments/assets/73637661-8d01-4b96-ab81-3110d00f91e4)
 
+[Sample Model](https://github.com/Gnorion/DMN-forum/blob/main/T00%20Extending%20DMN%20Models%20export%20(83).dmn)
