@@ -1,6 +1,9 @@
 While the decision table handles most situations for rule modeling, there are times when you need extra functionality.
+
 There are several ways to add this.
+
 The first is just to add an expression box and then use the FEEL language to code the extra functionality.
+
 But there are other options
 
 ## Import an existing decision into yours (as a BKM)
@@ -36,6 +39,17 @@ else:
     print(f"Failed to retrieve data: {response.status_code}")
 
 ```
+Or if you select Ruby as the langauge:
+```
+require 'net/http'
+puts Net::HTTP.get(URI('https://jsonplaceholder.typicode.com/posts/1'))
+
+```
 
 ## Use the (non-standard) invoke function in FEEL
 ![image](https://github.com/user-attachments/assets/8ec78a7a-d7d3-4808-aff3-0af22639c6c8)
+
+
+## Summary
+![image](https://github.com/user-attachments/assets/73637661-8d01-4b96-ab81-3110d00f91e4)
+
