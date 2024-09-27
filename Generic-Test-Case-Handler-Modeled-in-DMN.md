@@ -16,4 +16,7 @@ In order to use this framework you just need to add a few things to the model th
 
 ![image](https://github.com/user-attachments/assets/8b660766-81f0-4cc1-b35e-9aabc18bfc04)
 
+![image](https://github.com/user-attachments/assets/2a7fc38f-3825-4649-9593-da43ead03217)
+
+
 [[Example of a (self) Testable Decision Model]](https://github.com/Gnorion/BizVR/wiki/A-Testing-Example-(T03))
