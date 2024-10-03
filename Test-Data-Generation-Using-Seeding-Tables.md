@@ -1,8 +1,11 @@
-So, when a table is using embedded variables (in this case inside a function) that are not directly tested against literal values like this:
+The automatic test generation feature works by looking for literal values against which explicit named variables are tested and then adjusting the values up or down as necessary to satisfy the rule conditions.
+However, when a table is using embedded variables (in this case inside a function) that are not directly tested against literal values like this:
 
 ![image](https://github.com/user-attachments/assets/78474f80-1423-4f29-97e8-19a2f75a4a32)
 
-VV has no way to know what are reasonable input values for a and b so instead you can create a seeding table like this
+There is no easy way to know what are reasonable input values for a and b. 
+
+In such a case you can create a seeding table like this
 
 ![image](https://github.com/user-attachments/assets/26f5ed87-074f-4b63-a262-64238e890339)
 
