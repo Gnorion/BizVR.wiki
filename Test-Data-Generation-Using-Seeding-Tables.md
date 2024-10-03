@@ -1,9 +1,9 @@
 The automatic test generation feature works by looking for literal values against which explicit named variables are tested and then adjusting the values up or down as necessary to satisfy the rule conditions.
 However, when a table is using embedded variables (in this case inside a function) that are not directly tested against literal values like this:
 
-![image](https://github.com/user-attachments/assets/78474f80-1423-4f29-97e8-19a2f75a4a32)
+![image](https://github.com/user-attachments/assets/11622fdb-7d31-4160-8cb4-432755ec63a2)
 
-There is no easy way to know what are reasonable input values for a and b. 
+There is no easy way to know what are reasonable input values for a and b. You have to know what the function is doing to figure that out.
 
 In such a case you can create a seeding table like this
 
@@ -32,17 +32,17 @@ Also you can control which variables are used simply by including or excluding a
 
 If there's no oval then the corresponding seeding values will be ignored.
 
-![image](https://github.com/user-attachments/assets/b7d82fe8-8744-4b76-a87a-f7ca4a009d4b)
+![image](https://github.com/user-attachments/assets/ca69b8f6-b2f1-4845-8b94-1f3291a8b1ff)
 
 The ovals don't actually even need to have dependency arrows for this to work.
 
 Explicit variables that do have literal test values will be added to the combinations if there's an oval present
 
-![image](https://github.com/user-attachments/assets/02a3848a-da87-4049-ba00-a52b2f69d787)
+![image](https://github.com/user-attachments/assets/d8d26d2d-0467-4460-a895-1435473f5030)
 
 eg  for this DRD 
 
-![image](https://github.com/user-attachments/assets/3e81b36f-d6ee-4043-8664-b7e115f94b62)
+![image](https://github.com/user-attachments/assets/b5eb93de-65ca-4168-b3e5-a289271e7f9d)
 
 we now get 8 test cases (the original a + b cases) combined with the new c cases (that come directly from the rules)
 ``` 
