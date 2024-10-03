@@ -52,5 +52,6 @@ W032 | DMN DRG input-table arrow is not a real dependency   |  
 W033 | DMN Table-table dependency does not have an arrow in the DRG |
 W034 | DMN Declared input (oval) has no arrow on the DRG |
 W035 | DMN Multiple expressions set the same output variable|
+W036 | DMN Variable named "action" may indicate a missing variable|Ensure that all tables specify an output name
 
 
