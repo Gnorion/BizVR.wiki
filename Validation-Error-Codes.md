@@ -46,12 +46,12 @@ W025 | Missing rules exceeds specified limit |  
 W026 | Rule action values conflict |  
 W027 | Rule action data type conflict |  
 W028 | Conditions form a tautology for attribute |  
-W030 | Rule contains a tautology |  
-W031 | DMN DRG table-table arrow is not a real dependency  |  
-W032 | DMN DRG input-table arrow is not a real dependency   |  
-W033 | DMN Table-table dependency does not have an arrow in the DRG |
-W034 | DMN Declared input (oval) has no arrow on the DRG |
-W035 | DMN Multiple expressions set the same output variable|
+W030 | Rule contains a tautology |  Its always true regardless of the values
+W031 | DMN DRG table-table arrow is not a real dependency  |  You may still need the arrow to ensure the lower table executes
+W032 | DMN DRG input-table arrow is not a real dependency   |  The input in not used by the table you connected it to
+W033 | DMN Table-table dependency does not have an arrow in the DRG |This may prevent execution. If tables are dependent then they should be connected
+W034 | DMN Declared input (oval) has no arrow on the DRG |The model will still execute but its better to be explicit about where the inputs go
+W035 | DMN Multiple expressions set the same output variable|There is a risk that one expression may overwrite the results of the other
 W036 | DMN Variable named "action" may indicate a missing variable|Ensure that all tables specify an output name
 
 
