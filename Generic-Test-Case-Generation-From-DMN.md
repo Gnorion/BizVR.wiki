@@ -35,3 +35,4 @@ For example suppose you say "Today I will run tests just on females"
 All you need to do is edit the gender table and remove "male" and all your test cases will be for females.
 
 
+At the moment you would need to create such a generic model manually - but in principal it should be possible to create some of it automatically by introspecting the models to be tested. It could be et up initially based on the variables in the models and their values but then those values could be modified to suit the testing requirements
