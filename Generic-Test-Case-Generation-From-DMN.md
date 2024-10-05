@@ -11,6 +11,8 @@ it only works with tables - not FEEL expressions
 
 However, I figured out a way around those limitations and that is to generate the test data from a separate model that does not depend on the actual rules or expressions . One advantage of this approach is that a business user assigned to testing can create bulk test cases without being able to peek inside the rules and cheat.
 
+You can of course insert these test data generation tables into the business model in addition to keeping them separate.
+
 The model looks like this:
 
 ![image](https://github.com/user-attachments/assets/74af347b-d5e1-4395-a612-85480820b884)
