@@ -5,7 +5,7 @@ CODE | DESCRIPTION | DETAIL
 E001 | Conflicting data types found in actions |  
 E002 | Conflicting data types found for conditions |  
 E003 | Conflicting conditions and actions |  
-E004 | Decision has no inputs |  
+E004 | Decision has no inputs |  replace with W037,W038,W039
 E005 | Invalid DRG dependency |  Contact Tech Support
 E006 | Invalid range |Lower must be less than upper
 I001 | Entity contains an attribute with the same name |  Remove or rename
@@ -53,5 +53,8 @@ W033 | DMN Table-table dependency does not have an arrow in the DRG |This may pr
 W034 | DMN Declared input (oval) has no arrow on the DRG |The model will still execute but its better to be explicit about where the inputs go
 W035 | DMN Multiple expressions set the same output variable|There is a risk that one expression may overwrite the results of the other
 W036 | DMN Variable named "action" may indicate a missing variable|Ensure that all tables specify an output name
+W037 | BVR Model has no specified input variables
+W038 | DMN Model has no explicit input variables (ovals)
+W039 | DMN Model has no implicit input variables
 
 
