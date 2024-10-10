@@ -26,11 +26,11 @@ W004 | Rule has no conditions |  
 W005 | Table has no rules |  
 W007 | Decision has no tables |  
 W008 | Project has no decisions |  
-W009 | Attribute tested but never set |  
-W010 | Attribute set but never tested |  
-W011 | Decision inputs never referenced |  
-W012 | Decision has no outputs |  
-W013 | Decision input is modified by a rule |  
+W009 | Attribute tested but never set | the attribute is not the output of any rule and is not declared as a decision inpu 
+W010 | Attribute set but never tested | no rule tests this attribute. this is ok if its a decision output 
+W011 | Decision inputs never referenced |  input variables were declared but never referenced
+W012 | Decision has no outputs |  no outputs are specified for this decision
+W013 | Decision input is modified by a rule |  a rule modifies the value of a declared input variable. make sure this is what you intend
 W014 | Rule has conflicting actions |  
 W015 | Rule has mutually exclusive conditions |  
 W016 | Rule  has repeated attributes |  
@@ -42,9 +42,9 @@ W021 | Attribute has overlapping conditions |  
 W022 | Attribute tested for a value that is never set |  
 W023 | Unidentified expression in an input |  
 W024 | Unidentified expression in a rule |  
-W025 | Missing rules exceeds specified limit |  
+W025 | Missing rules exceeds specified limit | if you need to see more missing rules, increase the limit by using the settings table
 W026 | Rule action values conflict |  
-W027 | Rule action data type conflict |  
+W027 | Rule action data type conflict |  For DMN this may be ok
 W028 | Conditions form a tautology for attribute |  
 W030 | Rule contains a tautology |  Its always true regardless of the values
 W031 | DMN DRG table-table arrow is not a real dependency  |  You may still need the arrow to ensure the lower table executes
