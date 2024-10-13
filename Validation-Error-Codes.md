@@ -56,5 +56,6 @@ W036 | DMN Variable named "action" may indicate a missing variable|Ensure that a
 W037 | BVR Model has no specified input variables
 W038 | DMN Model has no explicit input variables (ovals)
 W039 | DMN Model has no implicit input variables
+W040 | Duplicate Table Names| Tables ideally should have different names if they contain different logic
 
 
