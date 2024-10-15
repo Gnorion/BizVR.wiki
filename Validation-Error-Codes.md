@@ -8,6 +8,8 @@ E003 | Conflicting conditions and actions |  
 E004 | Decision has no inputs |  replace with W037,W038,W039
 E005 | Invalid DRG dependency |  Contact Tech Support
 E006 | Invalid range |Lower must be less than upper
+E007 | Data type of an attribute does not match the data type of a test value in a rule|
+E008 | An attribute is tested in different rules using incompatible data types|
 I001 | Entity contains an attribute with the same name |  Remove or rename
 I004 | Entity has duplicate attributes |  Remove or rename
 I005 | Entity has no attributes |  
