@@ -1,4 +1,4 @@
-POSITIVE/NEGATIVE TEST CASES
+## POSITIVE/NEGATIVE TEST CASES
 
 Looks like we can do this.
 
@@ -55,3 +55,16 @@ For example a table like this will add values 10 and 16 for variable "a" and val
 ![image](https://github.com/user-attachments/assets/6b877ee6-76f3-4867-87b8-f51ddf95a49e)
 
 This technique can also be used when the rules don't actually have any literal values (such as the eHarmony or scheduling models) and are simply comparing values supplied in the input data. VV cannot generate test cases from the rules since there are no values. But it can use the seeding data to generate cases since that contains actual literal values.
+
+
+
+## MORE THOUGHTS ON TEST CASES
+There may be several options for the user to pick from when generating test cases:
+no text cases
++ case only - generated from the actual values used in the rules
+- cases only - generated from the gaps in the values used in the rules
++ and - cases combined - all combinations of every possible value (may be very large)
+exception cases (user needs to specify the exception values to be considered)
+Seeded values (user optionally provides extra values for testing
+Pinned values (user narrows the choice of values for some attributes e.g only test cases where age=18)
+we may need to experiment with this a bit to see what makes most sense
