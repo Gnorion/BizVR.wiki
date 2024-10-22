@@ -13,7 +13,7 @@
             "target id" : "Decision_1gw5n26",             // blank for "model"
             "id" : "xxx-xxx-xxx",                         // unique id (supplied by BVR)
             "input method" : "EXPLICIT",                  // method of identifying input variables. "EXPLICIT"=use ovals; "IMPLICIT"=infer inputs
-            "limit" : "500",                              // requested maximum number of test cases
+            "limit" : 500,                                // requested maximum number of test cases
             "type" : "+",                                 // type of test cases (+,-, etc)
 	    "message":"the test case limit was exceeded, please increase the value",
             "test cases" : [
