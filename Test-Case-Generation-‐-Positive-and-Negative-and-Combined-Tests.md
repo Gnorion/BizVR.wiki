@@ -35,12 +35,12 @@ When the rules get a bit more complex it starts to look like this
 positive test cases (one value for age x 2 values for income)
 
 ![image](https://github.com/user-attachments/assets/9a71a307-8420-45b5-a3f2-fed032df9487)
+
 negative test cases (2 missing values for age x one missing value for income 1000 exactly)
-
-
 
 ![image](https://github.com/user-attachments/assets/24ecbe10-6790-4212-bc02-aa5c4b4279ea)
 
+### COMBINED POSITIVE AND NEGATIVE TESTS
 If we merged the + and - test cases into a single set then we'd get 9 test cases. (3 values of age x 3 values of income).
 
 ![image](https://github.com/user-attachments/assets/d93ec3f3-d3ed-48a0-b0bc-4985b7cc6abe)
