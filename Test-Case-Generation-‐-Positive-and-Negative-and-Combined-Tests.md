@@ -92,6 +92,8 @@ TCG by rule will has less test cases but will be less rigorous. May be a good pl
 
 ![image](https://github.com/user-attachments/assets/ef4784fb-074e-4ba1-a1c7-64aed36c49be)
 
-![image](https://github.com/user-attachments/assets/c81a6711-f66e-438c-8a57-8cda24f9d59f)
+![image](https://github.com/user-attachments/assets/3040117c-94b8-4f57-a391-bb9e6d345111)
 
-
+Number of positive test required  = 2 [age(1) x income(2) x dob(1)]
+Number of negative tests required = 4 [age(2) x income(1) x dob(2)]
+Number of combined tests required =27 [age(3) x income(3) x dob(3)]
