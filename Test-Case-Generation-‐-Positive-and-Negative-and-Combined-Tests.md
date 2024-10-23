@@ -86,7 +86,7 @@ Currently we generate all combinations (which can result in a lot of test cases)
 
 TCG by rule will has less test cases but will be less rigorous. May be a good place for the user to start testing.
 
-### Another Example of the Difference Between Positive, Negative and both Tests
+### Another Example of the Difference Between Positive, Negative and Combined Tests
 
 ![image](https://github.com/user-attachments/assets/14d5354e-737b-4fae-855e-f4ff406f646e)
 
