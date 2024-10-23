@@ -90,4 +90,8 @@ TCG by rule will has less test cases but will be less rigorous. May be a good pl
 
 ![image](https://github.com/user-attachments/assets/14d5354e-737b-4fae-855e-f4ff406f646e)
 
+![image](https://github.com/user-attachments/assets/ef4784fb-074e-4ba1-a1c7-64aed36c49be)
+
+![image](https://github.com/user-attachments/assets/c81a6711-f66e-438c-8a57-8cda24f9d59f)
+
 
