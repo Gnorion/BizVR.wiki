@@ -32,11 +32,10 @@ When the rules get a bit more complex it starts to look like this
 
 ![image](https://github.com/user-attachments/assets/ef03b891-93e6-4164-aa4b-06fe08880987)
 
-+ test cases (one value for age x 2 values for income)
+positive test cases (one value for age x 2 values for income)
 
 ![image](https://github.com/user-attachments/assets/9a71a307-8420-45b5-a3f2-fed032df9487)
-
--test cases (2 missing values for age x one missing value for income 1000 exactly)
+negative test cases (2 missing values for age x one missing value for income 1000 exactly)
 
 
 
