@@ -47,7 +47,8 @@ If we merged the + and - test cases into a single set then we'd get 9 test cases
 ![image](https://github.com/user-attachments/assets/cdf3a0be-469e-4d93-b1d4-5a831f84e49e)
 ![image](https://github.com/user-attachments/assets/fc3e0b80-8f71-43de-97c5-4c31f409f52a)
 
-Note only tests 1,2,5,8 will produce output. The others are not covered by the rules.
+Note only tests 1,2,5,8 will produce output since there are actual rules for those cases. The others are not covered by the rules.
+
 So generating separate sets will reduce the number of test cases required but its no longer testing every possible combination.
 
 User must decide what is important.
