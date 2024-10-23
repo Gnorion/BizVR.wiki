@@ -44,9 +44,10 @@ When the rules get a bit more complex it starts to look like this
 
 If we merged the + and - test cases into a single set then we'd get 9 test cases. (3 values of age x 3 values of income).
 
+![image](https://github.com/user-attachments/assets/d93ec3f3-d3ed-48a0-b0bc-4985b7cc6abe)
 ![image](https://github.com/user-attachments/assets/cdf3a0be-469e-4d93-b1d4-5a831f84e49e)
 ![image](https://github.com/user-attachments/assets/fc3e0b80-8f71-43de-97c5-4c31f409f52a)
-![image](https://github.com/user-attachments/assets/d93ec3f3-d3ed-48a0-b0bc-4985b7cc6abe)
+
 
 So generating separate sets will reduce the number of test cases required but its no longer testing every possible combination.
 
