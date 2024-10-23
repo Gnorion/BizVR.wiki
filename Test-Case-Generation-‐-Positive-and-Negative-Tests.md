@@ -45,6 +45,8 @@ When the rules get a bit more complex it starts to look like this
 If we merged the + and - test cases into a single set then we'd get 9 test cases. (3 values of age x 3 values of income).
 
 ![image](https://github.com/user-attachments/assets/cdf3a0be-469e-4d93-b1d4-5a831f84e49e)
+![image](https://github.com/user-attachments/assets/fc3e0b80-8f71-43de-97c5-4c31f409f52a)
+![image](https://github.com/user-attachments/assets/d93ec3f3-d3ed-48a0-b0bc-4985b7cc6abe)
 
 So generating separate sets will reduce the number of test cases required but its no longer testing every possible combination.
 
@@ -55,8 +57,6 @@ Also if the user decides additional values would be useful they can easily add t
 For example a table like this will add values 10 and 16 for variable "a" and values 5 and 15 for variable "b" in addition to whatever the business rules are testing.
 
 ![image](https://github.com/user-attachments/assets/6b877ee6-76f3-4867-87b8-f51ddf95a49e) 
-![image](https://github.com/user-attachments/assets/fc3e0b80-8f71-43de-97c5-4c31f409f52a)
-![image](https://github.com/user-attachments/assets/d93ec3f3-d3ed-48a0-b0bc-4985b7cc6abe)
 
 This technique can also be used when the rules don't actually have any literal values (such as the eHarmony or scheduling models) and are simply comparing values supplied in the input data. VV cannot generate test cases from the rules since there are no values. But it can use the seeding data to generate cases since that contains actual literal values.
 
