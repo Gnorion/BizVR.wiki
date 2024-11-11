@@ -2,6 +2,10 @@ Suppose we want to test this rule in isolation from all other rules.
 
 ![image](https://github.com/user-attachments/assets/9eb62dd8-e8b6-449d-a11a-63df504e5f54)
 
+NOTE: VV will alert you to this
+E006 ERROR: Invalid range found.
+Ruleset: TC17B rule: R1 value: (20..20). Lower value must be strictly less than the upper
+
 How many test cases are required and what are they?
 
 ## Positive Test cases
