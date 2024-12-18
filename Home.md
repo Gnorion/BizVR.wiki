@@ -6,9 +6,9 @@
 * [[Index 2023 08 17]]
 
 Other Wiki Links
-* https://github.com/AionNext/BizVR/wiki
-* https://github.com/AionNext/BizCod/wiki
-* https://github.com/AionNext/BizOnt/wiki
+* https://github.com/Gnorion/BizVR/wiki
+* https://github.com/Gnorion/BizCod/wiki
+* https://github.com/Gnorion/BizOnt/wiki
 * https://github.com/Gnorion/bizDMN-forum
 * https://github.com/Gnorion/bizDMN-Examples
 * https://github.com/Gnorion/bizDMN-Challenges
