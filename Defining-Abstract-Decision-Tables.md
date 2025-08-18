@@ -8,8 +8,12 @@ In this scheduling example, the table matches resources to tasks based on the ru
 In the abstract decision there is no implementation of this function.
 
 To use this abstract decision the user will:
-Create his own business entities as subclasses of Resources and Task (using the inheritance mechanism)
+
+1. Create his own business entities as subclasses of Resources and Task (using the inheritance mechanism)
+
 ![image](https://github.com/Gnorion/BizVR/assets/75703354/0d2abb28-94b0-42f0-9a10-fb1c053641cc)
+
+2. Create his own problems specific definition of the canPerform function
 
 The abstract table might look like this:
 
