@@ -83,7 +83,7 @@ These are the three conditions and price as the single action. These are names o
 <img width="591" height="165" alt="image" src="https://github.com/user-attachments/assets/a5398601-b8c1-473b-acc3-66e224dbbb1c" />
 
 
-### 16. Now add two more rule columns by clicking on a rule column heading:
+### 12. Now add two more rule columns by clicking on a rule column heading:
 
 <img width="347" height="198" alt="image" src="https://github.com/user-attachments/assets/dbdfcfc6-cdc4-4ca7-9afb-f2938c1ccb62" />
 
@@ -91,16 +91,33 @@ These are the three conditions and price as the single action. These are names o
 
 
 
-### 17. Now complete the table by filling in the rules. Don't forget to save it
+### 13. Now complete the table by filling in the rules. Don't forget to save it
 
 
 <img width="670" height="171" alt="image" src="https://github.com/user-attachments/assets/2f8c51fc-6775-46e1-9649-5826583941d1" />
 
 
-### 18. Click on the Decision name to see the overall diagram of the decision. It will jusy have the one table:
+### 14. Click on the Decision name to see the overall diagram of the decision. It will just have the one table and will display the inputs and outputs to that particular table. Currently they are the same as the inputs and outputs to the entire decision but as you add more tables you will see different inputs and outputs depending on what each table is doing
 
 
 <img width="480" height="326" alt="image" src="https://github.com/user-attachments/assets/bce4c342-0bc1-4a1c-b210-3b56582bd6b9" />
+
+### 15. At this point you can run the validator to see if there are any problems
+
+<img width="395" height="54" alt="image" src="https://github.com/user-attachments/assets/1cb4b6d3-c0ce-4634-ac47-e05fbede8b18" />
+
+### 16. The validator will identify some issues
+
+In the completeness section it will tell you that you have no rules for values other than the one you explicitly listed.
+
+<img width="199" height="75" alt="image" src="https://github.com/user-attachments/assets/3d44bdaf-7f60-4246-96a1-49b6a6078c4f" />
+
+This may be ok if you know that no other values will be sent to the rules. But if other values might show up then its a good idea to add rules to deal with that situation (perhaps with an error message)
+
+For example:
+
+<img width="834" height="236" alt="image" src="https://github.com/user-attachments/assets/910259e9-a607-4583-889b-a844a552967b" />
+
 
 
 
