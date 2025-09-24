@@ -40,6 +40,7 @@ This workspace belongs to your user account. No one else can see the content of 
 
 ### 6. It will show up like this
 <img width="890" height="210" alt="image" src="https://github.com/user-attachments/assets/3dead0de-e55d-47ee-a8ea-1a114aeee221" />
+
 ### 7. Select it and click **create new project**. Give the project a name and click **create**
 
 ### 8. Select the project and click **create new component**, give it a name and click **create**
@@ -53,19 +54,7 @@ Notice that you can name the inputs and outputs for this component. You can upda
 <img width="1010" height="179" alt="image" src="https://github.com/user-attachments/assets/28385992-1d5a-4993-85f7-8eb44f636d31" />
 
 
-Click Create. Now your screen should look like this:
-
-![image](https://github.com/Gnorion/BizVR/assets/116698180/7d64ae3b-74ff-400d-b262-ae951dc5c913)
-
-### 11 Click on Table to create a decision table
-
-![image](https://github.com/Gnorion/BizVR/assets/116698180/2e658c07-dc39-4bd4-a769-4f081fcc4b3f)
-
-The diagram will look lik this
-
-![image](https://github.com/Gnorion/BizVR/assets/116698180/5f43350d-dfe3-4e01-b58b-2a488dffc4a0)
-
-### 12. Now click on this decision table to enter its details (you can also add more empty decision tables and give them names)
+### 10. Now click on this decision table to enter its details (you can also add more empty decision tables and give them names)
 Initially you will see this screen 
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/512fad54-f2e9-4e2b-8325-d0498180af89)
