@@ -54,32 +54,34 @@ Notice that you can name the inputs and outputs for this component. You can upda
 <img width="1010" height="179" alt="image" src="https://github.com/user-attachments/assets/28385992-1d5a-4993-85f7-8eb44f636d31" />
 
 
-### 10. Now click on this decision table to enter its details (you can also add more empty decision tables and give them names)
-
+### 10. Now click on this decision table and add more condition rows
 Add two more rows in the top (condition) section:
 
 <img width="333" height="199" alt="image" src="https://github.com/user-attachments/assets/3bd5866e-5bd4-491b-bee7-5a706b22d11e" />
 
 
-### 11. Now enter color, size and shape as the three conditions and price as the single action and save the decision table
+### 11. Now in the implementation column enter color, size and shape as the three conditions and price as the single action. These are names of variables and need to conform to the usual variable naming conventions. You can also enter a more natural language form in the description column. You can put anything here. Now save the decision table
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/7df30657-61a9-4e7e-8c3c-d0c4f5f6f15b)
+<img width="591" height="165" alt="image" src="https://github.com/user-attachments/assets/a5398601-b8c1-473b-acc3-66e224dbbb1c" />
 
-### 16. Now click the ![image](https://github.com/Gnorion/BizVR/assets/116698180/5edb94f8-2916-4bc4-932d-05e4548cca75) symbol three times to add three rule columns
+### 16. Now add two more rule columns by clicking on a rule column heading:
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/e50863c4-c165-4e83-9f5d-ab00bdebf9ab)
+<img width="347" height="198" alt="image" src="https://github.com/user-attachments/assets/dbdfcfc6-cdc4-4ca7-9afb-f2938c1ccb62" />
+
+<img width="669" height="173" alt="image" src="https://github.com/user-attachments/assets/f8606584-3f4c-4b56-aa70-71ae2feb9a96" />
+
+
 
 ### 17. Now complete the table by filling in the rules. Don't forget to save it
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/e3fc17f0-a9e9-40f6-b8c8-53f11db04494)
+<img width="670" height="171" alt="image" src="https://github.com/user-attachments/assets/2f8c51fc-6775-46e1-9649-5826583941d1" />
 
-Save to the decision diagram using this button:![image](https://github.com/Gnorion/BizVR/assets/116698180/ee5a6d29-a658-4483-b64a-d79aa604a95a)
-Use this button to return to the main diagram 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/5304008d-99d1-4caa-b58b-9928cb3b68ba)
+### 18. Click on the Decision name to see the overall diagram of the decision. It will jusy have the one table:
 
-**DO NOT USE THE BROWSER BACK BUTTON SINCE THAT WILL LOG YOU OFF**
+<img width="480" height="326" alt="image" src="https://github.com/user-attachments/assets/bce4c342-0bc1-4a1c-b210-3b56582bd6b9" />
 
-### You should now see this
+
+
 You can see the reference example here
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/02ce7022-9fbf-4e23-aec0-e6d9459318fe)
