@@ -55,17 +55,13 @@ Notice that you can name the inputs and outputs for this component. You can upda
 
 
 ### 10. Now click on this decision table to enter its details (you can also add more empty decision tables and give them names)
-Initially you will see this screen 
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/512fad54-f2e9-4e2b-8325-d0498180af89)
+Add two more rows in the top (condition) section:
 
-look for this symbol which allows you to add rows to the table ![image](https://github.com/Gnorion/BizVR/assets/116698180/52b523c0-9e57-47da-9bef-12261c060b1e)
+<img width="333" height="199" alt="image" src="https://github.com/user-attachments/assets/3bd5866e-5bd4-491b-bee7-5a706b22d11e" />
 
-### 13. Click to get into edit mode
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/dc313229-c864-4920-822f-53cb16b5317c)
-
-### 14. Now enter color, size and shape as the three conditions and price as the single action and save the decision table
+### 11. Now enter color, size and shape as the three conditions and price as the single action and save the decision table
 
 ![image](https://github.com/Gnorion/BizVR/assets/116698180/7df30657-61a9-4e7e-8c3c-d0c4f5f6f15b)
 
