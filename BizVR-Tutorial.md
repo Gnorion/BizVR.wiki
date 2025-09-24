@@ -118,6 +118,9 @@ For example:
 
 <img width="834" height="236" alt="image" src="https://github.com/user-attachments/assets/910259e9-a607-4583-889b-a844a552967b" />
 
+If you rerun the validator you  will now see that all values are accounted for but there are still some combinations that are not covered:
+
+<img width="663" height="64" alt="image" src="https://github.com/user-attachments/assets/d933e78d-6ae9-4305-8a69-1ac08d4d9333" />
 
 
 
