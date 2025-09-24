@@ -123,6 +123,8 @@ If you rerun the validator you  will now see that all values are accounted for b
 <img width="663" height="64" alt="image" src="https://github.com/user-attachments/assets/d933e78d-6ae9-4305-8a69-1ac08d4d9333" />
 
 
+Once you add new rules to cover these situations the completeness section of the validator report should be empty.
+
 
 You can see the reference example here
 
