@@ -57,10 +57,10 @@ This workspace belongs to your user account. No one else can see the content of 
 ### 8. Select the project and click **create new component**, give it a name and click **create**
 
 
-Notice that you can name the inputs and outputs for this component. You can update this later.
+You can enter the inputs and outputs here
 
 
-<img width="531" height="373" alt="image" src="https://github.com/user-attachments/assets/c62ee7e8-0c1c-4ed9-b46b-c1be7375a667" />
+<img width="534" height="268" alt="image" src="https://github.com/user-attachments/assets/044846b2-93d9-405d-bbf9-64bdd851afe8" />
 
 
 ### 9 Select the component and click **add new table**, give it a name and click **create**
