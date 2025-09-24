@@ -14,14 +14,13 @@ Let’s also assume that we want to automate these rules so they can be applied 
 
 ### 1. Click on this URL http://gnorion.com:3202/main and you should see this screen:
  
-![image](https://github.com/Gnorion/BizVR/assets/116698180/f6a76502-5288-4862-b0b7-c4397bf7d0d2)
+<img width="454" height="412" alt="image" src="https://github.com/user-attachments/assets/a8712bf3-97ee-4c4b-b71a-a471b81e1905" />
 
-### 2. Enter your user id and password (or choose guest mode if you do not have one)
-![image](https://github.com/Gnorion/BizVR/assets/116698180/4eb0b4ab-dff8-4649-99ee-c51edbf5cf8c)
+### 2. Enter your user id and password 
 
 Once logged in you should see something similar to this. 
  
-![image](https://github.com/Gnorion/BizVR/assets/116698180/cd246072-efab-4de6-86b6-19a59b5a796c)
+<img width="873" height="509" alt="image" src="https://github.com/user-attachments/assets/3f77d561-d2bf-4cbf-b273-e4815b7d9386" />
 
 
 * The default partition will be DECISION TABLE SAMPLES
@@ -32,39 +31,27 @@ Once logged in you should see something similar to this.
 * Inside tables you can create individual rules
 * Rules will consist of conditions and actions
 
-### 3. Select DECISION TABLE SAMPLES in the left column  and then click on **Space** to create a new Workspace
-  
-![image](https://github.com/Gnorion/BizVR/assets/116698180/b275f0b0-6877-46a5-b37c-29325c404e9d)
+### 3. Click the **create new** button to create a new Workspace
 
 ### 4. Give your workspace a name. 
 This workspace belongs to your user account. No one else can see the content of your workspace.
  
-![image](https://github.com/Gnorion/BizVR/assets/116698180/f9a707ac-2188-451a-9fd5-54bd35a6e7d9)
+<img width="526" height="734" alt="image" src="https://github.com/user-attachments/assets/801ec7a5-7adc-4e40-ae65-b30e4110cb7e" />
 
 ### 6. It will show up like this
-If you need to change any of the details, select the workspace and then click on the Space option at the top.
+<img width="890" height="210" alt="image" src="https://github.com/user-attachments/assets/3dead0de-e55d-47ee-a8ea-1a114aeee221" />
+### 7. Select it and click **create new project**. Give the project a name and click **create**
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/23de41d7-b271-49e4-88fb-606659a04f1e)
+### 8. Select the project and click **create new component**, give it a name and click **create**
 
-### 7. Select it and click **Project**
+Notice that you can name the inputs and outputs for this component. You can update this later.
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/9bf05131-0306-4204-a632-a6c8b3ece857)
+<img width="531" height="373" alt="image" src="https://github.com/user-attachments/assets/c62ee7e8-0c1c-4ed9-b46b-c1be7375a667" />
 
-### 8. Name the project and save it
+### 9 Select the component and click **add new table**, give it a name and click **create**
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/44428c83-c5c0-476c-a89f-4b886b49f03b)
+<img width="1010" height="179" alt="image" src="https://github.com/user-attachments/assets/28385992-1d5a-4993-85f7-8eb44f636d31" />
 
-### 9 It will show up like this
-
-![image](https://github.com/Gnorion/BizVR/assets/116698180/9419722e-6124-43d4-975d-9ae5d565ce08)
-
-
-### 10. Select the project and click **Decision**
-Fill out the fields and click **Create**
-
-![image](https://github.com/Gnorion/BizVR/assets/116698180/60f8eef2-861d-43dc-be46-e4874c35695e)
-
-Notice the items for Properties/Inputs/Outputs/Documentation and also the option to import models from external sources such as Excel and DMN. We’ll come back to that later.
 
 Click Create. Now your screen should look like this:
 
