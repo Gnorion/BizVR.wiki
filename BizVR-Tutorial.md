@@ -135,6 +135,17 @@ But suppose instead of writing rule 5 like this:
 
  Would that cause a problem?
 
+If the item was green, small and round what would the price be?
+
+Should it be $15 according to rule 3 or $10 according to rule 5?
+
+This is an inconsistency in the rules that we need to resolve.
+
+When we run the validator it will identify this inconsistency:
+
+<img width="578" height="172" alt="image" src="https://github.com/user-attachments/assets/4d53869a-530f-4d32-934e-d42c05c9c012" />
+
+
 
 Congratulations!
 
