@@ -126,11 +126,9 @@ If you rerun the validator you  will now see that all values are accounted for b
 Once you add new rules to cover these situations the completeness section of the validator report should be empty.
 
 
-You can see the reference example here
+The final table might look like this
 
-![image](https://github.com/Gnorion/BizVR/assets/116698180/02ce7022-9fbf-4e23-aec0-e6d9459318fe)
-
-![image](https://github.com/Gnorion/BizVR/assets/116698180/338c06f0-73c7-4eaf-9334-6327692b291f)
+<img width="805" height="229" alt="image" src="https://github.com/user-attachments/assets/33adebd1-12ff-47fd-9988-7fbf5513be5c" />
 
 Congratulations!
 
