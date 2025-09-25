@@ -130,9 +130,10 @@ The final table might look like this
 
 <img width="805" height="229" alt="image" src="https://github.com/user-attachments/assets/33adebd1-12ff-47fd-9988-7fbf5513be5c" />
 
-But suppose instead of writing rule 5 like this 
+But suppose instead of writing rule 5 like this:  
 <img width="63" height="158" alt="image" src="https://github.com/user-attachments/assets/917da823-94c4-4ee3-918f-50bdb854c459" /> you had modeled it like this:  
 <img width="59" height="150" alt="image" src="https://github.com/user-attachments/assets/491591f3-8b31-45b8-ac8b-b8f0f950e438" />
+
  Would that cause a problem?
 
 
